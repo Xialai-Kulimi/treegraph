@@ -1,0 +1,280 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "question_en": "Which species is planted most in Daan District?",
+   "question_zh": null,
+   "gold": "榕樹",
+   "rag": {
+    "answer": "Possibly 榕樹, based on the retrieved inventory text.",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "臺北市大安區新生南路 榕樹 胸徑 54 公分",
+      "score": 0.81,
+      "source": "taipei"
+     }
+    ],
+    "correct": true
+   },
+   "graphrag": {
+    "answer": "榕樹 Ficus microcarpa, with 1,204 trees in Daan District [t1].",
+    "entities": [
+     "id:species/t0046305"
+    ],
+    "sparql": "SELECT ?s WHERE { ?s tg:occursIn ?d }",
+    "path": [
+     "榕樹",
+     "occursIn",
+     "大安區"
+    ],
+    "triples": [
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:occursIn",
+      "o": "id:place/臺北市/大安區",
+      "source": "inferred",
+      "inferred": true
+     },
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:floweringIn",
+      "o": "tg:April",
+      "source": "wiki",
+      "inferred": false
+     }
+    ],
+    "correct": true
+   },
+   "faithfulness": {
+    "rag": 0.55,
+    "graphrag": 0.92
+   },
+   "winner": "GraphRAG",
+   "reason": "GraphRAG counts trees via the occursIn chain; RAG only sees a few rows.",
+   "ontology_role": "The OccurrenceChain rule derives occursIn from tree → road → district."
+  },
+  {
+   "id": 2,
+   "question_en": "Which native trees on the NTUST campus also grow on Taipei streets, and when do they flower?",
+   "question_zh": null,
+   "gold": null,
+   "rag": {
+    "answer": "Possibly 榕樹, based on the retrieved inventory text.",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "臺北市大安區新生南路 榕樹 胸徑 54 公分",
+      "score": 0.81,
+      "source": "taipei"
+     }
+    ],
+    "correct": false
+   },
+   "graphrag": {
+    "answer": "榕樹 Ficus microcarpa, with 1,204 trees in Daan District [t1].",
+    "entities": [
+     "id:species/t0046305"
+    ],
+    "sparql": "SELECT ?s WHERE { ?s tg:occursIn ?d }",
+    "path": [
+     "榕樹",
+     "occursIn",
+     "大安區"
+    ],
+    "triples": [
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:occursIn",
+      "o": "id:place/臺北市/大安區",
+      "source": "inferred",
+      "inferred": true
+     },
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:floweringIn",
+      "o": "tg:April",
+      "source": "wiki",
+      "inferred": false
+     }
+    ],
+    "correct": true
+   },
+   "faithfulness": {
+    "rag": 0.55,
+    "graphrag": 0.92
+   },
+   "winner": "GraphRAG",
+   "reason": null,
+   "ontology_role": null
+  },
+  {
+   "id": 3,
+   "question_en": "How many Moraceae trees does Taipei plant?",
+   "question_zh": null,
+   "gold": null,
+   "rag": {
+    "answer": "Possibly 榕樹, based on the retrieved inventory text.",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "臺北市大安區新生南路 榕樹 胸徑 54 公分",
+      "score": 0.81,
+      "source": "taipei"
+     }
+    ],
+    "correct": false
+   },
+   "graphrag": {
+    "answer": "榕樹 Ficus microcarpa, with 1,204 trees in Daan District [t1].",
+    "entities": [
+     "id:species/t0046305"
+    ],
+    "sparql": "SELECT ?s WHERE { ?s tg:occursIn ?d }",
+    "path": [
+     "榕樹",
+     "occursIn",
+     "大安區"
+    ],
+    "triples": [
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:occursIn",
+      "o": "id:place/臺北市/大安區",
+      "source": "inferred",
+      "inferred": true
+     },
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:floweringIn",
+      "o": "tg:April",
+      "source": "wiki",
+      "inferred": false
+     }
+    ],
+    "correct": true
+   },
+   "faithfulness": {
+    "rag": 0.55,
+    "graphrag": 0.92
+   },
+   "winner": "GraphRAG",
+   "reason": null,
+   "ontology_role": null
+  },
+  {
+   "id": 4,
+   "question_en": "What does 榕樹 look like?",
+   "question_zh": null,
+   "gold": null,
+   "rag": {
+    "answer": "Possibly 榕樹, based on the retrieved inventory text.",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "臺北市大安區新生南路 榕樹 胸徑 54 公分",
+      "score": 0.81,
+      "source": "taipei"
+     }
+    ],
+    "correct": true
+   },
+   "graphrag": {
+    "answer": "榕樹 Ficus microcarpa, with 1,204 trees in Daan District [t1].",
+    "entities": [
+     "id:species/t0046305"
+    ],
+    "sparql": "SELECT ?s WHERE { ?s tg:occursIn ?d }",
+    "path": [
+     "榕樹",
+     "occursIn",
+     "大安區"
+    ],
+    "triples": [
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:occursIn",
+      "o": "id:place/臺北市/大安區",
+      "source": "inferred",
+      "inferred": true
+     },
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:floweringIn",
+      "o": "tg:April",
+      "source": "wiki",
+      "inferred": false
+     }
+    ],
+    "correct": true
+   },
+   "faithfulness": {
+    "rag": 0.55,
+    "graphrag": 0.92
+   },
+   "winner": null,
+   "reason": null,
+   "ontology_role": null
+  },
+  {
+   "id": 5,
+   "question_en": "Which campus trees are deciduous?",
+   "question_zh": null,
+   "gold": null,
+   "rag": {
+    "answer": "Possibly 榕樹, based on the retrieved inventory text.",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "臺北市大安區新生南路 榕樹 胸徑 54 公分",
+      "score": 0.81,
+      "source": "taipei"
+     }
+    ],
+    "correct": false
+   },
+   "graphrag": {
+    "answer": "榕樹 Ficus microcarpa, with 1,204 trees in Daan District [t1].",
+    "entities": [
+     "id:species/t0046305"
+    ],
+    "sparql": "SELECT ?s WHERE { ?s tg:occursIn ?d }",
+    "path": [
+     "榕樹",
+     "occursIn",
+     "大安區"
+    ],
+    "triples": [
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:occursIn",
+      "o": "id:place/臺北市/大安區",
+      "source": "inferred",
+      "inferred": true
+     },
+     {
+      "s": "id:species/t0046305",
+      "p": "tg:floweringIn",
+      "o": "tg:April",
+      "source": "wiki",
+      "inferred": false
+     }
+    ],
+    "correct": true
+   },
+   "faithfulness": {
+    "rag": 0.55,
+    "graphrag": 0.92
+   },
+   "winner": "GraphRAG",
+   "reason": null,
+   "ontology_role": null
+  }
+ ],
+ "summary": {
+  "rag_correct": 2,
+  "graphrag_correct": 5,
+  "rag_faithfulness": 0.55,
+  "graphrag_faithfulness": 0.92
+ }
+}

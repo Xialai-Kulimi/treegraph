@@ -1,0 +1,19 @@
+{
+ "status": "ok",
+ "cached": false,
+ "answer": "榕樹 is the most common street tree in Daan District, according to the inventory excerpts.",
+ "chunks": [
+  {
+   "id": "taipei-1",
+   "text": "臺北市大安區新生南路 榕樹 胸徑 54 公分 樹高 16 公尺",
+   "score": 0.812,
+   "source": "taipei"
+  },
+  {
+   "id": "wiki-榕樹-2",
+   "text": "榕樹為常綠大喬木，常作行道樹。",
+   "score": 0.744,
+   "source": "wiki"
+  }
+ ]
+}

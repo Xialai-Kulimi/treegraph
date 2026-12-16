@@ -1,0 +1,29 @@
+{
+ "presets": [
+  {
+   "id": 1,
+   "question_en": "Which species is planted most in Daan District?",
+   "question_zh": null
+  },
+  {
+   "id": 2,
+   "question_en": "Which native trees on the NTUST campus also grow on Taipei streets, and when do they flower?",
+   "question_zh": null
+  },
+  {
+   "id": 3,
+   "question_en": "How many Moraceae trees does Taipei plant?",
+   "question_zh": null
+  },
+  {
+   "id": 4,
+   "question_en": "What does 榕樹 look like?",
+   "question_zh": null
+  },
+  {
+   "id": 5,
+   "question_en": "Which campus trees are deciduous?",
+   "question_zh": null
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "vars": [
+  "species",
+  "name"
+ ],
+ "rows": [
+  {
+   "species": "https://treegraph.kulimi.tw/id/species/t0046305",
+   "name": "榕樹"
+  },
+  {
+   "species": "https://treegraph.kulimi.tw/id/species/t0040269",
+   "name": "麵包樹"
+  }
+ ],
+ "truncated": false,
+ "elapsed_ms": 42
+}

@@ -1,0 +1,28 @@
+{
+ "kg": {
+  "triples": 412873,
+  "asserted_triples": 351220,
+  "inferred_triples": 61653,
+  "entities": 98412,
+  "species": 256,
+  "classes": 59
+ },
+ "contributions": {
+  "species": 256,
+  "street_trees": 89713,
+  "street_tree_groups": 545,
+  "sources": 8,
+  "classes": 59,
+  "object_properties": 26,
+  "data_properties": 14,
+  "rules": 9,
+  "triples": 412873,
+  "inferred_triples": 61653,
+  "issues": 137,
+  "communities": 11,
+  "cross_family_groups": 4,
+  "rag_correct": 2,
+  "graphrag_correct": 5,
+  "questions": 5
+ }
+}

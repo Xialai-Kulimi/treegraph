@@ -1,0 +1,16 @@
+{
+ "species": [
+  {
+   "taxon_id": "t0046305",
+   "zh_label": "榕樹",
+   "accepted": 4,
+   "rejected": 2
+  },
+  {
+   "taxon_id": "t0054842",
+   "zh_label": "黑松",
+   "accepted": 2,
+   "rejected": 0
+  }
+ ]
+}

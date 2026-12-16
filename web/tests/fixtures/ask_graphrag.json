@@ -1,0 +1,36 @@
+{
+ "status": "ok",
+ "cached": false,
+ "answer": "榕樹 Ficus microcarpa is the most planted species in Daan District [t1], and it flowers in April [t2].",
+ "entities": [
+  {
+   "mention": "Daan District",
+   "iri": "https://treegraph.kulimi.tw/id/place/臺北市/大安區",
+   "label": "大安區"
+  }
+ ],
+ "sparql": "PREFIX tg: <https://treegraph.kulimi.tw/ontology#>\nSELECT ?species (COUNT(?t) AS ?n) WHERE {\n  ?t tg:ofSpecies ?species ; tg:locatedIn/tg:partOf* ?d .\n} GROUP BY ?species ORDER BY DESC(?n) LIMIT 1",
+ "path": [
+  "大安區",
+  "hasIndividual",
+  "street trees",
+  "ofSpecies",
+  "榕樹"
+ ],
+ "triples": [
+  {
+   "s": "id:species/t0046305",
+   "p": "tg:occursIn",
+   "o": "id:place/臺北市/大安區",
+   "source": "inferred",
+   "inferred": true
+  },
+  {
+   "s": "id:species/t0046305",
+   "p": "tg:floweringIn",
+   "o": "tg:April",
+   "source": "wiki",
+   "inferred": false
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "species": {
+  "taxon_id": "t0054842",
+  "accepted_name": "Pinus thunbergii",
+  "zh_label": "黑松",
+  "cultivar_of": null,
+  "sources": [
+   "taipei"
+  ],
+  "is_endemic": false,
+  "alt_labels": [
+   "日本黑松"
+  ],
+  "synonyms": [],
+  "alien_type": "cultured",
+  "name_author": "Parl.",
+  "redlist": null,
+  "rank": "Species",
+  "genus": "Pinus",
+  "genus_zh": "松屬",
+  "family": "Pinaceae",
+  "family_zh": "松科",
+  "order": "Pinales",
+  "order_zh": "松目"
+ },
+ "extractions": {
+  "accepted": [],
+  "rejected": []
+ },
+ "traits": [],
+ "flowering": {
+  "inaturalist": [],
+  "forestry": [],
+  "llm": []
+ },
+ "fruiting": {
+  "forestry": [],
+  "llm": []
+ },
+ "districts": [],
+ "campus": [],
+ "issues": [],
+ "similar": [],
+ "community": null,
+ "graph": {
+  "nodes": [],
+  "edges": []
+ }
+}

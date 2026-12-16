@@ -1,0 +1,67 @@
+{
+ "new_triples": 61653,
+ "examples": [
+  {
+   "rule_id": "Transitivity",
+   "kind": "owl",
+   "premises": [
+    "榕樹 parentTaxon Ficus",
+    "Ficus parentTaxon Moraceae"
+   ],
+   "conclusion": "榕樹 parentTaxon Moraceae"
+  },
+  {
+   "rule_id": "OccurrenceChain",
+   "kind": "owl",
+   "premises": [
+    "tree BT0614021096 ofSpecies 榕樹",
+    "tree BT0614021096 locatedIn 文林路",
+    "文林路 partOf 士林區"
+   ],
+   "conclusion": "榕樹 occursIn 士林區"
+  },
+  {
+   "rule_id": "EndemicIsNative",
+   "kind": "owl",
+   "premises": [
+    "臺灣欒樹 hasOriginStatus Endemic",
+    "Endemic subClassOf Native"
+   ],
+   "conclusion": "臺灣欒樹 hasOriginStatus Native"
+  }
+ ],
+ "shacl": {
+  "conforms": true,
+  "violation_count": 0,
+  "violations": []
+ },
+ "issues": [
+  {
+   "type": "OutdatedName",
+   "entity": "https://treegraph.kulimi.tw/id/species/t0104511",
+   "detail": "Campus guide uses Artocarpus incisa; TaiCOL accepted name is Artocarpus altilis.",
+   "sources": [
+    "campus",
+    "taicol"
+   ]
+  },
+  {
+   "type": "NameInconsistency",
+   "entity": "https://treegraph.kulimi.tw/id/species/t0046305",
+   "detail": "Written as 榕樹 and 正榕 in different sources.",
+   "sources": [
+    "taipei",
+    "campus"
+   ]
+  },
+  {
+   "type": "SourceConflict",
+   "entity": "https://treegraph.kulimi.tw/id/species/t0046305",
+   "detail": "Flowering: forestry says Apr–Jun, iNaturalist peaks May–Aug.",
+   "sources": [
+    "forestry",
+    "inaturalist"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1433 @@
+{
+ "classes": [
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#AdministrativeArea",
+   "label": "Administrative area",
+   "label_zh": "行政區劃",
+   "comment": "A territorial unit of public administration.",
+   "parent": "tg:Place",
+   "parents": [
+    "tg:Place"
+   ],
+   "rationale": "讓清冊紀錄可依行政層級彙整。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Assertion",
+   "label": "Assertion",
+   "label_zh": "事實陳述",
+   "comment": "A reified RDF triple carrying source provenance.",
+   "parent": "prov:Entity",
+   "parents": [
+    "prov:Entity",
+    "rdf:Statement"
+   ],
+   "rationale": "逐筆保存三元組及其資料來源。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#BarkTrait",
+   "label": "Bark trait",
+   "label_zh": "樹皮性狀",
+   "comment": "An observable characteristic of bark.",
+   "parent": "tg:MorphologicalTrait",
+   "parents": [
+    "tg:MorphologicalTrait"
+   ],
+   "rationale": "支援樹皮特徵的描述查詢。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Campus",
+   "label": "Campus",
+   "label_zh": "校園",
+   "comment": "The grounds of an educational institution.",
+   "parent": "tg:Place",
+   "parents": [
+    "tg:Place"
+   ],
+   "rationale": "連結校園紀錄與所屬行政區。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#CampusTree",
+   "label": "Campus tree",
+   "label_zh": "校園樹木",
+   "comment": "An individual tree recorded on campus.",
+   "parent": "tg:PlantIndividual",
+   "parents": [
+    "tg:PlantIndividual"
+   ],
+   "rationale": "連結校園樹木與全景圖中的觀察位置。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#CampusZone",
+   "label": "Campus zone",
+   "label_zh": "校園區域",
+   "comment": "A named area within a campus.",
+   "parent": "tg:Place",
+   "parents": [
+    "tg:Place"
+   ],
+   "rationale": "保留校園網站的區域分類。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#City",
+   "label": "City",
+   "label_zh": "縣市",
+   "comment": "A municipality, county or city.",
+   "parent": "tg:AdministrativeArea",
+   "parents": [
+    "tg:AdministrativeArea"
+   ],
+   "rationale": "按縣市彙整清冊與物種分布。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#ConservationStatus",
+   "label": "Conservation status",
+   "label_zh": "保育等級",
+   "comment": "A conservation assessment category.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "保留名錄的保育等級。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Country",
+   "label": "Country",
+   "label_zh": "國家",
+   "comment": "A national administrative territory.",
+   "parent": "tg:AdministrativeArea",
+   "parents": [
+    "tg:AdministrativeArea"
+   ],
+   "rationale": "標示縣市所屬國家。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Cultivar",
+   "label": "Cultivar",
+   "label_zh": "栽培品種",
+   "comment": "A named cultivated variety linked to its species.",
+   "parent": "tg:Taxon",
+   "parents": [
+    "tg:Taxon"
+   ],
+   "rationale": "讓墨染櫻等栽培品種可單獨識別。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Cultivated",
+   "label": "Cultivated",
+   "label_zh": "栽培",
+   "comment": "A status indicating cultivated occurrence.",
+   "parent": "tg:OriginStatus",
+   "parents": [
+    "tg:OriginStatus"
+   ],
+   "rationale": "保留名錄中的栽培狀態以供一致性檢查。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#DataIssue",
+   "label": "Data issue",
+   "label_zh": "資料問題",
+   "comment": "A recorded problem with a source assertion or entity.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "讓規則發現的問題可追蹤與展示。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Deciduous",
+   "label": "Deciduous",
+   "label_zh": "落葉",
+   "comment": "A habit of seasonally shedding foliage.",
+   "parent": "tg:LeafHabit",
+   "parents": [
+    "tg:LeafHabit"
+   ],
+   "rationale": "記錄季節性落葉以供葉性比對。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#District",
+   "label": "District",
+   "label_zh": "行政區",
+   "comment": "A district within a municipality.",
+   "parent": "tg:AdministrativeArea",
+   "parents": [
+    "tg:AdministrativeArea"
+   ],
+   "rationale": "支援各區原生樹種數量比較。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#EncyclopediaArticle",
+   "label": "Encyclopedia article",
+   "label_zh": "百科條目",
+   "comment": "An encyclopedia entry describing a species.",
+   "parent": "tg:InformationSource",
+   "parents": [
+    "tg:InformationSource"
+   ],
+   "rationale": "記錄描述與抽取性狀的條目來源。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Endemic",
+   "label": "Endemic",
+   "label_zh": "特有",
+   "comment": "Native to Taiwan and restricted to it.",
+   "parent": "tg:Native",
+   "parents": [
+    "tg:Native"
+   ],
+   "rationale": "表達特有種必屬原生的關係。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Evergreen",
+   "label": "Evergreen",
+   "label_zh": "常綠",
+   "comment": "A habit of retaining foliage throughout the year.",
+   "parent": "tg:LeafHabit",
+   "parents": [
+    "tg:LeafHabit"
+   ],
+   "rationale": "標示整年保有綠葉的葉性。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Family",
+   "label": "Family",
+   "label_zh": "科",
+   "comment": "A taxon at the rank of family.",
+   "parent": "tg:Taxon",
+   "parents": [
+    "tg:Taxon"
+   ],
+   "rationale": "供查詢同科樹種與比較跨科群集。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#FlowerColor",
+   "label": "Flower color",
+   "label_zh": "花色",
+   "comment": "The color of a flower.",
+   "parent": "tg:FlowerTrait",
+   "parents": [
+    "tg:FlowerTrait"
+   ],
+   "rationale": "讓花色可作為樹種查詢條件。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#FlowerTrait",
+   "label": "Flower trait",
+   "label_zh": "花部性狀",
+   "comment": "A morphological characteristic of a flower.",
+   "parent": "tg:MorphologicalTrait",
+   "parents": [
+    "tg:MorphologicalTrait"
+   ],
+   "rationale": "整合可從文本抽出的花部特徵。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#FruitTrait",
+   "label": "Fruit trait",
+   "label_zh": "果實性狀",
+   "comment": "A morphological characteristic of fruit.",
+   "parent": "tg:MorphologicalTrait",
+   "parents": [
+    "tg:MorphologicalTrait"
+   ],
+   "rationale": "整理文本中的果實描述。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#FruitType",
+   "label": "Fruit type",
+   "label_zh": "果實類型",
+   "comment": "A category of fruit such as a drupe or pod.",
+   "parent": "tg:FruitTrait",
+   "parents": [
+    "tg:FruitTrait"
+   ],
+   "rationale": "比較核果與莢果等果實類別。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Genus",
+   "label": "Genus",
+   "label_zh": "屬",
+   "comment": "A taxon at the rank of genus.",
+   "parent": "tg:Taxon",
+   "parents": [
+    "tg:Taxon"
+   ],
+   "rationale": "連結物種與科並保留屬名異動。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#GrowthForm",
+   "label": "Growth form",
+   "label_zh": "生長型",
+   "comment": "The general growth form of a plant.",
+   "parent": "tg:Trait",
+   "parents": [
+    "tg:Trait"
+   ],
+   "rationale": "將平臺的生長型轉成可查詢類別。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#InformationSource",
+   "label": "Information source",
+   "label_zh": "資料來源",
+   "comment": "An identifiable source of tree information.",
+   "parent": "prov:Entity",
+   "parents": [
+    "prov:Entity"
+   ],
+   "rationale": "讓事實與回答可回溯到來源。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#InfraspecificTaxon",
+   "label": "Infraspecific taxon",
+   "label_zh": "種下分類群",
+   "comment": "A subspecies, variety or other taxon below species rank.",
+   "parent": "tg:Species",
+   "parents": [
+    "tg:Species"
+   ],
+   "rationale": "保留名錄中的亞種與變種。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#LeafArrangement",
+   "label": "Leaf arrangement",
+   "label_zh": "葉序",
+   "comment": "The arrangement of leaves along a stem.",
+   "parent": "tg:LeafTrait",
+   "parents": [
+    "tg:LeafTrait"
+   ],
+   "rationale": "記錄互生與對生等可辨識的葉序。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#LeafHabit",
+   "label": "Leaf habit",
+   "label_zh": "葉性",
+   "comment": "A pattern of seasonal leaf retention.",
+   "parent": "tg:Trait",
+   "parents": [
+    "tg:Trait"
+   ],
+   "rationale": "以互斥類別檢查葉性資料。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#LeafTrait",
+   "label": "Leaf trait",
+   "label_zh": "葉部性狀",
+   "comment": "A morphological characteristic of a leaf.",
+   "parent": "tg:MorphologicalTrait",
+   "parents": [
+    "tg:MorphologicalTrait"
+   ],
+   "rationale": "整合不同來源對葉片的描述。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#LeafType",
+   "label": "Leaf type",
+   "label_zh": "葉型",
+   "comment": "Leaf structure such as simple or compound.",
+   "parent": "tg:LeafTrait",
+   "parents": [
+    "tg:LeafTrait"
+   ],
+   "rationale": "讓單葉與複葉可跨物種比較。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Month",
+   "label": "Month",
+   "label_zh": "月份",
+   "comment": "A calendar month from January through December.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "將花期與果期轉為可查詢的月份。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#MorphologicalTrait",
+   "label": "Morphological trait",
+   "label_zh": "形態性狀",
+   "comment": "An observable structural characteristic of a plant.",
+   "parent": "tg:Trait",
+   "parents": [
+    "tg:Trait"
+   ],
+   "rationale": "收錄可從文字可靠抽取的形態。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#NameInconsistency",
+   "label": "Name inconsistency",
+   "label_zh": "命名不一致",
+   "comment": "Different Chinese names for one TaiCOL identifier across sources.",
+   "parent": "tg:DataIssue",
+   "parents": [
+    "tg:DataIssue"
+   ],
+   "rationale": "標示同一物種在來源間的中文名差異。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Native",
+   "label": "Native",
+   "label_zh": "原生",
+   "comment": "A status indicating native occurrence in Taiwan.",
+   "parent": "tg:OriginStatus",
+   "parents": [
+    "tg:OriginStatus"
+   ],
+   "rationale": "讓原生物種查詢涵蓋特有種。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Naturalized",
+   "label": "Naturalized",
+   "label_zh": "歸化",
+   "comment": "A status indicating an established introduced taxon.",
+   "parent": "tg:OriginStatus",
+   "parents": [
+    "tg:OriginStatus"
+   ],
+   "rationale": "辨識名錄中的歸化狀態與來源矛盾。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Occurrence",
+   "label": "Occurrence",
+   "label_zh": "出現紀錄",
+   "comment": "Evidence of an organism occurring at a place.",
+   "parent": "dwc:Occurrence",
+   "parents": [
+    "dwc:Occurrence"
+   ],
+   "rationale": "保留特定地點的出現紀錄，以區分觀察、樹木個體與分類群。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#OfficialPage",
+   "label": "Official page",
+   "label_zh": "官方解說頁",
+   "comment": "An official explanatory web page.",
+   "parent": "tg:InformationSource",
+   "parents": [
+    "tg:InformationSource"
+   ],
+   "rationale": "保留可與名錄核對的網站學名。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Order",
+   "label": "Order",
+   "label_zh": "目",
+   "comment": "A taxon at the rank of order.",
+   "parent": "tg:Taxon",
+   "parents": [
+    "tg:Taxon"
+   ],
+   "rationale": "以目作為查詢所需的最高分類階層。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Organism",
+   "label": "Organism",
+   "label_zh": "生物",
+   "comment": "An organism or an inventory group of organisms.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "區分實際記錄的樹木與分類概念。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#OriginStatus",
+   "label": "Origin status",
+   "label_zh": "原生性",
+   "comment": "A taxon's biogeographic status in Taiwan.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "比較來源中的原生性判斷。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#OutdatedName",
+   "label": "Outdated name",
+   "label_zh": "過時學名",
+   "comment": "An official scientific name differing from the accepted name.",
+   "parent": "tg:DataIssue",
+   "parents": [
+    "tg:DataIssue"
+   ],
+   "rationale": "標示官方解說頁與名錄正名的落差。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Palm",
+   "label": "Palm",
+   "label_zh": "棕櫚型",
+   "comment": "The palm growth form.",
+   "parent": "tg:GrowthForm",
+   "parents": [
+    "tg:GrowthForm"
+   ],
+   "rationale": "保留棕櫚型的生長特徵。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Park",
+   "label": "Park",
+   "label_zh": "公園",
+   "comment": "A park containing inventoried trees.",
+   "parent": "tg:Place",
+   "parents": [
+    "tg:Place"
+   ],
+   "rationale": "區分公園樹木的種植地點。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Place",
+   "label": "Place",
+   "label_zh": "地點",
+   "comment": "A spatial unit in which trees can be located.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "藉由地點的包含關係推得物種分布。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#PlantIndividual",
+   "label": "Plant individual",
+   "label_zh": "植物個體",
+   "comment": "One individual plant.",
+   "parent": "tg:Organism",
+   "parents": [
+    "dsw:IndividualOrganism",
+    "tg:Organism"
+   ],
+   "rationale": "將單株的地點與測量值連回物種。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Road",
+   "label": "Road",
+   "label_zh": "路段",
+   "comment": "A road or road segment in an inventory.",
+   "parent": "tg:Place",
+   "parents": [
+    "tg:Place"
+   ],
+   "rationale": "保留行道樹清冊的路段位置。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Scene",
+   "label": "Scene",
+   "label_zh": "全景場景",
+   "comment": "A panoramic room in the iStaging tour.",
+   "parent": "tg:Place",
+   "parents": [
+    "tg:Place"
+   ],
+   "rationale": "定位全景圖觀察並連結導覽熱點。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#SemiDeciduous",
+   "label": "Semi deciduous",
+   "label_zh": "半落葉",
+   "comment": "An intermediate seasonal leaf-shedding habit.",
+   "parent": "tg:LeafHabit",
+   "parents": [
+    "tg:LeafHabit"
+   ],
+   "rationale": "保留來源對半落葉的獨立分類。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Shrub",
+   "label": "Shrub",
+   "label_zh": "灌木",
+   "comment": "The shrub growth form.",
+   "parent": "tg:GrowthForm",
+   "parents": [
+    "tg:GrowthForm"
+   ],
+   "rationale": "記錄平臺標示為灌木的生長型。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#SourceConflict",
+   "label": "Source conflict",
+   "label_zh": "來源矛盾",
+   "comment": "Incompatible claims about an entity from different sources.",
+   "parent": "tg:DataIssue",
+   "parents": [
+    "tg:DataIssue"
+   ],
+   "rationale": "保存不同來源對同一實體的矛盾紀錄。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Species",
+   "label": "Species",
+   "label_zh": "物種",
+   "comment": "A taxon at species rank, identified locally by TaiCOL.",
+   "parent": "tg:Taxon",
+   "parents": [
+    "tg:Taxon"
+   ],
+   "rationale": "將樹種的共通特徵與單株清冊紀錄分開。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#StreetTree",
+   "label": "Street tree",
+   "label_zh": "行道樹",
+   "comment": "An individual tree recorded in a municipal inventory.",
+   "parent": "tg:PlantIndividual",
+   "parents": [
+    "tg:PlantIndividual"
+   ],
+   "rationale": "保留清冊中每株樹的位置與尺寸。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#StreetTreeGroup",
+   "label": "Street tree group",
+   "label_zh": "行道樹群",
+   "comment": "A counted group of trees of one species on a road segment.",
+   "parent": "tg:Organism",
+   "parents": [
+    "tg:Organism"
+   ],
+   "rationale": "保留新北市路段的彙總株數。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Taxon",
+   "label": "Taxon",
+   "label_zh": "分類群",
+   "comment": "A named unit of biological classification.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "用節點保存分類異動、異名及來源。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#TaxonomicChecklist",
+   "label": "Taxonomic checklist",
+   "label_zh": "分類名錄",
+   "comment": "A checklist of accepted taxa and their names.",
+   "parent": "tg:InformationSource",
+   "parents": [
+    "tg:InformationSource"
+   ],
+   "rationale": "標示分類、正名與異名的依據。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Trait",
+   "label": "Trait",
+   "label_zh": "性狀",
+   "comment": "A plant characteristic that can be attributed to a species.",
+   "parent": "owl:Thing",
+   "parents": [
+    "owl:Thing"
+   ],
+   "rationale": "以可比對的性狀整合不同來源的描述。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Tree",
+   "label": "Tree",
+   "label_zh": "喬木",
+   "comment": "The tree growth form.",
+   "parent": "tg:GrowthForm",
+   "parents": [
+    "tg:GrowthForm"
+   ],
+   "rationale": "記錄平臺標示為喬木的生長型。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#TreeInventory",
+   "label": "Tree inventory",
+   "label_zh": "樹木清冊",
+   "comment": "An inventory of individual trees or groups.",
+   "parent": "tg:InformationSource",
+   "parents": [
+    "tg:InformationSource"
+   ],
+   "rationale": "保留縣市清冊作為地點與數量的依據。"
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#Use",
+   "label": "Use",
+   "label_zh": "用途",
+   "comment": "A concept for a human use of a plant.",
+   "parent": "skos:Concept",
+   "parents": [
+    "skos:Concept"
+   ],
+   "rationale": "整合觀賞、木材與藥用等用途。"
+  }
+ ],
+ "object_properties": [
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#aboutEntity",
+   "label": "about entity",
+   "label_zh": "問題涉及實體",
+   "comment": "Identifies the taxon or individual plant affected by a data issue.",
+   "domain": "tg:DataIssue",
+   "range": "tg:Taxon or tg:PlantIndividual",
+   "source": "推論",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#assertedBy",
+   "label": "asserted by",
+   "label_zh": "陳述依據",
+   "comment": "Identifies the source supporting a reified triple.",
+   "domain": "tg:Assertion",
+   "range": "tg:InformationSource",
+   "source": "溯源",
+   "characteristics": [
+    "subproperty of prov:wasDerivedFrom"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#cultivarOf",
+   "label": "cultivar of",
+   "label_zh": "所屬物種",
+   "comment": "Identifies the species of a named cultivar.",
+   "domain": "tg:Cultivar",
+   "range": "tg:Species",
+   "source": "網站學名",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#depictedIn",
+   "label": "depicted in",
+   "label_zh": "出現於場景",
+   "comment": "Identifies a panorama depicting a campus tree.",
+   "domain": "tg:CampusTree",
+   "range": "tg:Scene",
+   "source": "全景圖標註",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#describedBy",
+   "label": "described by",
+   "label_zh": "描述來源",
+   "comment": "Links a species to a source describing it.",
+   "domain": "tg:Species",
+   "range": "tg:InformationSource",
+   "source": "每筆來源",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#floweringIn",
+   "label": "flowering in",
+   "label_zh": "開花月份",
+   "comment": "Identifies a month of flowering.",
+   "domain": "tg:Species",
+   "range": "tg:Month",
+   "source": "平臺、iNaturalist、LLM 抽取",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#fruitingIn",
+   "label": "fruiting in",
+   "label_zh": "結果月份",
+   "comment": "Identifies a month of fruiting.",
+   "domain": "tg:Species",
+   "range": "tg:Month",
+   "source": "平臺、iNaturalist、LLM 抽取",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasBark",
+   "label": "has bark",
+   "label_zh": "具有樹皮性狀",
+   "comment": "Relates a species to a bark characteristic.",
+   "domain": "tg:Species",
+   "range": "tg:BarkTrait",
+   "source": "LLM 抽取",
+   "characteristics": [
+    "subproperty of tg:hasTrait"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasConservationStatus",
+   "label": "has conservation status",
+   "label_zh": "保育等級為",
+   "comment": "Identifies the conservation category of a species.",
+   "domain": "tg:Species",
+   "range": "tg:ConservationStatus",
+   "source": "TaiCOL",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasFlowerColor",
+   "label": "has flower color",
+   "label_zh": "具有花色",
+   "comment": "Identifies the flower color of a species.",
+   "domain": "tg:Species",
+   "range": "tg:FlowerColor",
+   "source": "LLM 抽取",
+   "characteristics": [
+    "subproperty of tg:hasTrait"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasFruitType",
+   "label": "has fruit type",
+   "label_zh": "具有果實類型",
+   "comment": "Identifies the fruit type of a species.",
+   "domain": "tg:Species",
+   "range": "tg:FruitType",
+   "source": "LLM 抽取",
+   "characteristics": [
+    "subproperty of tg:hasTrait"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasGrowthForm",
+   "label": "has growth form",
+   "label_zh": "具有生長型",
+   "comment": "Identifies the growth form of a species.",
+   "domain": "tg:Species",
+   "range": "tg:GrowthForm",
+   "source": "平臺",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasIndividual",
+   "label": "has individual",
+   "label_zh": "包含樹木",
+   "comment": "Identifies a tree or counted group located at the place.",
+   "domain": "tg:Place",
+   "range": "tg:Organism",
+   "source": "推論",
+   "characteristics": [
+    "inverse of tg:locatedIn"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasLeafArrangement",
+   "label": "has leaf arrangement",
+   "label_zh": "具有葉序",
+   "comment": "Identifies the arrangement of leaves along a stem.",
+   "domain": "tg:Species",
+   "range": "tg:LeafArrangement",
+   "source": "LLM 抽取",
+   "characteristics": [
+    "subproperty of tg:hasTrait"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasLeafHabit",
+   "label": "has leaf habit",
+   "label_zh": "具有葉性",
+   "comment": "Identifies seasonal leaf retention of a species.",
+   "domain": "tg:Species",
+   "range": "tg:LeafHabit",
+   "source": "平臺、LLM 抽取",
+   "characteristics": [
+    "tg:Species: maxCount 1"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasLeafType",
+   "label": "has leaf type",
+   "label_zh": "具有葉型",
+   "comment": "Identifies the leaf type of a species.",
+   "domain": "tg:Species",
+   "range": "tg:LeafType",
+   "source": "LLM 抽取",
+   "characteristics": [
+    "subproperty of tg:hasTrait"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasOriginStatus",
+   "label": "has origin status",
+   "label_zh": "具有原生性",
+   "comment": "Records biogeographic status in Taiwan.",
+   "domain": "tg:Species",
+   "range": "tg:OriginStatus",
+   "source": "TaiCOL",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasTrait",
+   "label": "has trait",
+   "label_zh": "具有性狀",
+   "comment": "Relates a species to a documented trait.",
+   "domain": "tg:Species",
+   "range": "tg:Trait",
+   "source": "LLM 抽取",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#hasUse",
+   "label": "has use",
+   "label_zh": "用途為",
+   "comment": "Relates a species to a documented human use.",
+   "domain": "tg:Species",
+   "range": "tg:Use",
+   "source": "Wikidata P366、LLM 抽取",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#linkedTo",
+   "label": "linked to",
+   "label_zh": "連結至場景",
+   "comment": "Connects scenes through a tour hotspot.",
+   "domain": "tg:Scene",
+   "range": "tg:Scene",
+   "source": "iStaging 熱點",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#locatedIn",
+   "label": "located in",
+   "label_zh": "所在地",
+   "comment": "Locates a tree or counted group at a place.",
+   "domain": "tg:Organism",
+   "range": "tg:Place",
+   "source": "清冊（座標、路段）",
+   "characteristics": [
+    "inverse of tg:hasIndividual"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#occursIn",
+   "label": "occurs in",
+   "label_zh": "分布於",
+   "comment": "Records species occurrence inferred from trees and containing places.",
+   "domain": "tg:Species",
+   "range": "tg:Place",
+   "source": "推論",
+   "characteristics": [
+    "property chain: inverse of tg:ofSpecies / tg:locatedIn / tg:partOf"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#ofSpecies",
+   "label": "of species",
+   "label_zh": "樹種",
+   "comment": "Identifies the species of a tree or counted group.",
+   "domain": "tg:Organism",
+   "range": "tg:Species",
+   "source": "清冊、校園",
+   "characteristics": [
+    "tg:PlantIndividual: minCount 1",
+    "tg:PlantIndividual: maxCount 1"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#parentTaxon",
+   "label": "parent taxon",
+   "label_zh": "上層分類群",
+   "comment": "Relates a taxon to a higher taxon in its lineage.",
+   "domain": "tg:Taxon",
+   "range": "tg:Taxon",
+   "source": "TaiCOL",
+   "characteristics": [
+    "transitive"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#partOf",
+   "label": "part of",
+   "label_zh": "隸屬地點",
+   "comment": "Relates a place to a containing place.",
+   "domain": "tg:Place",
+   "range": "tg:Place",
+   "source": "清冊（行政區）、校園",
+   "characteristics": [
+    "transitive"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#source",
+   "label": "source",
+   "label_zh": "資料出處",
+   "comment": "Links an assertion to its information source.",
+   "domain": "tg:Assertion",
+   "range": "tg:InformationSource",
+   "source": "溯源",
+   "characteristics": []
+  }
+ ],
+ "data_properties": [
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#dbhCm",
+   "label": "diameter at breast height (cm)",
+   "label_zh": "胸徑（公分）",
+   "comment": "Trunk diameter at breast height in centimetres.",
+   "domain": "tg:PlantIndividual",
+   "range": "xsd:decimal",
+   "source": "清冊",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#description",
+   "label": "description",
+   "label_zh": "描述",
+   "comment": "A species description or recommendation supplied by a source.",
+   "domain": "tg:Species",
+   "range": "xsd:string",
+   "source": "維基、平臺",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#gbifId",
+   "label": "GBIF identifier",
+   "label_zh": "GBIF 識別碼",
+   "comment": "The GBIF taxon identifier.",
+   "domain": "tg:Taxon",
+   "range": "xsd:string",
+   "source": "Wikidata",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#heightM",
+   "label": "tree height (m)",
+   "label_zh": "樹高（公尺）",
+   "comment": "Tree height in metres.",
+   "domain": "tg:PlantIndividual",
+   "range": "xsd:decimal",
+   "source": "清冊",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#inatId",
+   "label": "iNaturalist identifier",
+   "label_zh": "iNaturalist 識別碼",
+   "comment": "The iNaturalist taxon identifier.",
+   "domain": "tg:Taxon",
+   "range": "xsd:string",
+   "source": "Wikidata",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#inatObservationCount",
+   "label": "iNaturalist observation count",
+   "label_zh": "觀察筆數",
+   "comment": "Number of iNaturalist observations for the species.",
+   "domain": "tg:Species",
+   "range": "xsd:integer",
+   "source": "iNaturalist",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#individualCount",
+   "label": "individual count",
+   "label_zh": "株數",
+   "comment": "Number of trees in the inventory group.",
+   "domain": "tg:StreetTreeGroup",
+   "range": "xsd:integer",
+   "source": "清冊",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#issueDetail",
+   "label": "issue detail",
+   "label_zh": "問題詳情",
+   "comment": "A description of the detected data issue.",
+   "domain": "tg:DataIssue",
+   "range": "xsd:string",
+   "source": "推論",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#scientificName",
+   "label": "scientific name",
+   "label_zh": "正名",
+   "comment": "The accepted scientific name.",
+   "domain": "tg:Taxon",
+   "range": "xsd:string",
+   "source": "TaiCOL",
+   "characteristics": [
+    "tg:Species: minCount 1",
+    "tg:Species: maxCount 1"
+   ]
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#synonym",
+   "label": "synonym",
+   "label_zh": "異名",
+   "comment": "An alternative scientific name.",
+   "domain": "tg:Taxon",
+   "range": "xsd:string",
+   "source": "TaiCOL",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#taicolId",
+   "label": "TaiCOL identifier",
+   "label_zh": "臺灣物種名錄識別碼",
+   "comment": "The TaiCOL taxon identifier.",
+   "domain": "tg:Taxon",
+   "range": "xsd:string",
+   "source": "TaiCOL",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#twd97X",
+   "label": "TWD97 easting",
+   "label_zh": "TWD97 東坐標",
+   "comment": "Easting in the inventory TWD97 coordinate system.",
+   "domain": "tg:PlantIndividual",
+   "range": "xsd:decimal",
+   "source": "清冊",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#twd97Y",
+   "label": "TWD97 northing",
+   "label_zh": "TWD97 北坐標",
+   "comment": "Northing in the inventory TWD97 coordinate system.",
+   "domain": "tg:PlantIndividual",
+   "range": "xsd:decimal",
+   "source": "清冊",
+   "characteristics": []
+  },
+  {
+   "iri": "https://treegraph.kulimi.tw/ontology#wikidataQID",
+   "label": "Wikidata QID",
+   "label_zh": "維基數據識別碼",
+   "comment": "The Wikidata item identifier.",
+   "domain": "tg:Taxon",
+   "range": "xsd:string",
+   "source": "Wikidata",
+   "characteristics": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "Transitivity",
+   "kind": "owl",
+   "text": "Follow parentTaxon and partOf through successive parents.",
+   "example_fact": "Ficus microcarpa belongs to Moraceae through Ficus. NTUST is in Taipei through Daan."
+  },
+  {
+   "id": "OccurrenceChain",
+   "kind": "owl",
+   "text": "Follow inverse ofSpecies, locatedIn and partOf to infer occursIn.",
+   "example_fact": "A banyan on Xinsheng South Road occurs in Daan and, through Daan, in Taipei."
+  },
+  {
+   "id": "InverseLocation",
+   "kind": "owl",
+   "text": "locatedIn and hasIndividual are inverses.",
+   "example_fact": "A tree located on campus is an individual recorded for that campus."
+  },
+  {
+   "id": "EndemicIsNative",
+   "kind": "owl",
+   "text": "Every Endemic status is also Native.",
+   "example_fact": "The endemic status of the Taiwan golden-rain tree qualifies it for a native-species query."
+  },
+  {
+   "id": "DisjointStatuses",
+   "kind": "owl",
+   "text": "Native, Naturalized and Cultivated are pairwise disjoint, as are Evergreen, Deciduous and SemiDeciduous.",
+   "example_fact": "Typing one status as both Native and Naturalized violates disjointness."
+  },
+  {
+   "id": "Cardinality",
+   "kind": "shacl",
+   "text": "Each PlantIndividual has one ofSpecies. Each Species has one scientificName and at most one hasLeafHabit.",
+   "example_fact": "A species with two accepted scientific names fails validation."
+  },
+  {
+   "id": "OutdatedName",
+   "kind": "custom",
+   "text": "Flag an official scientific name that differs from the TaiCOL accepted name.",
+   "example_fact": "A campus page uses Artocarpus incisa for Artocarpus altilis."
+  },
+  {
+   "id": "NameInconsistency",
+   "kind": "custom",
+   "text": "Flag different Chinese names from different sources for one TaiCOL identifier.",
+   "example_fact": "Two sources give 臺灣欒樹 and 台灣欒樹 for the same identifier."
+  },
+  {
+   "id": "SourceConflict",
+   "kind": "custom",
+   "text": "Flag incompatible claims from distinct sources for one entity.",
+   "example_fact": "Two sources classify the same species as native and naturalized respectively."
+  }
+ ],
+ "alignments": [
+  {
+   "ours": "Alternative name",
+   "theirs": "skos:altLabel",
+   "relation": "label",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "Chinese name",
+   "theirs": "rdfs:label@zh-TW / skos:prefLabel",
+   "relation": "label",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "Species instance",
+   "theirs": "TaiCOL taxon_id",
+   "relation": "tg:taicolId",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "Species instance",
+   "theirs": "Wikidata item",
+   "relation": "owl:sameAs",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Assertion",
+   "theirs": "prov:Entity",
+   "relation": "rdfs:subClassOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Assertion",
+   "theirs": "rdf:Statement",
+   "relation": "rdfs:subClassOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:DataIssue",
+   "theirs": null,
+   "relation": "data issue hierarchy",
+   "reused_or_added": "added"
+  },
+  {
+   "ours": "tg:InformationSource",
+   "theirs": "prov:Entity",
+   "relation": "rdfs:subClassOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Occurrence",
+   "theirs": "dwc:Occurrence",
+   "relation": "rdfs:subClassOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Organism",
+   "theirs": "dwc:Organism",
+   "relation": "owl:equivalentClass",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:OriginStatus",
+   "theirs": null,
+   "relation": "disjoint origin categories",
+   "reused_or_added": "added"
+  },
+  {
+   "ours": "tg:Place",
+   "theirs": "schema:Place",
+   "relation": "owl:equivalentClass",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:PlantIndividual",
+   "theirs": "dsw:IndividualOrganism",
+   "relation": "rdfs:subClassOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Scene / tg:linkedTo",
+   "theirs": null,
+   "relation": "iStaging scenes and hotspots",
+   "reused_or_added": "added"
+  },
+  {
+   "ours": "tg:StreetTree / tg:CampusTree",
+   "theirs": null,
+   "relation": "local inventory and campus classes",
+   "reused_or_added": "added"
+  },
+  {
+   "ours": "tg:Taxon",
+   "theirs": "dwc:Taxon",
+   "relation": "owl:equivalentClass",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Trait",
+   "theirs": "<http://purl.obolibrary.org/obo/TO_0000387>",
+   "relation": "skos:closeMatch",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:Use",
+   "theirs": "skos:Concept",
+   "relation": "rdfs:subClassOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:assertedBy",
+   "theirs": "prov:wasDerivedFrom",
+   "relation": "rdfs:subPropertyOf",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:hasUse",
+   "theirs": "wdt:P366",
+   "relation": "owl:equivalentProperty",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:occursIn",
+   "theirs": null,
+   "relation": "species occurrence property chain",
+   "reused_or_added": "added"
+  },
+  {
+   "ours": "tg:parentTaxon",
+   "theirs": "wdt:P171",
+   "relation": "owl:equivalentProperty",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:partOf",
+   "theirs": "schema:containedInPlace",
+   "relation": "owl:equivalentProperty",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:scientificName",
+   "theirs": "dwc:scientificName",
+   "relation": "owl:equivalentProperty",
+   "reused_or_added": "reused"
+  },
+  {
+   "ours": "tg:scientificName",
+   "theirs": "wdt:P225",
+   "relation": "owl:equivalentProperty",
+   "reused_or_added": "reused"
+  }
+ ],
+ "field_mapping": [
+  {
+   "source": "清冊（臺北市）",
+   "field": "TreeType",
+   "maps_to": "Normalize 臺/台, resolve Species with TaiCOL and link each StreetTree via ofSpecies."
+  },
+  {
+   "source": "清冊（臺北市）",
+   "field": "Dist, Region",
+   "maps_to": "Create District and Road instances and link them with locatedIn and partOf."
+  },
+  {
+   "source": "清冊（臺北市）",
+   "field": "Diameter, TreeHeight, TWD97X/Y",
+   "maps_to": "dbhCm, heightM, twd97X, twd97Y"
+  },
+  {
+   "source": "清冊（新北市）",
+   "field": "town_na, road_na, site",
+   "maps_to": "Place each StreetTreeGroup on its road segment with locatedIn and connect places with partOf."
+  },
+  {
+   "source": "平臺",
+   "field": "common_name, scientific_name",
+   "maps_to": "Species labels and scientificName after TaiCOL resolution"
+  },
+  {
+   "source": "平臺",
+   "field": "growth_name, flower_phase, fruit_phase",
+   "maps_to": "hasGrowthForm, floweringIn, fruitingIn"
+  },
+  {
+   "source": "平臺",
+   "field": "announcement",
+   "maps_to": "description and source text for trait extraction"
+  },
+  {
+   "source": "TaiCOL",
+   "field": "taxon_id, simple_name, synonyms, higher_taxa, alien_type, is_endemic, redlist",
+   "maps_to": "taicolId, scientificName, synonym, parentTaxon, hasOriginStatus (including Endemic), hasConservationStatus"
+  },
+  {
+   "source": "Wikidata",
+   "field": "QID, P366, P3151",
+   "maps_to": "owl:sameAs, hasUse, inatId"
+  },
+  {
+   "source": "iNaturalist",
+   "field": "開花月份直方圖、觀察數",
+   "maps_to": "floweringIn, inatObservationCount"
+  },
+  {
+   "source": "維基",
+   "field": "條目全文",
+   "maps_to": "description and source text for hasTrait"
+  },
+  {
+   "source": "校園",
+   "field": "頁面標題、學名、別名、特徵、種植地點、區域分類",
+   "maps_to": "CampusTree, CampusZone, OfficialPage"
+  },
+  {
+   "source": "全景圖標註",
+   "field": "全景圖、植物、位置",
+   "maps_to": "Scene, depictedIn"
+  }
+ ],
+ "sources": [
+  {
+   "abbr": "清冊",
+   "what": "Taipei's inventory of 89,713 street and park trees and New Taipei's street-tree inventory",
+   "how": "Download CSV files from the government open-data platform."
+  },
+  {
+   "abbr": "校園",
+   "what": "NTUST General Affairs campus plant guide covering 23 species",
+   "how": "Read the species pages on the university website."
+  },
+  {
+   "abbr": "全景圖標註",
+   "what": "Plant observations in eight NTUST iStaging panoramas",
+   "how": "Team members identify plants in the panoramas."
+  },
+  {
+   "abbr": "TaiCOL",
+   "what": "Taiwan Catalogue of Life names, taxonomy, origin and conservation status",
+   "how": "Query the TaiCOL API."
+  },
+  {
+   "abbr": "Wikidata",
+   "what": "QIDs, GBIF and iNaturalist identifiers, and recorded uses",
+   "how": "Query Wikidata with SPARQL."
+  },
+  {
+   "abbr": "iNaturalist",
+   "what": "Taiwan observations and flowering-month distributions",
+   "how": "Query the iNaturalist API."
+  },
+  {
+   "abbr": "平臺",
+   "what": "Forestry and Nature Conservation Agency platform describing 133 native trees",
+   "how": "Read the platform's species query results."
+  },
+  {
+   "abbr": "維基",
+   "what": "Full text of Chinese Wikipedia species articles",
+   "how": "Query the MediaWiki API."
+  },
+  {
+   "abbr": "LLM 抽取",
+   "what": "Traits extracted from Wikipedia and forestry platform text",
+   "how": "Constrain the model to enumerated values and retain the source sentence."
+  },
+  {
+   "abbr": "推論",
+   "what": "Facts inferred by the rules in section 4",
+   "how": "Apply OWL RL reasoning."
+  },
+  {
+   "abbr": "網站學名",
+   "what": "Scientific name printed in the campus plant guide",
+   "how": "Read the scientific name from the campus page."
+  },
+  {
+   "abbr": "iStaging",
+   "what": "Hotspot links in the NTUST virtual tour",
+   "how": "Read the links in the iStaging editor."
+  }
+ ],
+ "counts": {
+  "classes": 59,
+  "object_properties": 26,
+  "data_properties": 14,
+  "rules": 9,
+  "alignments": 25
+ }
+}

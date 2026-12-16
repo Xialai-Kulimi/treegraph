@@ -1,0 +1,276 @@
+{
+ "sources": [
+  {
+   "name": "taipei",
+   "rows": 89713,
+   "fields": [
+    "TreeID",
+    "Dist",
+    "Region",
+    "RegionRemark",
+    "TreeType",
+    "Diameter",
+    "TreeHeight",
+    "SurveyDate",
+    "TWD97X",
+    "TWD97Y",
+    "UpdDate"
+   ],
+   "license": "OGDL 1.0",
+   "fetched_at": "2026-12-16T09:39:29.178778+00:00"
+  },
+  {
+   "name": "newtaipei",
+   "rows": 545,
+   "fields": [
+    "town_na",
+    "site",
+    "road_na",
+    "tree_1",
+    "tree_2",
+    "tree_3",
+    "tree_4",
+    "tree_5",
+    "tree_6",
+    "tree_7",
+    "tree_8",
+    "tree_9",
+    "tree_10",
+    "tree_11",
+    "tree_12",
+    "tree_13",
+    "tree_14",
+    "tree_15",
+    "tree_16",
+    "tree_17",
+    "tree_18",
+    "tree_19",
+    "tree_20",
+    "tree_21",
+    "tree_22"
+   ],
+   "license": "OGDL 1.0",
+   "fetched_at": "2026-12-16T09:39:29.182575+00:00"
+  },
+  {
+   "name": "forestry",
+   "rows": 133,
+   "fields": [
+    "sid",
+    "url",
+    "common_name",
+    "scientific_name",
+    "announcement",
+    "flower_phase",
+    "fruit_phase",
+    "growth_name",
+    "photo"
+   ],
+   "license": "All rights reserved",
+   "fetched_at": "2026-12-16T09:39:29.186936+00:00"
+  },
+  {
+   "name": "campus",
+   "rows": 23,
+   "fields": [
+    "區域分類",
+    "名稱",
+    "內文名稱",
+    "學名",
+    "別名",
+    "特徵",
+    "補充說明",
+    "種植地點",
+    "圖片網址",
+    "page_url"
+   ],
+   "license": "No open license specified",
+   "fetched_at": "2026-12-16T09:39:29.194607+00:00"
+  }
+ ],
+ "missing_rates": {
+  "taipei": {
+   "TreeID": 0.0,
+   "Dist": 0.0,
+   "Region": 0.0,
+   "RegionRemark": 0.3133659558815333,
+   "TreeType": 0.0001894931615262002,
+   "Diameter": 0.0,
+   "TreeHeight": 0.0,
+   "SurveyDate": 1.1146656560364718e-05,
+   "TWD97X": 0.0,
+   "TWD97Y": 0.0,
+   "UpdDate": 0.0
+  },
+  "newtaipei": {
+   "town_na": 0.0,
+   "site": 0.0,
+   "road_na": 0.0,
+   "tree_1": 0.8954128440366973,
+   "tree_2": 0.9192660550458716,
+   "tree_3": 0.998165137614679,
+   "tree_4": 0.9743119266055046,
+   "tree_5": 1.0,
+   "tree_6": 0.9779816513761468,
+   "tree_7": 0.9963302752293578,
+   "tree_8": 0.618348623853211,
+   "tree_9": 0.9724770642201835,
+   "tree_10": 0.9926605504587156,
+   "tree_11": 0.7467889908256881,
+   "tree_12": 0.6605504587155964,
+   "tree_13": 0.9247706422018349,
+   "tree_14": 0.8477064220183487,
+   "tree_15": 0.9889908256880734,
+   "tree_16": 0.963302752293578,
+   "tree_17": 0.9174311926605505,
+   "tree_18": 0.9321100917431193,
+   "tree_19": 0.9834862385321101,
+   "tree_20": 0.9761467889908257,
+   "tree_21": 0.998165137614679,
+   "tree_22": 0.9284403669724771,
+   "tree_23": 0.998165137614679,
+   "tree_24": 0.9651376146788991,
+   "tree_25": 0.9908256880733946,
+   "tree_26": 0.9908256880733946,
+   "tree_27": 0.9614678899082569
+  },
+  "forestry": {
+   "sid": 0.0,
+   "url": 0.0,
+   "common_name": 0.0,
+   "scientific_name": 0.0,
+   "announcement": 0.0,
+   "flower_phase": 0.0,
+   "fruit_phase": 0.0,
+   "growth_name": 0.0,
+   "photo": 0.0
+  },
+  "campus": {
+   "區域分類": 0.0,
+   "名稱": 0.0,
+   "內文名稱": 0.0,
+   "學名": 0.0,
+   "別名": 0.0,
+   "特徵": 0.0,
+   "補充說明": 0.8695652173913043,
+   "種植地點": 0.0,
+   "圖片網址": 0.0,
+   "page_url": 0.0
+  }
+ },
+ "top_species": [
+  {
+   "species_name": "榕樹",
+   "count": 10509
+  },
+  {
+   "species_name": "茄苳",
+   "count": 10133
+  },
+  {
+   "species_name": "樟樹",
+   "count": 8370
+  },
+  {
+   "species_name": "楓香",
+   "count": 7617
+  },
+  {
+   "species_name": "臺灣欒樹",
+   "count": 6293
+  },
+  {
+   "species_name": "白千層",
+   "count": 4357
+  },
+  {
+   "species_name": "黑板樹",
+   "count": 3968
+  },
+  {
+   "species_name": "小葉欖仁",
+   "count": 2805
+  },
+  {
+   "species_name": "大花紫薇",
+   "count": 2214
+  },
+  {
+   "species_name": "水黃皮",
+   "count": 2005
+  },
+  {
+   "species_name": "苦楝",
+   "count": 1804
+  },
+  {
+   "species_name": "光蠟樹",
+   "count": 1784
+  },
+  {
+   "species_name": "大王椰子",
+   "count": 1778
+  },
+  {
+   "species_name": "木棉",
+   "count": 1670
+  },
+  {
+   "species_name": "菩提樹",
+   "count": 1365
+  },
+  {
+   "species_name": "山櫻花",
+   "count": 1225
+  },
+  {
+   "species_name": "紫薇",
+   "count": 1022
+  },
+  {
+   "species_name": "盾柱木",
+   "count": 868
+  },
+  {
+   "species_name": "烏桕",
+   "count": 865
+  },
+  {
+   "species_name": "阿勃勒",
+   "count": 775
+  }
+ ],
+ "species_per_district": {
+  "中山區": 109,
+  "中正區": 75,
+  "信義區": 106,
+  "內湖區": 94,
+  "北投區": 149,
+  "南港區": 137,
+  "士林區": 167,
+  "大同區": 112,
+  "大安區": 146,
+  "文山區": 123,
+  "松山區": 91,
+  "萬華區": 72
+ },
+ "cleaning_steps": [
+  {
+   "step": "normalize_zh",
+   "before_example": "馬拉巴栗",
+   "after_example": "馬拉巴慄",
+   "affected_rows": 520
+  },
+  {
+   "step": "normalize_sci",
+   "before_example": "Ligustrum liukiuense Koidz.",
+   "after_example": "Ligustrum liukiuense",
+   "affected_rows": 148
+  }
+ ],
+ "coverage": {
+  "wikipedia": 0.82,
+  "flowering": 0.64,
+  "wikidata_qid": 0.93
+ }
+}

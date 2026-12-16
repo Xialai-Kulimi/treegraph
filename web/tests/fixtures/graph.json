@@ -1,0 +1,175 @@
+{
+ "nodes": [
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "label": "榕樹",
+    "type": "Taxon"
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/g-Ficus",
+    "label": "榕屬 Ficus",
+    "type": "Genus"
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "label": "桑科 Moraceae",
+    "type": "Family"
+   }
+  },
+  {
+   "data": {
+    "id": "p-daan",
+    "label": "大安區",
+    "type": "District"
+   }
+  },
+  {
+   "data": {
+    "id": "p-tpe",
+    "label": "臺北市",
+    "type": "City"
+   }
+  },
+  {
+   "data": {
+    "id": "m4",
+    "label": "April",
+    "type": "Month"
+   }
+  },
+  {
+   "data": {
+    "id": "tr-ev",
+    "label": "Evergreen",
+    "type": "Trait"
+   }
+  },
+  {
+   "data": {
+    "id": "src-wiki",
+    "label": "Wikipedia",
+    "type": "Source"
+   }
+  },
+  {
+   "data": {
+    "id": "iss1",
+    "label": "NameInconsistency",
+    "type": "DataIssue"
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0040269",
+    "label": "麵包樹",
+    "type": "Taxon"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-parentTaxon-https://treegraph.kulimi.tw/id/species/g-Ficus",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "https://treegraph.kulimi.tw/id/species/g-Ficus",
+    "label": "parentTaxon",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/g-Ficus-parentTaxon-https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "source": "https://treegraph.kulimi.tw/id/species/g-Ficus",
+    "target": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "label": "parentTaxon",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-parentTaxon-https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "label": "parentTaxon",
+    "inferred": true
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-occursIn-p-daan",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "p-daan",
+    "label": "occursIn",
+    "inferred": true
+   }
+  },
+  {
+   "data": {
+    "id": "p-daan-partOf-p-tpe",
+    "source": "p-daan",
+    "target": "p-tpe",
+    "label": "partOf",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-occursIn-p-tpe",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "p-tpe",
+    "label": "occursIn",
+    "inferred": true
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-floweringIn-m4",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "m4",
+    "label": "floweringIn",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-hasLeafHabit-tr-ev",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "tr-ev",
+    "label": "hasLeafHabit",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0046305-describedBy-src-wiki",
+    "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "target": "src-wiki",
+    "label": "describedBy",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "iss1-aboutEntity-https://treegraph.kulimi.tw/id/species/t0046305",
+    "source": "iss1",
+    "target": "https://treegraph.kulimi.tw/id/species/t0046305",
+    "label": "aboutEntity",
+    "inferred": false
+   }
+  },
+  {
+   "data": {
+    "id": "https://treegraph.kulimi.tw/id/species/t0040269-parentTaxon-https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "source": "https://treegraph.kulimi.tw/id/species/t0040269",
+    "target": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+    "label": "parentTaxon",
+    "inferred": true
+   }
+  }
+ ]
+}

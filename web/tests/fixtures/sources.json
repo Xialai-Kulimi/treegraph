@@ -1,0 +1,189 @@
+{
+ "sources": [
+  {
+   "name": "taipei",
+   "rows": 89713,
+   "fields": [
+    "TreeID",
+    "Dist",
+    "Region",
+    "RegionRemark",
+    "TreeType",
+    "Diameter",
+    "TreeHeight",
+    "SurveyDate",
+    "TWD97X",
+    "TWD97Y",
+    "UpdDate"
+   ],
+   "license": "OGDL 1.0",
+   "fetched_at": "2026-12-16T09:39:29.178778+00:00"
+  },
+  {
+   "name": "newtaipei",
+   "rows": 545,
+   "fields": [
+    "town_na",
+    "site",
+    "road_na",
+    "tree_1",
+    "tree_2",
+    "tree_3",
+    "tree_4",
+    "tree_5",
+    "tree_6",
+    "tree_7",
+    "tree_8",
+    "tree_9",
+    "tree_10",
+    "tree_11",
+    "tree_12",
+    "tree_13",
+    "tree_14",
+    "tree_15",
+    "tree_16",
+    "tree_17",
+    "tree_18",
+    "tree_19",
+    "tree_20",
+    "tree_21",
+    "tree_22"
+   ],
+   "license": "OGDL 1.0",
+   "fetched_at": "2026-12-16T09:39:29.182575+00:00"
+  },
+  {
+   "name": "forestry",
+   "rows": 133,
+   "fields": [
+    "sid",
+    "url",
+    "common_name",
+    "scientific_name",
+    "announcement",
+    "flower_phase",
+    "fruit_phase",
+    "growth_name",
+    "photo"
+   ],
+   "license": "All rights reserved",
+   "fetched_at": "2026-12-16T09:39:29.186936+00:00"
+  },
+  {
+   "name": "campus",
+   "rows": 23,
+   "fields": [
+    "區域分類",
+    "名稱",
+    "內文名稱",
+    "學名",
+    "別名",
+    "特徵",
+    "補充說明",
+    "種植地點",
+    "圖片網址",
+    "page_url"
+   ],
+   "license": "No open license specified",
+   "fetched_at": "2026-12-16T09:39:29.194607+00:00"
+  }
+ ],
+ "abbreviations": [
+  {
+   "abbr": "清冊",
+   "what": "Taipei's inventory of 89,713 street and park trees and New Taipei's street-tree inventory",
+   "how": "Download CSV files from the government open-data platform."
+  },
+  {
+   "abbr": "校園",
+   "what": "NTUST General Affairs campus plant guide covering 23 species",
+   "how": "Read the species pages on the university website."
+  },
+  {
+   "abbr": "全景圖標註",
+   "what": "Plant observations in eight NTUST iStaging panoramas",
+   "how": "Team members identify plants in the panoramas."
+  },
+  {
+   "abbr": "TaiCOL",
+   "what": "Taiwan Catalogue of Life names, taxonomy, origin and conservation status",
+   "how": "Query the TaiCOL API."
+  },
+  {
+   "abbr": "Wikidata",
+   "what": "QIDs, GBIF and iNaturalist identifiers, and recorded uses",
+   "how": "Query Wikidata with SPARQL."
+  },
+  {
+   "abbr": "iNaturalist",
+   "what": "Taiwan observations and flowering-month distributions",
+   "how": "Query the iNaturalist API."
+  },
+  {
+   "abbr": "平臺",
+   "what": "Forestry and Nature Conservation Agency platform describing 133 native trees",
+   "how": "Read the platform's species query results."
+  },
+  {
+   "abbr": "維基",
+   "what": "Full text of Chinese Wikipedia species articles",
+   "how": "Query the MediaWiki API."
+  },
+  {
+   "abbr": "LLM 抽取",
+   "what": "Traits extracted from Wikipedia and forestry platform text",
+   "how": "Constrain the model to enumerated values and retain the source sentence."
+  },
+  {
+   "abbr": "推論",
+   "what": "Facts inferred by the rules in section 4",
+   "how": "Apply OWL RL reasoning."
+  },
+  {
+   "abbr": "網站學名",
+   "what": "Scientific name printed in the campus plant guide",
+   "how": "Read the scientific name from the campus page."
+  },
+  {
+   "abbr": "iStaging",
+   "what": "Hotspot links in the NTUST virtual tour",
+   "how": "Read the links in the iStaging editor."
+  }
+ ],
+ "samples": {
+  "taipei": {
+   "TreeID": "BT0614021096",
+   "Dist": "士林區",
+   "Region": "文林路",
+   "RegionRemark": "東側人行道",
+   "TreeType": "榕樹",
+   "Diameter": "54",
+   "TreeHeight": "16",
+   "SurveyDate": "2022-11-18",
+   "TWD97X": "302404.92",
+   "TWD97Y": "2777358.41",
+   "UpdDate": "2026-12-16 14:22:27"
+  },
+  "newtaipei": {
+   "town_na": "八里區",
+   "site": "人行道",
+   "road_na": "商港一路",
+   "tree_1": "14",
+   "tree_14": "78",
+   "tree_17": "4"
+  },
+  "forestry": {
+   "common_name": "榕樹",
+   "scientific_name": "Ficus microcarpa L. f.",
+   "flower_phase": "4-6月",
+   "fruit_phase": "7-10月",
+   "growth_name": "喬木"
+  },
+  "campus": {
+   "名稱": "榕樹",
+   "學名": "Ficus microcarpa L. f.",
+   "區域分類": "行政大樓前",
+   "種植地點": "行政大樓前廣場"
+  }
+ }
+}

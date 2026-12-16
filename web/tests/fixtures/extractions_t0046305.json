@@ -1,0 +1,63 @@
+{
+ "taxon_id": "t0046305",
+ "sources": [
+  {
+   "source_id": "wiki",
+   "text": "榕樹為常綠大喬木，高可達二十公尺，具氣生根。葉互生，革質，橢圓形至倒卵形。隱花果腋生，成熟時由黃轉紅至紫黑色。花期四至六月。常作行道樹與庭園樹。"
+  },
+  {
+   "source_id": "forestry",
+   "text": "常綠喬木，枝幹具下垂氣生根，葉革質全緣。"
+  }
+ ],
+ "accepted": [
+  {
+   "predicate": "tg:hasLeafHabit",
+   "value": "tg:Evergreen",
+   "value_label": "Evergreen",
+   "source_id": "wiki",
+   "evidence": "榕樹為常綠大喬木"
+  },
+  {
+   "predicate": "tg:hasLeafArrangement",
+   "value": "tg:Alternate",
+   "value_label": "Alternate",
+   "source_id": "wiki",
+   "evidence": "葉互生"
+  },
+  {
+   "predicate": "tg:floweringIn",
+   "value": "tg:April",
+   "value_label": "April",
+   "source_id": "wiki",
+   "evidence": "花期四至六月"
+  },
+  {
+   "predicate": "tg:hasUse",
+   "value": "tg:StreetTree",
+   "value_label": "Street tree",
+   "source_id": "wiki",
+   "evidence": "常作行道樹與庭園樹"
+  }
+ ],
+ "rejected": [
+  {
+   "fact": {
+    "predicate": "tg:hasFlowerColor",
+    "value": "purple-black",
+    "source_id": "wiki",
+    "evidence": "成熟時由黃轉紅至紫黑色"
+   },
+   "reason": "value not in FlowerColor enumeration (this sentence describes the fig, not the flower)"
+  },
+  {
+   "fact": {
+    "predicate": "tg:maxHeightM",
+    "value": "20",
+    "source_id": "wiki",
+    "evidence": "高可達三十公尺"
+   },
+   "reason": "evidence not found in source text"
+  }
+ ]
+}

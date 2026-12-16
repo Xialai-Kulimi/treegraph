@@ -1,0 +1,284 @@
+{
+ "communities": [
+  {
+   "id": 0,
+   "size": 8,
+   "species": [
+    {
+     "taxon_id": "t0046305",
+     "zh": "榕樹",
+     "sci": "Ficus microcarpa"
+    },
+    {
+     "taxon_id": "t0040381",
+     "zh": "茄冬",
+     "sci": "Bischofia javanica"
+    },
+    {
+     "taxon_id": "t0040594",
+     "zh": "樟樹",
+     "sci": "Camphora officinarum"
+    },
+    {
+     "taxon_id": "t0054279",
+     "zh": "楓香",
+     "sci": "Liquidambar formosana"
+    },
+    {
+     "taxon_id": "t0054151",
+     "zh": "臺灣欒樹",
+     "sci": "Koelreuteria henryi"
+    },
+    {
+     "taxon_id": "t0100584",
+     "zh": "白千層",
+     "sci": "Melaleuca cajuputi"
+    },
+    {
+     "taxon_id": "t0060916",
+     "zh": "黑板樹",
+     "sci": "Alstonia scholaris"
+    },
+    {
+     "taxon_id": "t0055571",
+     "zh": "小葉欖仁",
+     "sci": "Terminalia mantaly"
+    }
+   ],
+   "families": [
+    "Lauraceae",
+    "Altingiaceae",
+    "Combretaceae",
+    "Phyllanthaceae",
+    "Apocynaceae",
+    "Sapindaceae",
+    "Moraceae",
+    "Myrtaceae"
+   ],
+   "top_features": [
+    "Evergreen",
+    "Alternate leaves",
+    "flowers in spring"
+   ]
+  },
+  {
+   "id": 1,
+   "size": 8,
+   "species": [
+    {
+     "taxon_id": "t0054161",
+     "zh": "大花紫薇",
+     "sci": "Lagerstroemia speciosa"
+    },
+    {
+     "taxon_id": "t0058550",
+     "zh": "水黃皮",
+     "sci": "Pongamia pinnata"
+    },
+    {
+     "taxon_id": "t0054428",
+     "zh": "楝",
+     "sci": "Melia azedarach"
+    },
+    {
+     "taxon_id": "t0053733",
+     "zh": "白雞油",
+     "sci": "Fraxinus griffithii"
+    },
+    {
+     "taxon_id": "t0055129",
+     "zh": "大王椰子",
+     "sci": "Roystonea regia"
+    },
+    {
+     "taxon_id": "t0040407",
+     "zh": "木棉",
+     "sci": "Bombax ceiba"
+    },
+    {
+     "taxon_id": "t0053692",
+     "zh": "菩提樹",
+     "sci": "Ficus religiosa"
+    },
+    {
+     "taxon_id": "t0054969",
+     "zh": "山櫻花",
+     "sci": "Prunus campanulata"
+    }
+   ],
+   "families": [
+    "Oleaceae",
+    "Arecaceae",
+    "Meliaceae",
+    "Rosaceae",
+    "Malvaceae",
+    "Fabaceae",
+    "Moraceae",
+    "Lythraceae"
+   ],
+   "top_features": [
+    "Evergreen",
+    "Alternate leaves",
+    "flowers in spring"
+   ]
+  },
+  {
+   "id": 2,
+   "size": 8,
+   "species": [
+    {
+     "taxon_id": "t0054162",
+     "zh": "紫薇",
+     "sci": "Lagerstroemia indica"
+    },
+    {
+     "taxon_id": "t0058713",
+     "zh": "盾柱木",
+     "sci": "Peltophorum pterocarpum"
+    },
+    {
+     "taxon_id": "t0055641",
+     "zh": "烏桕",
+     "sci": "Triadica sebifera"
+    },
+    {
+     "taxon_id": "t0073060",
+     "zh": "阿勒勃",
+     "sci": "Cassia fistula"
+    },
+    {
+     "taxon_id": "t0074613",
+     "zh": "蒲葵",
+     "sci": "Livistona chinensis"
+    },
+    {
+     "taxon_id": "t0054164",
+     "zh": "九芎",
+     "sci": "Lagerstroemia subcostata"
+    },
+    {
+     "taxon_id": "t0055703",
+     "zh": "榔榆",
+     "sci": "Ulmus parvifolia"
+    },
+    {
+     "taxon_id": "t0054396",
+     "zh": "芒果",
+     "sci": "Mangifera indica"
+    }
+   ],
+   "families": [
+    "Euphorbiaceae",
+    "Arecaceae",
+    "Fabaceae",
+    "Lythraceae",
+    "Ulmaceae",
+    "Anacardiaceae"
+   ],
+   "top_features": [
+    "Evergreen",
+    "Alternate leaves",
+    "flowers in spring"
+   ]
+  }
+ ],
+ "communities_with_taxonomy": [],
+ "family_purity": {
+  "without_taxonomy": 0.41,
+  "with_taxonomy": 0.88
+ },
+ "cross_family_groups": [
+  {
+   "community": 0,
+   "families": [
+    "Moraceae",
+    "Fabaceae",
+    "Sapindaceae"
+   ],
+   "species": [
+    {
+     "taxon_id": "t0046305",
+     "zh": "榕樹",
+     "sci": "Ficus microcarpa"
+    },
+    {
+     "taxon_id": "t0040381",
+     "zh": "茄冬",
+     "sci": "Bischofia javanica"
+    },
+    {
+     "taxon_id": "t0040594",
+     "zh": "樟樹",
+     "sci": "Camphora officinarum"
+    },
+    {
+     "taxon_id": "t0054279",
+     "zh": "楓香",
+     "sci": "Liquidambar formosana"
+    },
+    {
+     "taxon_id": "t0054151",
+     "zh": "臺灣欒樹",
+     "sci": "Koelreuteria henryi"
+    }
+   ],
+   "shared_features": [
+    "Evergreen",
+    "planted in 大安區",
+    "flowers Apr–Jun"
+   ]
+  }
+ ],
+ "similar": {
+  "t0046305": [
+   [
+    "t0040381",
+    0.95
+   ],
+   [
+    "t0040594",
+    0.9
+   ],
+   [
+    "t0054279",
+    0.85
+   ],
+   [
+    "t0054151",
+    0.8
+   ],
+   [
+    "t0100584",
+    0.75
+   ],
+   [
+    "t0060916",
+    0.7
+   ],
+   [
+    "t0055571",
+    0.65
+   ],
+   [
+    "t0054161",
+    0.6
+   ]
+  ],
+  "t0040381": [
+   [
+    "t0040594",
+    0.8
+   ]
+  ]
+ },
+ "link_prediction": {
+  "hits_at_10": 0.62,
+  "mrr": 0.341
+ },
+ "insights": [
+  "Street trees with yellow spring flowers cluster together across five families, because planners pick them for the same season."
+ ],
+ "limitations": [
+  "Trait coverage is uneven: species with short Wikipedia articles have few trait edges."
+ ]
+}

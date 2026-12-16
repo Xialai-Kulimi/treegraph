@@ -1,0 +1,409 @@
+{
+ "species": {
+  "taxon_id": "t0046305",
+  "accepted_name": "Ficus microcarpa",
+  "zh_label": "榕樹",
+  "cultivar_of": null,
+  "sources": [
+   "taipei"
+  ],
+  "is_endemic": false,
+  "alt_labels": [
+   "正榕"
+  ],
+  "synonyms": [
+   "Ficus microcarpum",
+   "Ficus retusa",
+   "Ficus thonningii"
+  ],
+  "alien_type": "native",
+  "name_author": "L.f.",
+  "redlist": "NLC",
+  "rank": "Species",
+  "genus": "Ficus",
+  "genus_zh": "榕屬",
+  "family": "Moraceae",
+  "family_zh": "桑科",
+  "order": "Rosales",
+  "order_zh": "薔薇目",
+  "wikidata_qid": "Q311223"
+ },
+ "extractions": {
+  "accepted": [
+   {
+    "predicate": "tg:hasLeafHabit",
+    "value": "tg:Evergreen",
+    "value_label": "Evergreen",
+    "source_id": "wiki",
+    "evidence": "榕樹為常綠大喬木"
+   },
+   {
+    "predicate": "tg:hasLeafArrangement",
+    "value": "tg:Alternate",
+    "value_label": "Alternate",
+    "source_id": "wiki",
+    "evidence": "葉互生"
+   },
+   {
+    "predicate": "tg:floweringIn",
+    "value": "tg:April",
+    "value_label": "April",
+    "source_id": "wiki",
+    "evidence": "花期四至六月"
+   },
+   {
+    "predicate": "tg:hasUse",
+    "value": "tg:StreetTree",
+    "value_label": "Street tree",
+    "source_id": "wiki",
+    "evidence": "常作行道樹與庭園樹"
+   }
+  ],
+  "rejected": [
+   {
+    "fact": {
+     "predicate": "tg:hasFlowerColor",
+     "value": "purple-black",
+     "source_id": "wiki",
+     "evidence": "成熟時由黃轉紅至紫黑色"
+    },
+    "reason": "value not in FlowerColor enumeration (this sentence describes the fig, not the flower)"
+   },
+   {
+    "fact": {
+     "predicate": "tg:maxHeightM",
+     "value": "20",
+     "source_id": "wiki",
+     "evidence": "高可達三十公尺"
+    },
+    "reason": "evidence not found in source text"
+   }
+  ]
+ },
+ "traits": [
+  {
+   "predicate": "tg:hasLeafHabit",
+   "predicate_label": "Leaf habit",
+   "value": "tg:Evergreen",
+   "value_label": "Evergreen",
+   "source": "forestry"
+  },
+  {
+   "predicate": "tg:hasLeafArrangement",
+   "predicate_label": "Leaf arrangement",
+   "value": "tg:Alternate",
+   "value_label": "Alternate",
+   "source": "llm"
+  },
+  {
+   "predicate": "tg:hasGrowthForm",
+   "predicate_label": "Growth form",
+   "value": "tg:Tree",
+   "value_label": "Tree",
+   "source": "forestry"
+  }
+ ],
+ "flowering": {
+  "inaturalist": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "forestry": [
+   4,
+   5,
+   6
+  ],
+  "llm": [
+   4,
+   5,
+   6
+  ]
+ },
+ "fruiting": {
+  "forestry": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "llm": []
+ },
+ "districts": [
+  {
+   "city": "臺北市",
+   "district": "大安區",
+   "count": 1204
+  },
+  {
+   "city": "臺北市",
+   "district": "中山區",
+   "count": 980
+  },
+  {
+   "city": "臺北市",
+   "district": "信義區",
+   "count": 870
+  },
+  {
+   "city": "臺北市",
+   "district": "士林區",
+   "count": 760
+  },
+  {
+   "city": "臺北市",
+   "district": "內湖區",
+   "count": 640
+  },
+  {
+   "city": "臺北市",
+   "district": "北投區",
+   "count": 512
+  }
+ ],
+ "campus": [
+  {
+   "zone": "行政大樓前",
+   "scene_ids": [
+    "S01",
+    "S02"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "type": "NameInconsistency",
+   "entity": "https://treegraph.kulimi.tw/id/species/t0046305",
+   "detail": "Written as 榕樹 and 正榕 in different sources.",
+   "sources": [
+    "taipei",
+    "campus"
+   ],
+   "entity_label": "榕樹",
+   "taxon_id": "t0046305"
+  },
+  {
+   "type": "SourceConflict",
+   "entity": "https://treegraph.kulimi.tw/id/species/t0046305",
+   "detail": "Flowering: forestry says Apr–Jun, iNaturalist peaks May–Aug.",
+   "sources": [
+    "forestry",
+    "inaturalist"
+   ],
+   "entity_label": "榕樹",
+   "taxon_id": "t0046305"
+  }
+ ],
+ "similar": [
+  {
+   "taxon_id": "t0040381",
+   "zh_label": "茄冬",
+   "score": 0.95
+  },
+  {
+   "taxon_id": "t0040594",
+   "zh_label": "樟樹",
+   "score": 0.9
+  },
+  {
+   "taxon_id": "t0054279",
+   "zh_label": "楓香",
+   "score": 0.85
+  },
+  {
+   "taxon_id": "t0054151",
+   "zh_label": "臺灣欒樹",
+   "score": 0.8
+  },
+  {
+   "taxon_id": "t0100584",
+   "zh_label": "白千層",
+   "score": 0.75
+  },
+  {
+   "taxon_id": "t0060916",
+   "zh_label": "黑板樹",
+   "score": 0.7
+  }
+ ],
+ "community": {
+  "id": 0,
+  "size": 8
+ },
+ "graph": {
+  "nodes": [
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "label": "榕樹",
+     "type": "Taxon"
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/g-Ficus",
+     "label": "榕屬 Ficus",
+     "type": "Genus"
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "label": "桑科 Moraceae",
+     "type": "Family"
+    }
+   },
+   {
+    "data": {
+     "id": "p-daan",
+     "label": "大安區",
+     "type": "District"
+    }
+   },
+   {
+    "data": {
+     "id": "p-tpe",
+     "label": "臺北市",
+     "type": "City"
+    }
+   },
+   {
+    "data": {
+     "id": "m4",
+     "label": "April",
+     "type": "Month"
+    }
+   },
+   {
+    "data": {
+     "id": "tr-ev",
+     "label": "Evergreen",
+     "type": "Trait"
+    }
+   },
+   {
+    "data": {
+     "id": "src-wiki",
+     "label": "Wikipedia",
+     "type": "Source"
+    }
+   },
+   {
+    "data": {
+     "id": "iss1",
+     "label": "NameInconsistency",
+     "type": "DataIssue"
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0040269",
+     "label": "麵包樹",
+     "type": "Taxon"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-parentTaxon-https://treegraph.kulimi.tw/id/species/g-Ficus",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "https://treegraph.kulimi.tw/id/species/g-Ficus",
+     "label": "parentTaxon",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/g-Ficus-parentTaxon-https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "source": "https://treegraph.kulimi.tw/id/species/g-Ficus",
+     "target": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "label": "parentTaxon",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-parentTaxon-https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "label": "parentTaxon",
+     "inferred": true
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-occursIn-p-daan",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "p-daan",
+     "label": "occursIn",
+     "inferred": true
+    }
+   },
+   {
+    "data": {
+     "id": "p-daan-partOf-p-tpe",
+     "source": "p-daan",
+     "target": "p-tpe",
+     "label": "partOf",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-occursIn-p-tpe",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "p-tpe",
+     "label": "occursIn",
+     "inferred": true
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-floweringIn-m4",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "m4",
+     "label": "floweringIn",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-hasLeafHabit-tr-ev",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "tr-ev",
+     "label": "hasLeafHabit",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0046305-describedBy-src-wiki",
+     "source": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "target": "src-wiki",
+     "label": "describedBy",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "iss1-aboutEntity-https://treegraph.kulimi.tw/id/species/t0046305",
+     "source": "iss1",
+     "target": "https://treegraph.kulimi.tw/id/species/t0046305",
+     "label": "aboutEntity",
+     "inferred": false
+    }
+   },
+   {
+    "data": {
+     "id": "https://treegraph.kulimi.tw/id/species/t0040269-parentTaxon-https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "source": "https://treegraph.kulimi.tw/id/species/t0040269",
+     "target": "https://treegraph.kulimi.tw/id/species/f-Moraceae",
+     "label": "parentTaxon",
+     "inferred": true
+    }
+   }
+  ]
+ }
+}
