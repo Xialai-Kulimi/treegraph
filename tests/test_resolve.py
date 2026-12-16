@@ -83,6 +83,6 @@ def test_common_name_rank_across_pages(taicol, tmp_path):
 
 def test_zh_variants_cover_parentheses_and_tai():
     from treegraph.resolve import _zh_variants
-    v = _zh_variants("臺灣海棗(刺葵)")
+    v = _zh_variants("臺灣海棗刺葵", "台灣海棗(刺葵)")
     assert "臺灣海棗" in v and "台灣海棗" in v and "刺葵" in v
     assert "台灣櫸" in _zh_variants("臺灣櫸")

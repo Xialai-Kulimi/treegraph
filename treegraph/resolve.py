@@ -50,7 +50,7 @@ def _rows(get, endpoint, **params):
     return rows
 
 
-def _match(get, zh, sci, cultivar):
+def _match(get, zh, sci, cultivar, raw_zh=None):
     if sci:
         hits = _rows(get, "nameMatch", name=sci)
         for status in ("accepted", "not-accepted"):
@@ -63,12 +63,12 @@ def _match(get, zh, sci, cultivar):
                     return hit, "sci"
 
     hits = []
-    for variant in _zh_variants(zh):
+    for variant in _zh_variants(zh, raw_zh):
         hits = [h for h in _rows(get, "taxon", common_name=variant) if h["taxon_status"] == "accepted"]
         if hits:
             break
     if not hits:
-        for variant in _zh_variants(zh):
+        for variant in _zh_variants(zh, raw_zh):
             wiki_sci = _wiki_scientific_name(get, variant)
             if wiki_sci:
                 for status in ("accepted", "not-accepted"):
@@ -87,11 +87,11 @@ def _match(get, zh, sci, cultivar):
     return max(hits, key=priority, default=None), "zh"
 
 
-def _zh_variants(zh):
+def _zh_variants(zh, raw=None):
     """Lookup spellings for a Chinese name: as given, 台 form (TaiCOL often uses 台),
     the part before a parenthesis, and each name listed inside it (新北 writes 台灣海棗(刺葵))."""
     out = [zh, zh.replace("臺", "台")]
-    m = re.match(r"^([^(（]+)[(（]([^)）]+)[)）]", zh)
+    m = re.match(r"^([^(（]+)[(（]([^)）]+)[)）]", (raw or zh).replace("台", "臺"))
     if m:
         out += [m.group(1), m.group(1).replace("臺", "台")]
         out += [x for x in re.split("[、,，及]", m.group(2)) if x]
@@ -147,7 +147,7 @@ def resolve_all(candidates: list[Candidate] | None = None, *, get=http.json, art
         cultivar = zh == "墨染櫻" or bool(CULTIVAR.search(raw_sci))
         if zh == "墨染櫻" and not sci:
             sci = "Prunus lannesiana var. speciosa"
-        hit, method = _match(get, zh, sci, cultivar)
+        hit, method = _match(get, zh, sci, cultivar, c["zh"])
         tid = None
         if hit:
             parent = hit["taxon_id"]
