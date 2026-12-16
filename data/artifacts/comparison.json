@@ -1,0 +1,390 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "kind": "aggregation",
+      "question_en": "Which Taipei district has the most native street-tree species?",
+      "question_zh": "臺北市哪一區的原生行道樹種類最多？",
+      "gold": "士林區 has the most native street-tree species (52), followed by 北投區 (50), 南港區 (50), 大安區 (43). Native includes endemic species; counts use Taipei street-tree inventory records resolved to TaiCOL taxa.",
+      "rag": {
+        "answer": "\n\n資料中沒有答案。提供的片段僅列出各區部分行道樹的樹種與株數 [c3167][c3863][c3035][c2898][c3861][c3156][c3027][c3165]，未標註哪些為「原生行道樹」，也未提供各區完整的原生樹種種類統計。",
+        "chunks": [
+          {
+            "id": "c3167",
+            "text": "臺北市松山區有白雞油 22 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 22 Fraxinus griffithii trees in 松山區, 臺北市.",
+            "score": 0.6644,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3863",
+            "text": "臺北市松山區有白千層 131 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 131 Melaleuca cajuputi trees in 松山區, 臺北市.",
+            "score": 0.6622,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3035",
+            "text": "臺北市松山區有美人樹 49 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 49 Ceiba speciosa trees in 松山區, 臺北市.",
+            "score": 0.6607,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c2898",
+            "text": "臺北市大安區有樟樹 1694 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 1694 Camphora officinarum trees in 大安區, 臺北市.",
+            "score": 0.66,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3861",
+            "text": "臺北市大安區有白千層 843 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 843 Melaleuca cajuputi trees in 大安區, 臺北市.",
+            "score": 0.6595,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3156",
+            "text": "臺北市松山區有菩提樹 594 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 594 Ficus religiosa trees in 松山區, 臺北市.",
+            "score": 0.6591,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3027",
+            "text": "臺北市信義區有美人樹 33 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 33 Ceiba speciosa trees in 信義區, 臺北市.",
+            "score": 0.6584,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3165",
+            "text": "臺北市大安區有白雞油 449 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 449 Fraxinus griffithii trees in 大安區, 臺北市.",
+            "score": 0.6583,
+            "source": "inventory:taipei"
+          }
+        ],
+        "correct": false
+      },
+      "graphrag": {
+        "answer": "\n\n僅根據提供的三元組無法判斷「臺北市哪一區的原生行道樹種類最多」。目前只有士林區的種類數量資料：士林區 (name 為士林區) [t1]，speciesCount 為 52 [t2]，但沒有其他區的比較資料，因此不足以回答哪個區最多。",
+        "entities": [
+          {
+            "iri": "https://treegraph.kulimi.tw/id/City/%E8%87%BA%E5%8C%97%E5%B8%82",
+            "label": "臺北市",
+            "type": "City",
+            "matched_text": "臺北市"
+          },
+          {
+            "iri": "https://treegraph.kulimi.tw/ontology#Native",
+            "label": "原生",
+            "type": "OriginStatus",
+            "matched_text": "原生"
+          }
+        ],
+        "sparql": "SELECT ?district (MAX(?name) AS ?name) (COUNT(DISTINCT ?species) AS ?speciesCount)\nWHERE {\n  ?tree a tg:StreetTree ;\n        tg:ofSpecies ?species ;\n        tg:locatedIn ?road .\n\n  ?species a tg:Species ;\n           tg:hasOriginStatus tg:Native .\n\n  ?road tg:partOf ?district .\n\n  ?district a tg:District ;\n            tg:partOf <https://treegraph.kulimi.tw/id/City/%E8%87%BA%E5%8C%97%E5%B8%82> .\n\n  ?district rdfs:label ?name .\n  FILTER(langMatches(lang(?name), \"zh-Hant\"))\n}\nGROUP BY ?district\nORDER BY DESC(?speciesCount)\nLIMIT 1",
+        "path": [
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A3%AB%E6%9E%97%E5%8D%80",
+            "name",
+            "士林區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A3%AB%E6%9E%97%E5%8D%80",
+            "speciesCount",
+            "52"
+          ]
+        ],
+        "triples": [
+          {
+            "s": "士林區",
+            "p": "name",
+            "o": "士林區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "士林區",
+            "p": "speciesCount",
+            "o": "52",
+            "source": "sparql",
+            "inferred": false
+          }
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      "faithfulness": {
+        "rag": 1.0,
+        "graphrag": 1.0
+      },
+      "winner": null,
+      "reason": null,
+      "ontology_role": null
+    },
+    {
+      "id": 2,
+      "kind": "multi-hop",
+      "question_en": "Which street trees are in the same family as 榕樹 (Ficus microcarpa) and also flower in spring, and in which districts are they planted?",
+      "question_zh": "和榕樹同科、而且也在春天開花的行道樹有哪些？種在哪些區？",
+      "gold": "榕樹 is in 桑科 (Moraceae). Street-tree species of the same family flowering in spring (March–May): 構樹 (中山區、大同區、北投區、南港區、士林區、大安區、信義區、新莊區、內湖區、中正區、萬華區、文山區、林口區); 稜果榕 (北投區、大同區、信義區、大安區、萬華區、內湖區、文山區、士林區).",
+      "rag": {
+        "answer": "\n\n無法僅依片段列出符合條件的行道樹，因為片段沒有記載白榕、稜果榕、雀榕、春不老等行道樹的春天開花資訊 [c2915][c2936][c2947][c2978][c3996][c4019][c4016]。因此，資料中沒有答案 [c0][c2915][c2936][c2947][c2978][c3996][c4019][c4016]。",
+        "chunks": [
+          {
+            "id": "c0",
+            "text": "榕樹：榕亞屬（學名：Ficus subg. Urostigma），是桑科榕屬（無花果屬）的亞屬之一，由於多為常綠喬木及細節分冶不易被人分辨，因此也統稱榕樹。分佈於中國、日本、臺灣、印度、菲律賓、馬來西亞等亞熱帶、熱帶地區。 榕樹為常綠大喬木，氣根多數；葉互生，倒卵形或橢圓形，表面深綠色；隱花果，無柄單生或對生於葉腋，成熟時呈黃褐色、紅褐色或黑紫色。 北宋治平元年（1064年），太守張伯玉移知福州，夏天酷熱難耐，遂令編戶浚溝七尺，種植榕樹，後來「綠蔭滿城，暑不張蓋」，故福州又有「榕城」的美稱。榕樹也是福州市樹、福建省樹。全世界現有1000多種榕樹，多集中在熱帶雨林地區，熱帶植物中最大的木本樹種之一，常高達20米。由於耐汙性好、易栽植，也是常見的行道樹。 == 榕樹的名字 == 榕樹在英語中為banyan，在西方這個名字多指來自印度及孟加拉等地的孟加拉榕（F. benghalensis）；但在中國及",
+            "score": 0.5834,
+            "source": "wiki"
+          },
+          {
+            "id": "c2915",
+            "text": "臺北市大同區有白榕 4 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 4 Ficus benjamina trees in 大同區, 臺北市.",
+            "score": 0.5795,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c2936",
+            "text": "臺北市大同區有稜果榕 4 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 4 Ficus septica trees in 大同區, 臺北市.",
+            "score": 0.5726,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3996",
+            "text": "新北市蘆洲區有白榕 3 株行道樹（新北市行道樹清冊）。New Taipei street-tree inventory: 3 Ficus benjamina trees in 蘆洲區, 新北市.",
+            "score": 0.5686,
+            "source": "inventory:newtaipei"
+          },
+          {
+            "id": "c2978",
+            "text": "臺北市大同區有春不老 1 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 1 Ardisia squamulosa trees in 大同區, 臺北市.",
+            "score": 0.5673,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c2947",
+            "text": "臺北市大同區有雀榕 10 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 10 Ficus superba var. japonica trees in 大同區, 臺北市.",
+            "score": 0.5657,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c4019",
+            "text": "新北市板橋區有雀榕 3 株行道樹（新北市行道樹清冊）。New Taipei street-tree inventory: 3 Ficus superba var. japonica trees in 板橋區, 新北市.",
+            "score": 0.5657,
+            "source": "inventory:newtaipei"
+          },
+          {
+            "id": "c4016",
+            "text": "新北市中和區有雀榕 2 株行道樹（新北市行道樹清冊）。New Taipei street-tree inventory: 2 Ficus superba var. japonica trees in 中和區, 新北市.",
+            "score": 0.5653,
+            "source": "inventory:newtaipei"
+          }
+        ],
+        "correct": false
+      },
+      "graphrag": {
+        "answer": "",
+        "entities": [],
+        "sparql": null,
+        "path": [],
+        "triples": [],
+        "status": "error",
+        "error": "LLMUnavailable: timed out",
+        "correct": false
+      },
+      "faithfulness": {
+        "rag": 1.0,
+        "graphrag": 0.0
+      },
+      "winner": null,
+      "reason": null,
+      "ontology_role": null
+    },
+    {
+      "id": 3,
+      "kind": "multi-hop",
+      "question_en": "I want to see trees in flower in March. Which ones can I see at NTUST and in Daan District (大安區)?",
+      "question_zh": "想在 3 月看到開花的樹，台科大和大安區有哪些可以看？",
+      "gold": "Flowering in March — NTUST campus: 大王椰子、小葉欖仁、日本櫻花、欖仁、茄冬、菲島福木、豔紫荊、黃連木. Daan District street trees (tree count): 樟樹 (1694)、茄冬 (1259)、楓香 (943)、白千層 (843)、木棉 (831)、大王椰子 (544)、小葉欖仁 (253)、楝 (124)、山櫻花 (107)、豔紫荊 (77)、恆春福木 (69)、大葉桃花心木 (59)、青楓 (53)、蒲葵 (38)、黃連木 (35)、烏桕 (32)、荔枝 (30)、芒果 (29)、蘭嶼羅漢松 (26)、黃花風鈴木 (17)、柚 (17)、龍眼 (15)、櫸 (14)、火焰木 (13)、緬梔屬 (11)、血桐 (8)、楊桃 (8)、九芎 (8)、臺灣海棗 (6)、番石榴 (6)、朴樹 (4)、構樹 (4)、水柳 (4)、竹柏 (3)、欖仁 (3)、青剛櫟 (2)、洋紫荊 (2)、厚皮香 (2)、酪梨 (2)、風箱樹 (2)、稜果榕 (2)、楊梅 (1)、雞蛋花 (1)、濕地松 (1)、長壽金柑 (1)、香楠 (1)、藍花楹 (1)、木麻黃 (1).",
+      "rag": {
+        "answer": "\n\n資料中沒有答案。提供的片段只列出臺北市大安區部分行道樹種類與數量 [c3419][c2861][c3684][c2782][c3212][c2766][c3224][c3499]，沒有臺科大相關樹木資料，也沒有這些樹是否在 3 月開花的資訊 [c3419][c2861][c3684][c2782][c3212][c2766][c3224][c3499]，因此無法回答 3 月在台科大和大安區可以看到哪些開花樹。",
+        "chunks": [
+          {
+            "id": "c3419",
+            "text": "臺北市大安區有山櫻花 107 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 107 Prunus campanulata trees in 大安區, 臺北市.",
+            "score": 0.5627,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c2861",
+            "text": "臺北市大安區有茄冬 1259 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 1259 Bischofia javanica trees in 大安區, 臺北市.",
+            "score": 0.5598,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3684",
+            "text": "臺北市大安區有亞力山大椰子 8 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 8 Archontophoenix alexandrae trees in 大安區, 臺北市.",
+            "score": 0.5581,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c2782",
+            "text": "臺北市大安區有青楓 53 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 53 Acer serrulatum trees in 大安區, 臺北市.",
+            "score": 0.5552,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3212",
+            "text": "臺北市大安區有大花紫薇 68 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 68 Lagerstroemia speciosa trees in 大安區, 臺北市.",
+            "score": 0.5551,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c2766",
+            "text": "臺北市大安區有大葉羅漢松 35 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 35 Podocarpus macrophyllus trees in 大安區, 臺北市.",
+            "score": 0.5508,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3224",
+            "text": "臺北市大安區有紫薇 83 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 83 Lagerstroemia indica trees in 大安區, 臺北市.",
+            "score": 0.5501,
+            "source": "inventory:taipei"
+          },
+          {
+            "id": "c3499",
+            "text": "臺北市大安區有堇寶蓮 1 株行道樹（臺北市行道樹清冊）。Taipei street-tree inventory: 1 Syzygium cumini trees in 大安區, 臺北市.",
+            "score": 0.5475,
+            "source": "inventory:taipei"
+          }
+        ],
+        "correct": false
+      },
+      "graphrag": {
+        "answer": "",
+        "entities": [],
+        "sparql": null,
+        "path": [],
+        "triples": [],
+        "status": "error",
+        "error": "LLMUnavailable: timed out",
+        "correct": false
+      },
+      "faithfulness": {
+        "rag": 1.0,
+        "graphrag": 0.0
+      },
+      "winner": null,
+      "reason": null,
+      "ontology_role": null
+    },
+    {
+      "id": 4,
+      "kind": "class-hierarchy",
+      "question_en": "Is the 麵包樹 (breadfruit tree) at NTUST native, endemic or introduced, where does it sit in the taxonomy, and what is its correct scientific name?",
+      "question_zh": "台科大的麵包樹是原生、特有還是外來種？它在分類階層中屬於哪一屬、哪一科？正確學名是什麼？",
+      "gold": "The NTUST 麵包樹 is 太平洋麵包樹 Artocarpus altilis (TaiCOL t0104511); origin status: 栽培; taxonomy: Artocarpus (波羅蜜屬) → Moraceae (桑科) → Rosales (薔薇目). Synonyms include Artocarpus communis, Artocarpus incisa (Thunb.) L. f, Artocarpus incisifolius, Artocarpus incisus, Radermachia incisa. Note: the Chinese name 麵包樹 alone resolves to a different taxon, Artocarpus treculianus (TaiCOL Q4801382).",
+      "rag": {
+        "answer": "",
+        "chunks": [],
+        "error": "LLMUnavailable: timed out",
+        "correct": false
+      },
+      "graphrag": {
+        "answer": "",
+        "entities": [],
+        "sparql": null,
+        "path": [],
+        "triples": [],
+        "status": "error",
+        "error": "LLMUnavailable: timed out",
+        "correct": false
+      },
+      "faithfulness": {
+        "rag": 0.0,
+        "graphrag": 0.0
+      },
+      "winner": null,
+      "reason": null,
+      "ontology_role": null
+    },
+    {
+      "id": 5,
+      "kind": "single-hop",
+      "question_en": "What do the bark and leaves of 茄苳 (Bischofia javanica) look like?",
+      "question_zh": "茄苳的樹皮和葉子長什麼樣子？",
+      "gold": null,
+      "rag": {
+        "answer": "\n\n茄苳的樹皮與葉子可從資料片段歸納如下：\n\n- 樹皮呈赤褐色，表面粗糙不平，且會層狀剝落 [c4]。\n- 老樹幹上會產生瘤狀突起 [c4]。\n- 葉具長柄，為掌狀三出複葉 [c1097]。\n- 三出複葉呈螺旋狀互生，又稱旋生 [c4]。\n- 小葉為卵形或橢圓形，長約 7～15 釐米、寬約 4～8 釐米 [c4]。\n- 葉面光滑，邊緣具細鋸齒 [c4]；另有資料簡述小葉邊緣具鋸齒 [c1097]。\n- 葉片前端圓鈍，但帶有尖突出 [c4]。\n- 若依民間食用類型，紅骨茄苳的葉柄與嫩芽心帶紅褐色，白骨茄苳則呈青綠色 [c6]。",
+        "chunks": [
+          {
+            "id": "c1097",
+            "text": "茄苳（Bischofia javanica Bl.）：大喬木。葉具長柄掌狀三出複葉，小葉卵形，邊緣具鋸齒。花小，雌雄異株，無花瓣，圓錐花序腋生；雌雄花的花萼皆5數雌花子房3室，花柱3枚。漿果球形，徑約1㎝8～10月成熟、褐色，內具種子3～4顆。 木材耐水濕性強，供家具、建築、土木及水工用材。茄苳壽命長，樹冠呈圓球形，樹形優美，是著名園林美化樹種，植為公園綠化觀賞或行道樹無不適宜。果實充分成熟時，味甜可食。採新鮮葉子，塞入雞肚中，烹或烤皆宜，風味特殊名為茄苳蒜頭雞。",
+            "score": 0.742,
+            "source": "campus"
+          },
+          {
+            "id": "c7",
+            "text": "茄冬：澤偏紅褐。白骨茄苳的葉柄與嫩芽心呈青綠色，枝條橫切面木質部顏色偏白。 == 外部連結 == 茄苳 （頁面存檔備份，存於網際網路檔案館）中央研究院數位典藏資源網 == 參考文獻 ==",
+            "score": 0.7113,
+            "source": "wiki"
+          },
+          {
+            "id": "c6",
+            "text": "茄冬：溪；新竹市有茄苳景觀大道、茄苳交流道、茄苳裡等。 茄苳也是臺灣原住民邵族的聖樹，象徵祖靈和子孫世代繁衍。鄒族傳說天神「哈莫」（Hamo）用樹葉創造人類，其中茄苳樹葉變成平地人。 茄苳壽命長，可生長成巨樹，常成為民間信仰膜拜的樹公、樹王；見：臺灣各地茄苳公。 金城武樹 : 位於臺東縣池上鄉伯朗大道上的一棵茄苳樹，因出現在 2013年6月在長榮航空所拍的廣告中，金城武在此樹取景而暴紅。 紅骨茄苳(褐骨茄苳): 臺灣民間會將茄苳入菜，主要是採用紅骨茄苳，例如，茄苳雞。老一輩臺灣人認為紅褐骨的葉片香氣更濃鬱厚實，適合塞進雞腹鹽焗、燉湯或青少年「轉骨」食補。白骨茄苳與紅骨茄苳的分別，主要是依木質色澤與葉柄、嫩芽顏色分成紅骨、白骨兩大食用類型。紅骨茄苳的葉柄與嫩芽心帶紅褐色，折斷枝條觀察橫切面，木質部色澤偏紅褐。白骨茄苳的葉柄與嫩芽心呈青綠色，枝條橫切面木質部顏色偏白。 == 外部連結 == 茄苳 （",
+            "score": 0.6948,
+            "source": "wiki"
+          },
+          {
+            "id": "c2",
+            "text": "茄冬：茄苳（學名：Bischofia javanica），亦稱秋風、秋楓、茄冬、加冬（臺灣、福建，閩南語和華語皆音同「加冬」）、萬年青樹（雲南元謀）、赤木（日本、山東、安徽懷寧）、秋風子（江蘇）、木樑木（廣西蒼梧）、加當（南京），為葉下珠科重陽木屬的常綠或半落葉大喬木。 == 植物分類學 == 在植物分類學上，茄苳近幾年經歷一段頻繁被拆家、搬家的歷史。 長期以來，傳統克朗奎斯特系統（Cronquist），茄苳因為具備三出複葉、單性花、雄花花被片與雄蕊同數且對生、雌花具子房上位等特徵，茄苳分類為大戟科（Euphorbiaceae），屬於其下的「茄苳屬（Bischofia）」。 當分子生物學（DNA 基因排序）興起後，基因研究發現茄苳與傳統的大戟科植物差距甚遠，APG系統將不具備乳汁、胚珠結構與大戟科核心特徵不同的族群獨立出來，成立了葉下珠科（Phyllanthaceae）。 2003年的APG I",
+            "score": 0.6887,
+            "source": "wiki"
+          },
+          {
+            "id": "c5",
+            "text": "茄冬：蘇、安徽、河南、廣西、浙江、廣東等地，常生於海拔800米以下的山地潮濕溝谷林或平原，尤多見於河邊堤岸或作為行道樹。 == 用途 == 茄苳是優良行道樹或庭園樹，抗風、抗汙染、易栽培；木材堅硬、耐用，可供建築、枕木、農具用途；根、皮、葉皆可作藥用；果實成熟時，是重要鳥類食餌，人類亦可醃漬食用；葉亦可用於料理、泡茶，一般將葉片塞入全雞雞腹中燉煮或窯烤以增加風味，如：茄苳蒜頭雞，另可將葉曬乾而代茶用。 == 文化：遍佈全臺灣的「茄苳」印記 == 因為茄苳樹生命力極強、樹冠龐大且長壽，早期常被臺灣種植於莊頭作為遮蔭、地界或神樹（茄苳公）。 茄苳遍佈全臺各地，因此臺灣有不少地方以茄苳（臺語：Ka-tang）為名。如：屏東縣佳冬鄉；彰化縣花壇鄉茄苳腳；高雄和臺南許多舊聚落都有茄苳坑、茄苳林、茄苳湖、茄苳溪；新竹市有茄苳景觀大道、茄苳交流道、茄苳裡等。 茄苳也是臺灣原住民邵族的聖樹，象徵祖靈和子孫世代繁",
+            "score": 0.6856,
+            "source": "wiki"
+          },
+          {
+            "id": "c3",
+            "text": "茄冬：核心特徵不同的族群獨立出來，成立了葉下珠科（Phyllanthaceae）。 2003年的APG II 分類，將將茄苳屬從大戟科獨立出來，成立了「茄苳科」（Bischofiaceae）。但同時，也有學者將其併入「葉下珠科」（Phyllanthaceae）或「大戟科茄苳亞科」。這導致在 2000 年代初期，不同的教科書、植物誌與研究論文中，茄苳的科名簡直是一團混亂：一下子是大戟科，一下子是葉下珠科，一下子又是茄苳科。 目前國際主流（APG III 及 APG IV 系統）已普遍將茄苳屬納入「葉下珠科」（Phyllanthaceae）底下的五月茶亞科（Antidesmatoideae）內部的茄苳族（Bischofieae）。 == 形態 == 常綠或半落葉大喬木，樹冠傘形寬闊，樹高可達20-30米，樹齡長可成樹徑粗壯的大樹，是亞洲、大洋洲熱帶和亞熱帶之低海拔山麓平地常見樹種；花期1-3月，果期",
+            "score": 0.6758,
+            "source": "wiki"
+          },
+          {
+            "id": "c4",
+            "text": "茄冬：米，樹齡長可成樹徑粗壯的大樹，是亞洲、大洋洲熱帶和亞熱帶之低海拔山麓平地常見樹種；花期1-3月，果期8-12月。 樹幹直挺壯碩，樹皮赤褐色粗糙不平會層狀剝落，老樹幹上會有瘤狀突起。 三出複葉，螺旋狀互生（旋生），小葉卵形或橢圓形，長7-15釐米，寬4-8釐米；葉面光滑，細鋸齒緣，前端圓鈍，卻有尖突出。 雌雄異株，圓錐花序腋生，花小，淡黃綠色，無花瓣，萼片瓣狀；雄花序多分枝，雌花序少分枝且常退化為單總狀花序。 球形漿果，熟時為暗褐色，徑0.8-1.2釐米，內含種子3-4枚；果熟期狀似串串葡萄掛在枝頂。 == 分佈 == 分佈於印度尼西亞、澳大利亞、馬來西亞、緬甸、寮國、泰國、越南、菲律賓、柬埔寨、日本、臺灣、玻里尼西亞、印度以及中國大陸的湖南、江西、陝西、湖北、海南、雲南、貴州、四川、福建、江蘇、安徽、河南、廣西、浙江、廣東等地，常生於海拔800米以下的山地潮濕溝谷林或平原，尤多見於河邊堤岸",
+            "score": 0.6145,
+            "source": "wiki"
+          },
+          {
+            "id": "c536",
+            "text": "水茄冬：穗花棋盤腳（學名：Barringtonia racemosa），又名水茄苳、玉蕊、穗花棋盤腳樹或細葉棋盤腳樹，為玉蕊科棋盤腳樹屬的半紅樹植物。分佈於亞洲、非洲、臺灣、大洋洲以及中國大陸的廣東和廣西、海南島等地。因耐風耐鹽，常植於海濱地區，作為防風林用，也常見於庭園，作為觀賞植物。於夜間開花，花朵構造特殊，花序造型優美且具有香味，適合作為庭園樹與行道樹使用。目前中國大陸自然生長面積最大的穗花棋盤腳林分佈於廣東省湛江市雷州市調風鎮的九龍山紅樹林國家濕地公園，處於瀕危處境。 == 描述 == 玉蕊屬的常綠喬木，高可達16公尺，原產亞洲、大洋洲、非洲熱帶地區的河口溼地紅樹林及海岸林中。互生橢圓形葉片有鋸齒，葉片常叢生於枝頂。總狀花序自枝端或老枝長出，花序下垂，長度可達1公尺以上。披針形白色花瓣4枚。雄蕊白色或粉紅色，雌蕊桃紅色。果實纖維質，長達 5~7 公分，具不明顯四稜，能漂浮於水上，藉由海潮傳",
+            "score": 0.6041,
+            "source": "wiki"
+          }
+        ],
+        "correct": null
+      },
+      "graphrag": {
+        "answer": "",
+        "entities": [],
+        "sparql": null,
+        "path": [],
+        "triples": [],
+        "status": "error",
+        "error": "LLMUnavailable: timed out",
+        "correct": null
+      },
+      "faithfulness": {
+        "rag": 1.0,
+        "graphrag": 0.0
+      },
+      "winner": null,
+      "reason": null,
+      "ontology_role": null
+    }
+  ],
+  "summary": {
+    "rag_correct": 0,
+    "graphrag_correct": 0,
+    "rag_faithfulness": 0.8,
+    "graphrag_faithfulness": 0.2
+  }
+}

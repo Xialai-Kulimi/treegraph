@@ -232,7 +232,8 @@ def rag_answer(question: str, k: int = 8, *, embedder: Embedder | None = None, a
     chunks = retrieve(question, k, embedder=embedder, artifacts=artifacts)
     context = "\n".join(f"[{c['id']}] {c['text']}" for c in chunks)
     answer = llm.chat([{"role": "system", "content": SYSTEM},
-                       {"role": "user", "content": f"資料片段：\n{context}\n\n問題：{question}"}])
+                       {"role": "user", "content": f"資料片段：\n{context}\n\n問題：{question}"}],
+                      thinking=False)  # same answer-writing settings as GraphRAG
     return dict(answer=answer, chunks=chunks)
 
 

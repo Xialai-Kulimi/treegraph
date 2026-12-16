@@ -157,7 +157,7 @@ def faithfulness(answer: str, evidence: list[str]) -> float | None:
               f"對每一個句子判斷它的內容是否能由上面的證據支持（說明資料不足的句子算支持）。"
               f"回傳 JSON：{{\"supported\": [true/false, ...]}}，共 {len(sentences)} 個布林值，順序與句子相同。")
     try:
-        flags = _json(llm.chat([{"role": "user", "content": prompt}], json_schema=FAITH_SCHEMA))["supported"]
+        flags = _json(llm.chat([{"role": "user", "content": prompt}], json_schema=FAITH_SCHEMA, thinking=False))["supported"]
     except (llm.LLMUnavailable, ValueError, KeyError, TypeError):
         return None
     if not isinstance(flags, list) or len(flags) != len(sentences) or any(type(f) is not bool for f in flags):
@@ -172,7 +172,7 @@ def judge_correct(question: str, gold: str | None, answer: str) -> bool | None:
               "系統回答的主要結論是否與標準答案一致？列舉題只要列出的項目大致正確、沒有明顯錯誤即可算對；"
               "答錯主要結論、說資料中沒有答案、或列出大量錯誤項目則算錯。回傳 JSON：{\"correct\": true/false, \"why\": \"...\"}")
     try:
-        flag = _json(llm.chat([{"role": "user", "content": prompt}], json_schema=CORRECT_SCHEMA))["correct"]
+        flag = _json(llm.chat([{"role": "user", "content": prompt}], json_schema=CORRECT_SCHEMA, thinking=False))["correct"]
         return flag if isinstance(flag, bool) else None
     except (llm.LLMUnavailable, ValueError, KeyError, TypeError):
         return None

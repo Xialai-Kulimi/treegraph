@@ -68,7 +68,8 @@ SELECT DISTINCT ?species ?name WHERE {{
 SPARQL_SYSTEM = ("You write one SPARQL 1.1 SELECT query for an RDF knowledge graph of Taiwanese trees. "
                  "Use only the listed classes, properties and the given entity IRIs. Months are tg:Month1 … "
                  "tg:Month12. Chinese labels use the language tag zh-Hant; filter them with langMatches(lang(?x), \"zh-Hant\"), never lang(?x) = \"zh-Hant\". Return only the query in a ```sparql "
-                 "block, without PREFIX lines (they are added automatically).")
+                 "block, without PREFIX lines (they are added automatically). For ranking questions (which … most / top) use "
+                 "ORDER BY with LIMIT 10, never LIMIT 1, so the answer can compare the leaders.")
 
 
 def generate_sparql(question: str, entities: list[dict]) -> str:
@@ -207,7 +208,8 @@ def _rows_to_triples(ds, result):
 
 ANSWER_SYSTEM = ("你是臺灣樹木知識圖譜助理。只能根據提供的三元組回答，不得加入三元組以外的知識。"
                  "每個敘述後面用方括號標註所依據的三元組編號，例如 [t3]。"
-                 "標示為 inferred 的三元組是推理得到的，可以使用。若三元組不足以回答，請直接說明。請一律使用繁體中文回答。")
+                 "標示為 inferred 的三元組是推理得到的，可以使用。標示為 sparql 的三元組是下方查詢的完整結果："
+                 "查詢有 ORDER BY 時，結果已依該欄排序，第一列就是排名最高者。若三元組不足以回答，請直接說明。請一律使用繁體中文回答。")
 
 
 def graphrag_answer(question: str) -> dict:
@@ -230,5 +232,6 @@ def graphrag_answer(question: str) -> dict:
         return dict(answer=NO_FACTS, entities=entities, sparql=sparql, path=[], triples=[], status="error")
     facts = "\n".join(f"[t{i + 1}] {t['s']} | {t['p']} | {t['o']} ({t['source']})" for i, t in enumerate(triples))
     answer = llm.chat([{"role": "system", "content": ANSWER_SYSTEM},
-                       {"role": "user", "content": f"三元組：\n{facts}\n\n問題：{question}"}])
+                       {"role": "user", "content": (f"查詢：\n{sparql}\n\n" if sparql else "") + f"三元組：\n{facts}\n\n問題：{question}"}],
+                      thinking=False)
     return dict(answer=answer, entities=entities, sparql=sparql, path=path, triples=triples, status="ok")
