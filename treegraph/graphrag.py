@@ -46,15 +46,19 @@ def ontology_text() -> str:
 def _examples() -> str:
     ficus, daan, moraceae = node("species", "t0046305"), node("District", "臺北市", "大安區"), node("family", "Moraceae")
     return f"""Example 1 — 大安區有哪些樹種的行道樹最多？
-SELECT ?species ?name (COUNT(?tree) AS ?trees) WHERE {{
-  ?tree a tg:StreetTree ; tg:ofSpecies ?species ; tg:locatedIn ?road .
+SELECT ?species ?name (SUM(COALESCE(?c, 1)) AS ?trees) WHERE {{
+  VALUES ?kind {{ tg:StreetTree tg:StreetTreeGroup }}
+  ?tree a ?kind ; tg:ofSpecies ?species ; tg:locatedIn ?road .
+  OPTIONAL {{ ?tree tg:individualCount ?c }}
   ?road tg:partOf <{daan}> .
   ?species rdfs:label ?name . FILTER(langMatches(lang(?name), "zh-Hant"))
 }} GROUP BY ?species ?name ORDER BY DESC(?trees) LIMIT 20
 
 Example 2 — 榕樹（<{ficus}>）分布在哪些行政區、各有幾棵行道樹？
-SELECT ?district ?name (COUNT(?tree) AS ?trees) WHERE {{
-  ?tree a tg:StreetTree ; tg:ofSpecies <{ficus}> ; tg:locatedIn ?road .
+SELECT ?district ?name (SUM(COALESCE(?c, 1)) AS ?trees) WHERE {{
+  VALUES ?kind {{ tg:StreetTree tg:StreetTreeGroup }}
+  ?tree a ?kind ; tg:ofSpecies <{ficus}> ; tg:locatedIn ?road .
+  OPTIONAL {{ ?tree tg:individualCount ?c }}
   ?road tg:partOf ?district . ?district a tg:District ; rdfs:label ?name .
 }} GROUP BY ?district ?name ORDER BY DESC(?trees)
 (Species-level presence without counts: <{ficus}> tg:occursIn ?district .)
@@ -74,7 +78,10 @@ SPARQL_SYSTEM = ("You write one SPARQL 1.1 SELECT query for an RDF knowledge gra
                  "Seasons: spring = tg:Month3 tg:Month4 tg:Month5; summer = Month6–8; autumn = Month9–11; "
                  "winter = Month12, Month1, Month2. 'Same family' means sharing the tg:Family reached by tg:parentTaxon+. "
                  "Campus trees: ?tree a tg:CampusTree ; tg:locatedIn ?zone . ?zone tg:partOf <campus IRI>. "
-                 "Street trees: ?tree a tg:StreetTree ; tg:locatedIn ?road . ?road tg:partOf <district IRI>. "
+                 "Street trees come in two classes: tg:StreetTree (one tree, mostly Taipei) and tg:StreetTreeGroup (a road segment "
+                 "with tg:individualCount trees, New Taipei); always match both: VALUES ?kind { tg:StreetTree tg:StreetTreeGroup } "
+                 "?tree a ?kind ; tg:locatedIn ?road . ?road tg:partOf <district IRI>. To count trees use "
+                 "OPTIONAL { ?tree tg:individualCount ?c } and SUM(COALESCE(?c, 1)), not COUNT(?tree). "
                  "Same family: ?sp tg:parentTaxon+ ?fam . ?fam a tg:Family . <given species> tg:parentTaxon+ ?fam. "
                  "Never invent IRIs; use only the linked entity IRIs. Match species by IRI, never by comparing labels: "
                  "when a name links to several species, use VALUES ?sp { <iri1> <iri2> } and let the other patterns decide. "
