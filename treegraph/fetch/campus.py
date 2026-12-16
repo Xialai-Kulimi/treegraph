@@ -26,3 +26,14 @@ def load_campus_plants(raw=RAW) -> list[dict]:
 
 if __name__ == "__main__":
     write_json(RAW / "private/campus_normalized.json", load_campus_plants())
+
+
+def load_scene_annotations(raw=None) -> list[dict]:
+    """Team annotations of the eight iStaging panoramas (S01–S08); empty when the file is absent."""
+    import csv
+    from pathlib import Path
+    path = Path(raw or RAW) / "istaging_annotations.csv"
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))

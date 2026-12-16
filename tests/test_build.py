@@ -72,3 +72,29 @@ def test_extraction_provenance(tmp_path, raw):
     assert (claim, RDF.object, TG.Evergreen) in g
     assert (claim, TG.assertedBy, source("llm:wiki")) in g
     assert (claim, RDF.value, Literal("常綠喬木", lang="zh-Hant")) in g
+
+
+def test_scene_annotations_link_trees_by_scientific_name(tmp_path, raw):
+    import shutil
+    scene_raw = tmp_path / "raw"
+    shutil.copytree(raw, scene_raw)
+    (scene_raw / "istaging_annotations.csv").write_text(
+        "scene_id,scene_name,location,frame_position,zh,scientific_name,en,official_page,description_source\n"
+        "S01,行政大樓周邊,大門口水池邊,後方左側近處,麵包樹,Artocarpus altilis,Breadfruit,https://example.org/a,官網\n"
+        "S03,大門口,大門口兩側,左側上方,大王椰子,Roystonea regia,Cuban Royal Palm,https://example.org/b,官網\n",
+        encoding="utf-8")
+    art = tmp_path / "art"
+    art.mkdir()
+    rows = [dict(taxon_id="t0040269", zh_label="麵包樹", accepted_name="Artocarpus treculianus"),
+            dict(taxon_id="t0104511", zh_label="太平洋麵包樹", accepted_name="Artocarpus altilis"),
+            dict(taxon_id="t3", zh_label="大王椰子", accepted_name="Roystonea regia")]
+    (art / "species.json").write_text(json.dumps(rows))
+    (art / "merges.json").write_text("[]")
+    build(artifacts=art, raw=scene_raw)
+    g = Graph().parse(art / "kg.ttl")
+    s01 = node("scene", "S01")
+    assert (s01, RDF.type, TG.Scene) in g
+    depicted = {t for t in g.subjects(TG.depictedIn, s01)}
+    assert depicted == {node("campus-tree", "t0104511", "大門口水池邊")}  # by scientific name, not 麵包樹 t0040269
+    assert (node("campus-tree", "t0104511", "大門口水池邊"), TG.ofSpecies, node("species", "t0104511")) in g
+    assert len(set(g.subjects(RDF.type, TG.Scene))) == 2

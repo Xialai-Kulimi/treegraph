@@ -1,31 +1,33 @@
 {
-  "new_triples": 130409,
+  "new_triples": 130529,
   "examples": [
     {
       "rule_id": "Transitivity",
       "premises": [
-        "公園路 隸屬地點 林口區",
-        "林口區 隸屬地點 新北市"
+        "忠孝東路四段 隸屬地點 大安區",
+        "大安區 隸屬地點 臺北市"
       ],
-      "conclusion": "公園路 隸屬地點 新北市",
+      "conclusion": "忠孝東路四段 隸屬地點 臺北市",
       "kind": "observed"
     },
     {
       "rule_id": "Transitivity",
       "premises": [
-        "大業路525巷 隸屬地點 北投區",
-        "北投區 隸屬地點 臺北市"
+        "通河東街一段 隸屬地點 士林區",
+        "士林區 隸屬地點 臺北市",
+        "臺北市 隸屬地點 臺灣"
       ],
-      "conclusion": "大業路525巷 隸屬地點 臺北市",
+      "conclusion": "通河東街一段 隸屬地點 臺灣",
       "kind": "observed"
     },
     {
       "rule_id": "Transitivity",
       "premises": [
-        "民生東路三段 隸屬地點 中山區",
-        "中山區 隸屬地點 臺北市"
+        "松河街 隸屬地點 南港區",
+        "南港區 隸屬地點 臺北市",
+        "臺北市 隸屬地點 臺灣"
       ],
-      "conclusion": "民生東路三段 隸屬地點 臺北市",
+      "conclusion": "松河街 隸屬地點 臺灣",
       "kind": "observed"
     },
     {

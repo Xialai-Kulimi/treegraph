@@ -1,11 +1,11 @@
 {
   "unmapped_taipei_rows": 1489,
-  "classes_used": 26,
-  "entities": 92337,
-  "triples": 806586,
-  "inferred_triples": 130409,
+  "classes_used": 27,
+  "entities": 92353,
+  "triples": 806662,
+  "inferred_triples": 130529,
   "species": 270,
-  "individuals": 88261,
+  "individuals": 88265,
   "street_trees": 88224,
   "street_tree_groups": 1736
 }

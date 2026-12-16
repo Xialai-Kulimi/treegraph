@@ -1,3 +1,4 @@
+import re
 """Build the asserted inventory and species graph from local artifacts."""
 import json
 import shutil
@@ -12,7 +13,7 @@ from rdflib.namespace import OWL, PROV, RDF, RDFS, SKOS, XSD
 
 from .clean import normalize_sci, normalize_zh
 from .extract import vocabulary
-from .fetch.campus import load_campus_plants
+from .fetch.campus import load_campus_plants, load_scene_annotations
 from .fetch.newtaipei import load_newtaipei_trees
 from .fetch.taipei import load_taipei_trees
 from .ontology import ID, TG, load_ontology
@@ -21,6 +22,12 @@ from .paths import ARTIFACTS, RAW, write_json
 
 def node(*parts):
     return ID["/".join(quote(str(part), safe=":") for part in parts)]
+
+
+def _sci_key(name):
+    """Genus + epithet, lower-case, hybrid sign dropped: 'Bauhinia × blakeana' == 'Bauhinia ×blakeana'."""
+    words = re.sub(r"[^a-z ]", " ", (name or "").lower()).split()
+    return " ".join(words[:2])
 
 
 def source(name):
@@ -173,7 +180,7 @@ def _decimal(value):
         return Literal(format(number, "f"), datatype=XSD.decimal)
 
 
-def _inventory(g, merges, raw, stats):
+def _inventory(g, merges, raw, stats, rows_for_scenes=()):
     lookup = {}
     fallback = defaultdict(set)
     campus_ids = {}
@@ -249,6 +256,28 @@ def _inventory(g, merges, raw, stats):
                 tree = node("campus-tree", taxon.rsplit("/", 1)[1], site)
                 organism(tree, TG.CampusTree, taxon, zone, source("campus"))
 
+    # 全景圖標註: trees a team member identified in each iStaging panorama (data/raw/istaging_annotations.csv).
+    by_sci, by_zh = {}, {}
+    for r in rows_for_scenes:
+        for name in [r["accepted_name"], *(r.get("synonyms") or [])]:
+            by_sci.setdefault(_sci_key(name), r["taxon_id"])
+        for name in [r["zh_label"], *(r.get("alt_labels") or [])]:
+            by_zh.setdefault(normalize_zh(name), r["taxon_id"])
+    for ann in load_scene_annotations(raw):
+        tid = by_sci.get(_sci_key(ann["scientific_name"])) or by_zh.get(normalize_zh(ann["zh"]))
+        if not tid:
+            stats.setdefault("unmapped_scene_annotations", []).append(ann["zh"])
+            continue
+        scene = node("scene", ann["scene_id"])
+        g.add((scene, RDF.type, TG.Scene))
+        g.add((scene, RDFS.label, Literal(f"{ann['scene_id']} {ann['scene_name']}", lang="zh-Hant")))
+        g.add((scene, TG.source, source("panorama")))
+        site = ann["location"] or ann["scene_name"]
+        zone = place("CampusZone", (site,), site, campus)
+        tree = node("campus-tree", tid, site)
+        organism(tree, TG.CampusTree, node("species", tid), zone, source("campus"))
+        g.addN([(tree, TG.depictedIn, scene, g)])
+
 
 def _populate(g, rows, merges, artifacts, raw, stats):
     g += load_ontology()
@@ -258,7 +287,7 @@ def _populate(g, rows, merges, artifacts, raw, stats):
     path = artifacts / "extractions.json"
     _species(g, rows, _read(path)["results"] if path.exists() else {}, merges)
     tids = {row["taxon_id"] for row in rows}
-    _inventory(g, [m for m in merges if not m["taxon_id"] or m["taxon_id"] in tids], raw, stats)
+    _inventory(g, [m for m in merges if not m["taxon_id"] or m["taxon_id"] in tids], raw, stats, rows)
     return g
 
 
