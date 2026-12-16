@@ -8,10 +8,10 @@ Taipei, New Taipei, the Forestry and Nature Conservation Agency, and the NTUST c
 
 | | |
 |---|---|
-| Triples | 806,646 (130,493 added by the reasoner) |
-| Species | 270, each resolved to a TaiCOL taxon ID |
-| Individual trees | 88,262 (88,224 street trees in 1,736 street-tree groups) |
-| Ontology | 59 classes, 26 object properties, 14 data properties, 9 rules |
+| Triples | 806,646 asserted, plus 130,493 inferred by the reasoner (937,139 in total) |
+| Species | 270; 269 resolve to a TaiCOL taxon ID, and the cultivar 墨染櫻 has none (it links to its parent taxon t0133636) |
+| Individual trees | 88,262 (88,224 street trees and 38 campus trees), plus 1,736 New Taipei street-tree groups counted per road segment |
+| Ontology | 59 classes, 26 object properties, 14 data properties, 9 rules (5 OWL, 1 SHACL, 3 custom) |
 | Data issues found | 70 (inconsistent names, outdated scientific names, conflicting sources) |
 
 ## What it does
