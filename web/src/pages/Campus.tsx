@@ -6,6 +6,16 @@ import PageHeader, { N } from '../components/PageHeader'
 
 const ISTAGING = (import.meta.env.VITE_ISTAGING_URL as string | undefined) ?? ''
 const SCENES = ['S01', 'S02', 'S03', 'S04', 'S05', 'S06', 'S07', 'S08']
+const SCENE_NAMES: Record<string, string> = {
+  S01: '行政大樓周邊 Around the Administration Building',
+  S02: '行政大樓前方 In front of the Administration Building',
+  S03: '大門口 Main gate',
+  S04: '圖書館前方 In front of the Library',
+  S05: '工程一館側邊 Beside Engineering Building I',
+  S06: '館院草地四顆大樹 Four big trees on the lawn',
+  S07: '館院前方人行道 Sidewalk in front of the buildings',
+  S08: '館院草地 Lawn',
+}
 const PENDING = new Set(['S03', 'S04', 'S05'])
 
 export default function Campus() {
@@ -72,7 +82,7 @@ export default function Campus() {
               {scenes.map(([sc, e]) => (
                 <div className="card scene" key={sc}>
                   <div className="row"><span className="sid">{sc}</span>{PENDING.has(sc) && <span className="pill amber">Pending verification</span>}</div>
-                  <div className="small muted" style={{ margin: '4px 0 6px' }}>{e.zones.size ? [...e.zones].join(', ') : 'Scene on the NTUST campus'}</div>
+                  <div className="small muted" style={{ margin: '4px 0 6px' }}>{SCENE_NAMES[sc]}{e.zones.size ? ` · ${[...e.zones].join(', ')}` : ''}</div>
                   {!PENDING.has(sc) && e.species.length ? (
                     <div className="chips">{e.species.map((d) => <Link key={d.species.taxon_id} className="pill green" to={`/species/${encodeURIComponent(d.species.taxon_id)}`}>{d.species.zh_label}</Link>)}</div>
                   ) : <div className="small muted">{PENDING.has(sc) ? 'Plants not yet assigned.' : 'No trees mapped yet.'}</div>}
