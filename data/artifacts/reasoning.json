@@ -1,32 +1,31 @@
 {
-  "new_triples": 127475,
+  "new_triples": 130409,
   "examples": [
     {
       "rule_id": "Transitivity",
       "premises": [
-        "北宜路 隸屬地點 新店區",
-        "新店區 隸屬地點 新北市"
+        "公園路 隸屬地點 林口區",
+        "林口區 隸屬地點 新北市"
       ],
-      "conclusion": "北宜路 隸屬地點 新北市",
+      "conclusion": "公園路 隸屬地點 新北市",
       "kind": "observed"
     },
     {
       "rule_id": "Transitivity",
       "premises": [
-        "185號綠地 隸屬地點 北投區",
-        "北投區 隸屬地點 臺北市",
-        "臺北市 隸屬地點 臺灣"
+        "大業路525巷 隸屬地點 北投區",
+        "北投區 隸屬地點 臺北市"
       ],
-      "conclusion": "185號綠地 隸屬地點 臺灣",
+      "conclusion": "大業路525巷 隸屬地點 臺北市",
       "kind": "observed"
     },
     {
       "rule_id": "Transitivity",
       "premises": [
-        "八里大道 隸屬地點 八里區",
-        "八里區 隸屬地點 新北市"
+        "民生東路三段 隸屬地點 中山區",
+        "中山區 隸屬地點 臺北市"
       ],
-      "conclusion": "八里大道 隸屬地點 新北市",
+      "conclusion": "民生東路三段 隸屬地點 臺北市",
       "kind": "observed"
     },
     {
@@ -115,12 +114,11 @@
     },
     {
       "rule_id": "DisjointStatuses",
-      "kind": "illustrative",
       "premises": [
-        "示例物種甲的來源甲記為原生，來源乙記為歸化",
-        "原生與歸化互斥"
+        "llm:wiki：落葉；llm:forestry：常綠"
       ],
-      "conclusion": "示例物種甲的狀態不相容"
+      "conclusion": "栓皮櫟 · 來源矛盾",
+      "kind": "observed"
     },
     {
       "rule_id": "DisjointStatuses",
@@ -143,28 +141,25 @@
     {
       "rule_id": "Cardinality",
       "premises": [
-        "榕樹 正名 Ficus microcarpa",
-        "葉性有 0 筆"
+        "栓皮櫟 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0055025>->tg:hasLeafHabit"
       ],
-      "conclusion": "榕樹 符合物種基數限制",
+      "conclusion": "違反基數限制",
       "kind": "observed"
     },
     {
       "rule_id": "Cardinality",
       "premises": [
-        "茄冬 正名 Bischofia javanica",
-        "葉性有 0 筆"
+        "榔榆 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0055703>->tg:hasLeafHabit"
       ],
-      "conclusion": "茄冬 符合物種基數限制",
+      "conclusion": "違反基數限制",
       "kind": "observed"
     },
     {
       "rule_id": "Cardinality",
       "premises": [
-        "樟樹 正名 Camphora officinarum",
-        "葉性有 0 筆"
+        "第倫桃 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0053392>->tg:hasLeafHabit"
       ],
-      "conclusion": "樟樹 符合物種基數限制",
+      "conclusion": "違反基數限制",
       "kind": "observed"
     },
     {
@@ -194,7 +189,7 @@
     {
       "rule_id": "NameInconsistency",
       "premises": [
-        "t0046305：taicol/taipei「榕樹」；newtaipei「榕樹(錐形榕、矮榕、層次榕)」；newtaipei「榕樹錐形榕矮榕層次榕」"
+        "t0046305：taicol/taipei「榕樹」；newtaipei「榕樹(錐形榕、矮榕、層次榕)」"
       ],
       "conclusion": "榕樹 · 命名不一致",
       "kind": "observed"
@@ -217,13 +212,11 @@
     },
     {
       "rule_id": "SourceConflict",
-      "kind": "illustrative",
       "premises": [
-        "來源甲將示例物種甲記為原生",
-        "來源乙記為歸化",
-        "原生與歸化互斥"
+        "llm:wiki：落葉；llm:forestry：常綠"
       ],
-      "conclusion": "示例物種甲有來源矛盾"
+      "conclusion": "栓皮櫟 · 來源矛盾",
+      "kind": "observed"
     },
     {
       "rule_id": "SourceConflict",
@@ -247,9 +240,16 @@
     }
   ],
   "shacl": {
-    "conforms": true,
-    "violation_count": 0,
-    "violations": []
+    "conforms": false,
+    "violation_count": 6,
+    "violations": [
+      "栓皮櫟 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0055025>->tg:hasLeafHabit",
+      "榔榆 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0055703>->tg:hasLeafHabit",
+      "第倫桃 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0053392>->tg:hasLeafHabit",
+      "臘腸樹 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0074451>->tg:hasLeafHabit",
+      "茄冬 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0040381>->tg:hasLeafHabit",
+      "阿勒勃 · 具有葉性 · More than 1 values on <https://treegraph.kulimi.tw/id/species/t0073060>->tg:hasLeafHabit"
+    ]
   },
   "issues": [
     {
@@ -282,7 +282,7 @@
     {
       "type": "NameInconsistency",
       "entity": "https://treegraph.kulimi.tw/id/species/t0046305",
-      "detail": "t0046305：taicol/taipei「榕樹」；newtaipei「榕樹(錐形榕、矮榕、層次榕)」；newtaipei「榕樹錐形榕矮榕層次榕」",
+      "detail": "t0046305：taicol/taipei「榕樹」；newtaipei「榕樹(錐形榕、矮榕、層次榕)」",
       "sources": [
         "newtaipei",
         "taicol",
@@ -539,7 +539,7 @@
     {
       "type": "NameInconsistency",
       "entity": "https://treegraph.kulimi.tw/id/species/t0058988",
-      "detail": "t0058988：newtaipei「台灣海棗(刺葵)」；forestry/taicol/taipei「臺灣海棗」；newtaipei「臺灣海棗刺葵」",
+      "detail": "t0058988：newtaipei「台灣海棗(刺葵)」；forestry/taicol/taipei「臺灣海棗」；newtaipei「臺灣海棗(刺葵)」",
       "sources": [
         "forestry",
         "newtaipei",
@@ -680,8 +680,8 @@
     },
     {
       "type": "NameInconsistency",
-      "entity": "https://treegraph.kulimi.tw/id/species/t0031390",
-      "detail": "t0031390：newtaipei/taipei「木瓜」；taicol「粒突箱魨」",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0052865",
+      "detail": "t0052865：newtaipei/taipei「木瓜」；taicol「番木瓜」",
       "sources": [
         "newtaipei",
         "taicol",
@@ -730,8 +730,8 @@
     },
     {
       "type": "NameInconsistency",
-      "entity": "https://treegraph.kulimi.tw/id/species/t0028443",
-      "detail": "t0028443：newtaipei「含笑」；taicol「細斑瞻星魚」",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054451",
+      "detail": "t0054451：newtaipei「含笑」；taicol「含笑花」",
       "sources": [
         "newtaipei",
         "taicol"
@@ -758,7 +758,7 @@
     {
       "type": "NameInconsistency",
       "entity": "https://treegraph.kulimi.tw/id/species/t0055194",
-      "detail": "t0055194：taicol「垂柳」；newtaipei「柳樹(垂柳)」；newtaipei「柳樹垂柳」",
+      "detail": "t0055194：taicol「垂柳」；newtaipei「柳樹(垂柳)」",
       "sources": [
         "newtaipei",
         "taicol"
@@ -786,7 +786,7 @@
     {
       "type": "NameInconsistency",
       "entity": "https://treegraph.kulimi.tw/id/species/t0075945",
-      "detail": "t0075945：taicol「槐樹」；newtaipei「槐樹(及黃槐)」；newtaipei「槐樹及黃槐」",
+      "detail": "t0075945：taicol「槐樹」；newtaipei「槐樹(及黃槐)」",
       "sources": [
         "newtaipei",
         "taicol"
@@ -795,7 +795,7 @@
     {
       "type": "NameInconsistency",
       "entity": "https://treegraph.kulimi.tw/id/species/t0073028",
-      "detail": "t0073028：newtaipei「橄欖樹(錫蘭)」；newtaipei「橄欖樹錫蘭」；taicol「青橄欖」",
+      "detail": "t0073028：newtaipei「橄欖樹(錫蘭)」；taicol「青橄欖」",
       "sources": [
         "newtaipei",
         "taicol"
@@ -812,8 +812,8 @@
     },
     {
       "type": "NameInconsistency",
-      "entity": "https://treegraph.kulimi.tw/id/species/t0028947",
-      "detail": "t0028947：newtaipei「紅花(洋紅)風鈴木」；newtaipei「紅花洋紅風鈴木」；taicol「點帶石斑魚」",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0052875",
+      "detail": "t0052875：taicol「川紅花」；newtaipei「紅花(洋紅)風鈴木」",
       "sources": [
         "newtaipei",
         "taicol"
@@ -926,6 +926,15 @@
       "sources": [
         "campus",
         "taicol"
+      ]
+    },
+    {
+      "type": "SourceConflict",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055025",
+      "detail": "llm:wiki：落葉；llm:forestry：常綠",
+      "sources": [
+        "llm:wiki",
+        "llm:forestry"
       ]
     }
   ]

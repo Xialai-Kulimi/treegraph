@@ -2425,7 +2425,7 @@
     "source": "taipei",
     "normalized": "木瓜",
     "method": "zh",
-    "taxon_id": "t0031390",
+    "taxon_id": "t0052865",
     "result": "resolved",
     "note": ""
   },
@@ -2435,7 +2435,7 @@
     "source": "newtaipei",
     "normalized": "木瓜",
     "method": "zh",
-    "taxon_id": "t0031390",
+    "taxon_id": "t0052865",
     "result": "resolved",
     "note": ""
   },
@@ -3065,7 +3065,7 @@
     "source": "newtaipei",
     "normalized": "含笑",
     "method": "zh",
-    "taxon_id": "t0028443",
+    "taxon_id": "t0054451",
     "result": "resolved",
     "note": ""
   },
@@ -3334,10 +3334,10 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "紅花洋紅風鈴木",
-    "method": "zh",
-    "taxon_id": "t0028947",
+    "method": "wiki",
+    "taxon_id": "t0052875",
     "result": "resolved",
-    "note": ""
+    "note": "zh Wikipedia 紅花 -> Wikidata P225 Carthamus tinctorius -> TaiCOL accepted"
   },
   {
     "raw_name": "羅望子",

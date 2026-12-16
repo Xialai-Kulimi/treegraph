@@ -64,7 +64,9 @@ def _match(get, zh, sci, cultivar, raw_zh=None):
 
     hits = []
     for variant in _zh_variants(zh, raw_zh):
-        hits = [h for h in _rows(get, "taxon", common_name=variant) if h["taxon_status"] == "accepted"]
+        # Common names are shared across kingdoms (木瓜 is also a boxfish in TaiCOL): keep plants only.
+        hits = [h for h in _rows(get, "taxon", common_name=variant)
+                if h["taxon_status"] == "accepted" and h.get("kingdom", "Plantae") == "Plantae"]
         if hits:
             break
     if not hits:
@@ -163,8 +165,9 @@ def resolve_all(candidates: list[Candidate] | None = None, *, get=http.json, art
             record = records[tid]
             if cultivar and raw_sci:
                 record["accepted_name"] = raw_sci
-            if zh != record["zh_label"] and zh not in record["alt_labels"]:
-                record["alt_labels"].append(zh)
+            shown = c["zh"].replace("台", "臺").strip()  # keep the source's own punctuation for display
+            if zh != record["zh_label"] and shown not in record["alt_labels"] and zh not in record["alt_labels"]:
+                record["alt_labels"].append(shown)
             record["sources"] = sorted(set(record["sources"]).union(c["sources"]))
 
         for source in c["sources"]:

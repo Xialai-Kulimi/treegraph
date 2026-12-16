@@ -33,7 +33,7 @@ export:
 	cd web && npm run export
 
 screenshots:
-	cd web && npx tsx ../scripts/screenshots.ts
+	cd web && node scripts/screenshots.mjs
 
 test:
 	uv run pytest -q

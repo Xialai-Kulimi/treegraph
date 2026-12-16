@@ -11,7 +11,7 @@
     "is_endemic": false,
     "alt_labels": [
       "正榕",
-      "榕樹錐形榕矮榕層次榕"
+      "榕樹(錐形榕、矮榕、層次榕)"
     ],
     "synonyms": [
       "Ficus microcarpum",
@@ -4008,7 +4008,7 @@
     "alt_labels": [
       "臺灣海棗",
       "桄榔",
-      "臺灣海棗刺葵"
+      "臺灣海棗(刺葵)"
     ],
     "synonyms": [
       "Phoenix humilis var. hanceana",
@@ -6706,9 +6706,9 @@
     ]
   },
   {
-    "taxon_id": "t0031390",
-    "accepted_name": "Ostracion cubicum",
-    "zh_label": "粒突箱魨",
+    "taxon_id": "t0052865",
+    "accepted_name": "Carica papaya",
+    "zh_label": "番木瓜",
     "cultivar_of": null,
     "sources": [
       "newtaipei",
@@ -6716,33 +6716,45 @@
     ],
     "is_endemic": false,
     "alt_labels": [
-      "木瓜",
-      "箱河魨",
-      "海牛港"
+      "木瓜"
     ],
     "synonyms": [
-      "Ostracion cubicus",
-      "Ostracion argus",
-      "Ostracion tuberculatus"
+      "Papaya carica"
     ],
-    "alien_type": "native",
-    "name_author": "Linnaeus, 1758",
-    "redlist": null,
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
     "rank": "Species",
-    "genus": "Ostracion",
-    "genus_zh": "箱魨屬",
-    "family": "Ostraciidae",
-    "family_zh": "箱魨科",
-    "order": "Tetraodontiformes",
-    "order_zh": "魨形目",
-    "wikidata_qid": "Q116179159",
-    "uses_zh": [],
+    "genus": "Carica",
+    "genus_zh": "木瓜屬",
+    "family": "Caricaceae",
+    "family_zh": "番木瓜科",
+    "order": "Brassicales",
+    "order_zh": "十字花目",
+    "wikidata_qid": "Q34887",
+    "uses_zh": [
+      "果實",
+      "藥用植物",
+      "蔬菜",
+      "食物"
+    ],
     "forestry": null,
-    "wiki_title": "粒突箱魨",
-    "wiki_text": "粒突箱魨（學名：Ostracion cubicus），俗名木瓜，為條鰭魚綱魨形目箱魨科的其中一種。\n\n\n== 分佈 ==\n\n本魚分佈於印度太平洋區，包括東非、南非、馬達加斯加、模里西斯、紅海、塞席爾群島、留尼旺、馬爾地夫、聖誕島、印度、斯里蘭卡、緬甸、臺灣、泰國、中國、韓國、日本、菲律賓、越南、泰國、馬來西亞、印尼、關島、庫克群島、新幾內亞、澳洲、密克羅尼西亞、馬裡亞納群島、新喀裡多尼亞、薩摩亞群島、東加、萬那杜、法屬波里尼西亞等海域。該物種的模式產地在印度。\n\n\n== 深度 ==\n水深1至280公尺。\n\n\n== 特徵 ==\n本魚略呈正立方體；口小，唇厚略突出。魚唇後之體甲前端開口直徑約與眼窩相等，吻背部淺凹，體長為體高3倍，鱗片特化成骨質盾板的堅硬外殼，表皮粗糙。幼魚體色成鮮豔的金黃色，身上遍佈黑色的圓形黑斑，似一顆黃底黑斑的小圓球，隨成長變為黃棕色；特別是雄魚體帶藍灰色，具有許多大黑點，骨板的接縫為黃褐色，因此形成許多六角形花紋，雌魚則略帶橄欖色，背鰭軟條8-9枚、臀鰭軟條9枚，體長可達45公分。\n\n\n== 生態 ==\n本魚棲息於潟湖或珊瑚礁區，通常獨居，性情膽小且遲鈍，受驚嚇時體會分泌毒素。屬雜食性，以藻類和小型無脊椎動物等為食，繁殖發生在春季，以由1隻雄魚和2-4隻雌魚組成的小群體進行，產浮游性卵。\n\n\n== 經濟利用 ==\n可食用，但須去除內臟，多做為觀賞魚，特別是顯色較黃的幼魚個體，俗稱金木瓜。幼魚的模樣十分可愛，因此深受世界各地水中攝影師的喜愛。 但也由於牠逗趣的模樣，而成為觀賞魚的明星魚種。\n\n\n== 參考文獻 ==\n\nFroese, R. & Pauly, D. (eds.) (2011). Ostracion cubicus. FishBase. Version 2011-12.\n臺灣魚類資料庫 （頁面存檔備份，存於網際網路檔案館）\n\n\n== 擴展閱讀 ==",
-    "inat_id": 49378,
-    "inat_obs_count": 5484,
-    "flowering_months": []
+    "wiki_title": "番木瓜",
+    "wiki_text": "番木瓜（學名：Carica papaya）又名木瓜、萬壽果，熱帶和亞熱帶大型草本，葉大掌狀，大多為雌雄異株，花黃色，果實長圓形，果肉厚味甜。木瓜的乳汁含木瓜蛋白酶，是製作鬆肉粉的主要成分。\n中國古代即有「木瓜」，《詩經·衛風·木瓜》所稱之「木瓜」是貼梗海棠的果實，而番木瓜約在17世紀引進中國大陸，約在清朝末年再引入臺灣。\n\n\n== 型態 ==\n\n木瓜一般高2－3米的植物，兼具草本和木本特質，因為缺乏次生生長其所以亦有人認為是草本植物。莖直立，底層分枝較少，主要在頂部生長。成年葉簡單，大型，葉柄長，通常存活3-8個月，凋落後在樹上留下持久的粗大葉痕；幼苗葉片無裂，第二個葉片分裂；花乳白色，有雌花、雄花和兩性花。雄花的花型小，花瓣基部筒狀；兩性花按雌蕊、雄蕊發育的情況又分為雌型兩性花、雄型兩性花和長圓形兩性花等3種，以長圓形兩型花發育的果實最好。因花性的不同，植株可分單性株和兩性株，雌株只開雌花，花性穩定，如有兩性株的花粉授粉，結果力強，亦有天然單性結實現象。兩性株開各種類型的花，往往受外界條件影響，花性不穩定，結出不同的果實，稱異型果現象。\n果實長圓形、卵形或洋梨形，單果重1－2.5千克，成熟時果皮由綠變黃，肉厚、肉質軟滑，為橙黃色或紅色。種子未成熟時白色，成熟時黑色，外種皮有皺紋，種皮外有一層透明膠質的假種皮包圍。\n\n\n== 分佈 ==\n木瓜原產熱帶的美洲，在墨西哥已種植了幾個世紀。現時木瓜普遍在熱帶地區都有種植，例如印度、菲律賓、臺灣、巴西和南中國等地。而亞洲又以廣東一帶和臺灣栽培最多。\n\n\n== 歷史 ==\n\n番木瓜起源於泛中美洲，迄今可以從墨西哥和中美洲的部分地區找到野生的番木瓜種群；雖然有關考古學方面證據相對匱乏，但地理和生物學證據表明：現代種植番木瓜的前身可能是早先文明將野生的番木瓜科植物逐步馴化栽培的產物，瑪雅人在該歷史中極有可能承擔了最主要的角色；這一過程塑造了現代番木瓜的許多重要且特有的性狀，除了單方面的果實質量和抗性的改善以外，還包括了雙性植株基因頻率的顯著提升等。\n主流觀點指出，番木瓜由西班牙人在16世紀以種子的形式帶入南美洲；並在1550年左右又將番木瓜種子引入菲律賓群島。\n番木瓜有40多個品種。較重要的有：\n\n塊根徒木瓜（Carica cauliflora Jacq.=Vasconcellea cauliflora）\n秘魯番木瓜（Carica monoica Desf.=Vasconcellea monoica）\n山番木瓜（Carica candamarcensis Hook.f.=Vasconcellea pubescens）\n槲葉番木瓜（Carica quercifolia Benth.et Hood.=Vasconcellea quercifolia）\n五稜番木瓜（Carica pentagona Heilb.=Vasconcellea × heilbornii）\n臺農五號番木瓜（Tai-Non No.V）是中華民國的農業試驗所以雜交的方式育成，對蚜蟲傳播的｢木瓜輪點病PRSV｣具抗性。長果型，紅肉種。\n\n\n== 營養 ==\n果實含有豐富木瓜酶，維生素C、B及鈣、磷及礦物質，營養豐富，果實含大量豐富的胡蘿卜素、蛋白質、鈣鹽、蛋白酶、檸檬酶等。\n\n\n== 用途 ==\n成熟果實可以作為水果食用或做成果乾、蜜餞等，在原產地墨西哥常做為水果沙拉在早餐食用。在臺灣以其果汁做成木瓜牛奶。在泰國和寮國等東南亞國家，以未熟果做成青木瓜沙拉；中國民間將青木瓜視作蔬菜炒食。果實中含有木瓜蛋白酶，可做成鬆肉粉用來軟化肉類，亦有做成保健食品。木瓜種子有辛辣味，可作為胡椒之代用品。\n木瓜葉在印尼料理中作為一種蔬菜食用，在中國民間極少作為野菜。木瓜嫩莖主要被用於餵養家兔等動物，部分地區有食用其肉質莖或花序的習慣。\n中醫認為，木瓜果消食，驅蟲，消腫解毒，通乳，降壓。治消化不良，蟯蟲病，癰癤腫毒，跌打損傷，濕疹，蜈蚣咬傷，潰瘍病，產婦乳少，痢疾，高血壓症，二便不暢；根、葉、花治骨折，搗敷潰瘍。\n\n\n== 主要病害 ==\n木瓜輪點病\n此病使瓜肉成輪點狀斑，有異味，由蚜蟲傳佈。臺灣由農試所雜交成功的｢臺農五號｣是專針對此病。\n\n真菌寄生\n\n\n== 圖集 ==\n\n\n== 參考文獻 ==\n\n\n== 外部連結 ==\n\n（繁體中文）木瓜品種介紹 （頁面存檔備份，存於網際網路檔案館） 臺灣行政院農業委員會\n（繁體中文）番木瓜, Fanmugua （頁面存檔備份，存於網際網路檔案館） 藥用植物圖像資料庫（香港浸會大學中醫藥學院）",
+    "inat_id": 62811,
+    "inat_obs_count": 45312,
+    "flowering_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11
+    ]
   },
   {
     "taxon_id": "t0053033",
@@ -8381,45 +8393,45 @@
     ]
   },
   {
-    "taxon_id": "t0028443",
-    "accepted_name": "Uranoscopus affinis",
-    "zh_label": "細斑瞻星魚",
+    "taxon_id": "t0054451",
+    "accepted_name": "Magnolia figo",
+    "zh_label": "含笑花",
     "cultivar_of": null,
     "sources": [
       "newtaipei"
     ],
     "is_endemic": false,
     "alt_labels": [
-      "紫鰧",
-      "寡鱗鰧",
-      "少鱗鰧",
-      "大頭丁",
-      "眼鏡魚",
-      "含笑",
-      "向天虎",
-      "寡鱗瞻星魚",
-      "土佐鰧",
-      "土佐瞻星魚"
+      "含笑"
     ],
-    "synonyms": [],
-    "alien_type": "native",
-    "name_author": "Cuvier, 1829",
+    "synonyms": [
+      "Liriodendron figo",
+      "Magnolia fuscata",
+      "Michelia figo",
+      "Michelia fuscata"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Lour.) DC.",
     "redlist": null,
     "rank": "Species",
-    "genus": "Uranoscopus",
-    "genus_zh": "鰧屬",
-    "family": "Uranoscopidae",
-    "family_zh": "鰧科",
-    "order": "Labriformes",
-    "order_zh": "隆頭魚目",
-    "wikidata_qid": "Q3200252",
+    "genus": "Magnolia",
+    "genus_zh": "木蘭屬",
+    "family": "Magnoliaceae",
+    "family_zh": "木蘭科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目",
+    "wikidata_qid": "Q311864",
     "uses_zh": [],
     "forestry": null,
-    "wiki_title": "少鱗鰧",
-    "wiki_text": "少鱗鰧（學名：Uranoscopus oligolepis），又稱寡鱗瞻星魚，為條鰭魚綱鱸形目瞻星魚科的其中一種，俗名石頭格。\n\n\n== 分佈 ==\n本魚分佈於西太平洋區，包括中國、香港、臺灣、馬來西亞、泰國、印尼、帛琉、新喀裡多尼亞海域。\n\n\n== 深度 ==\n水深7至64公尺。\n\n\n== 特徵 ==\n本魚頭大，體延長，前端平扁。背鰭2枚，具呼吸瓣，體上半部褐色，下半部銀白色，第一背鰭硬棘部具一黑色斑塊，體被小型圓鱗，側線上位，背鰭硬棘4枚，背鰭軟條12至14枚；臀鰭軟條13至14枚。體長可達25公分。\n\n\n== 生態 ==\n本魚棲息於沙泥底海域，屬小型底棲性肉食魚類，常將身體埋於沙中，僅露出眼睛，以口腔的皮瓣引誘和補食其他小魚及底棲性生物。\n\n\n== 經濟利用 ==\n可食用，味劣，多作下雜魚處理。具有毒棘，易傷人。\n\n\n== 參考文獻 ==\nFroese, R. & Pauly, D. (eds.) (2011). Uranoscopus oligolepis. FishBase. Version 2011-12.\n臺灣魚類資料庫 （頁面存檔備份，存於網際網路檔案館）",
-    "inat_id": 621993,
-    "inat_obs_count": 5,
-    "flowering_months": []
+    "wiki_title": "含笑花",
+    "wiki_text": "含笑花（學名：Michelia figo）是木蘭科含笑屬的一種植物，又名含笑、含笑梅、笑梅、香蕉花。原産於華南地區，廣東鼎湖山也有野生分佈，中國各地有種植。含笑花生於陰坡雜木林中，溪谷沿岸尤為茂盛。喜肥，喜半陰，在弱陰下最利生長，忌強烈陽光直射，夏季要注意遮陰。秋末霜前移入溫室，在10℃左右溫度下越冬不耐乾燥瘠薄，也怕積水，要求排水良好、肥沃的微酸性壤土，中性土壤也能適應 。\n\n\n== 形態 ==\n含笑花是常綠灌木或小喬木。含笑花的花有一種非常獨特而濃烈的香蕉味香氣，所以一般都作為觀賞植物來種植，為庭園帶來香氣。也可提芳香油，花瓣可拌入茶葉製成花茶，或供藥用。此外含笑花中的香葉醇精油對德國小蠊雄性成蟲有驅避活性。其揮髮油中的多種成分對倉儲害蟲、蚊蟲等均有較好的觸殺活性。含笑花可常年開花，花色從白色、乳黃色到紫色不等，開花盛期在春季，幼芽、嫩枝、葉柄及花苞均密生黃褐色絨毛。葉深綠色，互生，長橢圓形而先端較尖，革質，上表皮無毛，長約10釐米。\n\n\n== 參考 ==\nFact Sheet FPS-404 （頁面存檔備份，存於網際網路檔案館）, University of Florida\nDetailed information on Banana Shrub, Port Wine Magnolia (Michelia figo)（頁面存檔備份，存於網際網路檔案館）\n臺中縣華龍國小：校園植物：含笑花\n國立勤益科技大學：學校簡介：校園環境：勤益校園植物資料庫：含笑花\n\n\n== 參看 ==\n含笑屬植物\n\n\n== 外部連結 ==\n（繁體中文）（英文） 含笑 Hanxiao（頁面存檔備份，存於網際網路檔案館） 藥用植物圖像資料庫 （香港浸會大學中醫藥學院）\n\n\n== 延伸閱讀 ==\n[編]",
+    "inat_id": 208814,
+    "inat_obs_count": 3287,
+    "flowering_months": [
+      2,
+      3,
+      4
+    ]
   },
   {
     "taxon_id": "t0053082",
@@ -8691,7 +8703,7 @@
     ],
     "is_endemic": false,
     "alt_labels": [
-      "柳樹垂柳"
+      "柳樹(垂柳)"
     ],
     "synonyms": [
       "Salix pendulina var. blanda",
@@ -8879,7 +8891,7 @@
     ],
     "is_endemic": false,
     "alt_labels": [
-      "槐樹及黃槐"
+      "槐樹(及黃槐)"
     ],
     "synonyms": [],
     "alien_type": "cultured",
@@ -8922,7 +8934,7 @@
     "alt_labels": [
       "橄欖",
       "綠欖",
-      "橄欖樹錫蘭"
+      "橄欖樹(錫蘭)"
     ],
     "synonyms": [],
     "alien_type": "cultured",
@@ -9080,53 +9092,40 @@
     ]
   },
   {
-    "taxon_id": "t0028947",
-    "accepted_name": "Epinephelus coioides",
-    "zh_label": "點帶石斑魚",
+    "taxon_id": "t0052875",
+    "accepted_name": "Carthamus tinctorius",
+    "zh_label": "川紅花",
     "cultivar_of": null,
     "sources": [
       "newtaipei"
     ],
     "is_endemic": false,
     "alt_labels": [
-      "橘點石斑魚",
-      "石斑",
-      "過魚",
-      "紅花",
-      "紅點虎麻",
-      "紅斑",
-      "青斑",
-      "紅花洋紅風鈴木"
+      "紅花(洋紅)風鈴木"
     ],
-    "synonyms": [
-      "Cephalopholis nebulosus",
-      "Epinephelus coiodes",
-      "Epinephelus suillus",
-      "Serranus salmonoides",
-      "Epinephelus nebulosus",
-      "Epinephelus salmoides",
-      "Serranus suillus",
-      "Serranus nebulosus",
-      "Homalogrystes guntheri",
-      "Bola coioides"
-    ],
-    "alien_type": "native",
-    "name_author": "(Hamilton, 1822)",
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "L.",
     "redlist": null,
     "rank": "Species",
-    "genus": "Epinephelus",
-    "genus_zh": "石斑魚屬",
-    "family": "Serranidae",
-    "family_zh": "鮨科",
-    "order": "Perciformes",
-    "order_zh": "鱸形目",
-    "wikidata_qid": "Q591397",
-    "uses_zh": [],
+    "genus": "Carthamus",
+    "genus_zh": "紅花屬",
+    "family": "Asteraceae",
+    "family_zh": "菊科",
+    "order": "Asterales",
+    "order_zh": "菊目",
+    "wikidata_qid": "Q156625",
+    "uses_zh": [
+      "染料",
+      "染料植物",
+      "藥用植物",
+      "食物"
+    ],
     "forestry": null,
-    "wiki_title": "點帶石斑魚",
-    "wiki_text": "點帶石斑魚（學名：Epinephelus coioides），又稱斜帶石斑魚、青斑或紅點石斑魚，為條鰭魚綱鱸形目鱸亞目鮨科石斑魚屬的魚類，屬肉食性，以甲殼類、魚類為食，可做為食用魚及養殖魚。該物種的模式產地在恆河口。\n\n\n== 分佈 ==\n一般棲息於熱帶及亞熱帶的珊瑚礁、岩礁海底，分佈於印度西太平洋區，從紅海至斐濟，北從琉球群島，南迄阿拉弗拉海海域，棲息深度可達100公尺，體長可達120公分，生活在水質混濁的礁石區海域、半鹹水域。\n\n\n== 型態 ==\n體型呈長橢圓形，有些側扁，頭部及體背側黃褐色且散佈許多局褐色或紅褐色小點，腹側淡白。\n\n\n== 習性 ==\n底棲性魚類，幼魚多生活在淺水域，長大後移至較深水域。點帶石斑為夜行性物種，具有領域性。點帶石斑為廣溫廣鹽性物種，對環境的適應力強。\n\n\n== 參考文獻 ==\n\n\n== 延伸閱讀 ==",
-    "inat_id": 100089,
-    "inat_obs_count": 1271,
+    "wiki_title": "紅花",
+    "wiki_text": "紅花（學名：Carthamus tinctorius)，又名紅藍花，屬菊科植物。原產於亞洲和非洲地區，在埃及已有四千年栽培歷史。如今在全球都有栽培，其中印度栽培規模最大。\n\n\n== 名稱 ==\n紅花又稱紅藍、黃藍，菊科紅花屬。這種花不宜與番紅花相混淆。\n紅花古稱「煙支」、「燕支」、「胭脂」等，原產於西域。匈奴人認為妻妾如紅花般可愛，因此稱之為閼氏。古時胭脂山（今甘肅省永昌縣、山丹縣之間）盛產紅花，漢武帝時大將霍去病奪下曾為匈奴佔領的焉支山，使匈奴人「婦女無顏色」。\n\n\n== 形態 ==\n一年生直立草本植物，高可達90釐米。葉為卵形或卵狀披針形，邊緣有針刺，先端尖銳；頭狀花序頂生，兩性管狀花，花初開為黃色，後轉為橘紅色。\n\n\n== 用途 ==\n花曬乾之後可作紅色染料（紅花苷）或胭脂。春季初生的紅花幼苗可作蔬菜食用，稱之為「紅花菜」。種子可榨油。花曬乾可作藥用，稱為「紅藍花」。\n\n\n=== 藥用 ===\n\n紅花曬乾後可作中藥使用，性溫，味辛，歸心、肝經，功能活血通經、祛瘀止痛。用於痛經、閉經、產後瘀滯、跌打損傷、癥瘕積聚及斑疹。孕婦禁用。\n\n\n== 參考文獻 ==\n\n\n== 外部連結 ==\n（簡體中文）中國數字植物標本館中的相關內容：紅花\n紅花 Honghua （頁面存檔備份，存於網際網路檔案館） 藥用植物圖像資料庫 (香港浸會大學中醫藥學院)（中文）（英文）\n紅花 中藥材圖像資料庫  (香港浸會大學中醫藥學院) （中文）（英文）\n紅花 Hong Hua （頁面存檔備份，存於網際網路檔案館） 中藥標本資料庫 (香港浸會大學中醫藥學院) （繁體中文）（英文）",
+    "inat_id": 76135,
+    "inat_obs_count": 3265,
     "flowering_months": []
   },
   {

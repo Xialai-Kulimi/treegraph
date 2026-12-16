@@ -86,3 +86,14 @@ def test_zh_variants_cover_parentheses_and_tai():
     v = _zh_variants("臺灣海棗刺葵", "台灣海棗(刺葵)")
     assert "臺灣海棗" in v and "台灣海棗" in v and "刺葵" in v
     assert "台灣櫸" in _zh_variants("臺灣櫸")
+
+
+def test_common_name_ignores_animals(tmp_path):
+    from treegraph.resolve import _match
+    def get(url, params):
+        if url.endswith("/taxon") and params.get("common_name") == "木瓜":
+            return {"data": [{"taxon_id": "t0031390", "taxon_status": "accepted", "kingdom": "Animalia", "rank": "Species",
+                              "common_name_c": "粒突箱魨", "alternative_name_c": "木瓜", "simple_name": "Ostracion cubicum"}]}
+        return {"data": []}
+    hit, _ = _match(get, "木瓜", "", False)
+    assert hit is None or hit.get("kingdom") != "Animalia"

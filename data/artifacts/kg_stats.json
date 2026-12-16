@@ -1,9 +1,9 @@
 {
   "unmapped_taipei_rows": 1489,
   "classes_used": 26,
-  "entities": 92342,
-  "triples": 793147,
-  "inferred_triples": 127475,
+  "entities": 92337,
+  "triples": 806586,
+  "inferred_triples": 130409,
   "species": 270,
   "individuals": 88261,
   "street_trees": 88224,

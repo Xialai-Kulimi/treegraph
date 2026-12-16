@@ -1,0 +1,15 @@
+[Unit]
+Description=Taiwan Tree Graph (DMKD Group 5)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/apps/treegraph
+EnvironmentFile=%h/.config/treegraph/env
+Environment=TREEGRAPH_HOST=127.0.0.1
+Environment=TREEGRAPH_PORT=8650
+ExecStart=%h/apps/treegraph/.venv/bin/python -m server
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
