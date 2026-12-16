@@ -393,7 +393,7 @@
         "correct": false
       },
       "graphrag": {
-        "answer": "根據提供的三元組，與榕樹同科且於春季（3月、4月、5月）開花的行道樹包含「稜果榕」與「構樹」。以下是這兩種樹木分別種植的行政區：\n\n**稜果榕**種植於以下區域：\n信義區 [t1]、文山區 [t2]、大同區 [t3]、北投區 [t4]、內湖區 [t5]、萬華區 [t6]、士林區 [t7]、大安區 [t8]。\n\n**構樹**種植於以下區域：\n北投區 [t9]、信義區 [t10]、大同區 [t11]、中山區 [t12]、士林區 [t13]、文山區 [t14]、南港區 [t15]、中正區 [t16]、大安區 [t17]、內湖區 [t18]、萬華區 [t19]。",
+        "answer": "根據提供的三元組資料，與榕樹（指查詢條件中 `t0046305` 所屬科別的同科植物）同科、在春天（3-5月）開花，且作為行道樹種植的樹種為「稜果榕」與「構樹」。它們種植的區域如下：\n\n**稜果榕**：\n*   信義區 [t2]\n*   文山區 [t4]\n*   大同區 [t6]\n*   北投區 [t8]\n*   內湖區 [t10]\n*   萬華區 [t12]\n*   士林區 [t14]\n*   大安區 [t16]\n\n**構樹**：\n*   北投區 [t18]\n*   信義區 [t20]\n*   新莊區 [t22]\n*   大同區 [t24]\n*   中山區 [t26]\n*   士林區 [t28]\n*   文山區 [t30]\n*   南港區 [t32]\n*   中正區 [t34]\n*   林口區 [t36]\n*   大安區 [t38]\n*   內湖區 [t40]\n*   萬華區 [t42]",
         "entities": [
           {
             "iri": "http://www.wikidata.org/entity/Q714180",
@@ -408,100 +408,215 @@
             "matched_text": "榕樹"
           }
         ],
-        "sparql": "SELECT DISTINCT ?speciesName ?districtName WHERE {\n  ?tree a tg:StreetTree .\n  ?tree tg:ofSpecies ?species .\n  ?tree tg:locatedIn ?road .\n  ?road tg:partOf ?district .\n  ?district a tg:District .\n  ?district rdfs:label ?districtName .\n  FILTER(langMatches(lang(?districtName), \"zh-Hant\"))\n  \n  ?species rdfs:label ?speciesName .\n  FILTER(langMatches(lang(?speciesName), \"zh-Hant\"))\n  \n  ?species tg:floweringIn ?month .\n  FILTER(?month IN (tg:Month3, tg:Month4, tg:Month5))\n  \n  ?species tg:parentTaxon+ ?fam .\n  ?fam a tg:Family .\n  \n  VALUES ?ranguir { <https://treegraph.kulimi.tw/id/species/t0046305> <http://www.wikidata.org/entity/Q714180> }\n  ?ranguir tg:parentTaxon+ ?fam .\n}",
+        "sparql": "SELECT DISTINCT ?species ?name ?districtName WHERE {\n  VALUES ?sp { <https://treegraph.kulimi.tw/id/species/t0046305> }\n  ?sp tg:parentTaxon+ ?fam .\n  ?fam a tg:Family .\n  ?species tg:parentTaxon+ ?fam .\n  ?species a tg:Species .\n  ?species rdfs:label ?name .\n  FILTER(langMatches(lang(?name), \"zh-Hant\"))\n  \n  VALUES ?month { tg:Month3 tg:Month4 tg:Month5 }\n  ?species tg:floweringIn ?month .\n\n  VALUES ?kind { tg:StreetTree tg:StreetTreeGroup }\n  ?tree a ?kind ; tg:ofSpecies ?species ; tg:locatedIn ?road .\n  ?road tg:partOf ?district .\n  ?district a tg:District ; rdfs:label ?districtName .\n  FILTER(langMatches(lang(?districtName), \"zh-Hant\"))\n}",
         "path": [
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "信義區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "文山區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "大同區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "北投區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "內湖區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "萬華區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "士林區"
           ],
           [
-            "稜果榕",
+            "https://treegraph.kulimi.tw/id/species/t0046316",
+            "name",
+            "稜果榕"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0046316",
             "districtName",
             "大安區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "北投區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "信義區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "districtName",
+            "新莊區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "大同區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "中山區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "士林區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "文山區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "南港區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "中正區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "districtName",
+            "林口區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "大安區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "內湖區"
           ],
           [
-            "構樹",
+            "https://treegraph.kulimi.tw/id/species/t0040466",
+            "name",
+            "構樹"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040466",
             "districtName",
             "萬華區"
           ]
@@ -509,8 +624,22 @@
         "triples": [
           {
             "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
             "p": "districtName",
             "o": "信義區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
             "source": "sparql",
             "inferred": false
           },
@@ -523,8 +652,22 @@
           },
           {
             "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
             "p": "districtName",
             "o": "大同區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
             "source": "sparql",
             "inferred": false
           },
@@ -537,8 +680,22 @@
           },
           {
             "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
             "p": "districtName",
             "o": "內湖區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
             "source": "sparql",
             "inferred": false
           },
@@ -551,8 +708,22 @@
           },
           {
             "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
             "p": "districtName",
             "o": "士林區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "稜果榕",
+            "p": "name",
+            "o": "稜果榕",
             "source": "sparql",
             "inferred": false
           },
@@ -565,8 +736,22 @@
           },
           {
             "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
             "p": "districtName",
             "o": "北投區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
             "source": "sparql",
             "inferred": false
           },
@@ -579,8 +764,36 @@
           },
           {
             "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "districtName",
+            "o": "新莊區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
             "p": "districtName",
             "o": "大同區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
             "source": "sparql",
             "inferred": false
           },
@@ -593,8 +806,22 @@
           },
           {
             "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
             "p": "districtName",
             "o": "士林區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
             "source": "sparql",
             "inferred": false
           },
@@ -607,8 +834,22 @@
           },
           {
             "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
             "p": "districtName",
             "o": "南港區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
             "source": "sparql",
             "inferred": false
           },
@@ -621,6 +862,27 @@
           },
           {
             "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "districtName",
+            "o": "林口區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
             "p": "districtName",
             "o": "大安區",
             "source": "sparql",
@@ -628,8 +890,22 @@
           },
           {
             "s": "構樹",
+            "p": "name",
+            "o": "構樹",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
             "p": "districtName",
             "o": "內湖區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "構樹",
+            "p": "name",
+            "o": "構樹",
             "source": "sparql",
             "inferred": false
           },
@@ -646,7 +922,7 @@
       },
       "faithfulness": {
         "rag": 1.0,
-        "graphrag": 0.833
+        "graphrag": 0.96
       },
       "winner": "GraphRAG",
       "reason": "要同時滿足「同科」「春天開花」「是行道樹」三個條件並列出所在區。這些事實分散在不同來源，沒有任何一段文字同時寫出來。",
@@ -2745,6 +3021,6 @@
     "rag_correct": 0,
     "graphrag_correct": 4,
     "rag_faithfulness": 1.0,
-    "graphrag_faithfulness": 0.847
+    "graphrag_faithfulness": 0.872
   }
 }
