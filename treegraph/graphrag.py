@@ -69,7 +69,10 @@ SPARQL_SYSTEM = ("You write one SPARQL 1.1 SELECT query for an RDF knowledge gra
                  "Use only the listed classes, properties and the given entity IRIs. Months are tg:Month1 … "
                  "tg:Month12. Chinese labels use the language tag zh-Hant; filter them with langMatches(lang(?x), \"zh-Hant\"), never lang(?x) = \"zh-Hant\". Return only the query in a ```sparql "
                  "block, without PREFIX lines (they are added automatically). For ranking questions (which … most / top) use "
-                 "ORDER BY with LIMIT 10, never LIMIT 1, so the answer can compare the leaders.")
+                 "ORDER BY with LIMIT 10, never LIMIT 1, so the answer can compare the leaders. "
+                 "Seasons: spring = tg:Month3 tg:Month4 tg:Month5; summer = Month6–8; autumn = Month9–11; "
+                 "winter = Month12, Month1, Month2. 'Same family' means sharing the tg:Family reached by tg:parentTaxon+. "
+                 "Apply these rules directly; do not deliberate over conventions.")
 
 
 def generate_sparql(question: str, entities: list[dict]) -> str:

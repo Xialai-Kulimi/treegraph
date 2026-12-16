@@ -207,7 +207,12 @@ def summarize(questions: list[dict]) -> dict:
     )
 
 
-def run(questions=QUESTIONS, *, artifacts=ARTIFACTS, ds=None, embedder=None, out=None) -> dict:
+def _saved_questions(artifacts=ARTIFACTS):
+    path = artifacts / "comparison.json"
+    return json.loads(path.read_text(encoding="utf-8"))["questions"] if path.exists() else []
+
+
+def run(questions=QUESTIONS, *, artifacts=ARTIFACTS, ds=None, embedder=None, out=None, keep=()) -> dict:
     ds = ds if ds is not None else linking.load_kg(artifacts / "kg.trig")
     linking.use_kg(ds)
     sources = _chunk_sources(artifacts)
@@ -218,7 +223,7 @@ def run(questions=QUESTIONS, *, artifacts=ARTIFACTS, ds=None, embedder=None, out
     rows = []
     for spec in questions:
         question = spec["question_zh"]
-        print(f"Q{spec['id']}: {question}", file=sys.stderr)
+        _log(f"Q{spec['id']}: {question}")
         try:
             gold = GOLD[spec["id"]](ds) if spec["id"] in GOLD else None
         except Exception as exc:  # a failed gold query must not sink the other questions
@@ -229,12 +234,14 @@ def run(questions=QUESTIONS, *, artifacts=ARTIFACTS, ds=None, embedder=None, out
             r["chunks"] = [dict(c, source=c.get("source") or sources.get(c["id"])) for c in r["chunks"]]
         except Exception as exc:
             r = dict(answer="", chunks=[], error=f"{type(exc).__name__}: {exc}")
+        _log(f"  RAG done: {(r.get('error') or r['answer'][:80])!r}")
         try:
             g = graphrag.graphrag_answer(question)
             g["triples"] = evidence_triples(g)
         except Exception as exc:
             g = dict(answer="", entities=[], sparql=None, path=[], triples=[], status="error",
                      error=f"{type(exc).__name__}: {exc}")
+        _log(f"  GraphRAG done: status={g.get('status')} error={g.get('error')} sparql={(g.get('sparql') or '')[:160]!r}")
         r["correct"] = judge_correct(question, gold, r["answer"])
         g["correct"] = judge_correct(question, gold, g["answer"])
         faith = dict(rag=faithfulness(r["answer"], [c["text"] for c in r["chunks"]]),
@@ -243,21 +250,35 @@ def run(questions=QUESTIONS, *, artifacts=ARTIFACTS, ds=None, embedder=None, out
                    question_zh=spec["question_zh"], gold=gold, rag=r, graphrag=g, faithfulness=faith,
                    **{k: previous.get(spec["id"], {}).get(k) for k in HUMAN_FIELDS})
         rows.append(row)
+        _log(f"  judged: rag={r['correct']} graphrag={g['correct']}")
+    if keep:  # --ids: merge the re-run questions into the earlier results
+        rerun = {row["id"] for row in rows}
+        rows = sorted([q for q in keep if q["id"] not in rerun] + rows, key=lambda q: q["id"])
     result = dict(questions=rows, summary=summarize(rows))
     write_json(out, result)
     return result
 
 
+def _log(message):
+    import time
+    print(time.strftime("%H:%M:%S"), message, file=sys.stderr, flush=True)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Run the RAG vs GraphRAG comparison set.")
     parser.add_argument("--gold-only", action="store_true", help="print the SPARQL gold answers and exit")
+    parser.add_argument("--ids", help="comma-separated question ids to re-run; the others keep their saved results")
     args = parser.parse_args(argv)
     if args.gold_only:
         ds = linking.get_kg()
         for qid, fn in GOLD.items():
             print(f"Q{qid}: {fn(ds)}")
         return
-    result = run()
+    if args.ids:
+        ids = {int(x) for x in args.ids.split(",")}
+        result = run([q for q in QUESTIONS if q["id"] in ids], keep=_saved_questions())
+    else:
+        result = run()
     print(json.dumps(result["summary"], ensure_ascii=False))
 
 

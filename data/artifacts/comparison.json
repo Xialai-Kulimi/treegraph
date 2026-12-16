@@ -7,7 +7,7 @@
       "question_zh": "臺北市哪一區的原生行道樹種類最多？",
       "gold": "士林區 has the most native street-tree species (52), followed by 北投區 (50), 南港區 (50), 大安區 (43). Native includes endemic species; counts use Taipei street-tree inventory records resolved to TaiCOL taxa.",
       "rag": {
-        "answer": "\n\n資料中沒有答案。提供的片段僅列出各區部分行道樹的樹種與株數 [c3167][c3863][c3035][c2898][c3861][c3156][c3027][c3165]，未標註哪些為「原生行道樹」，也未提供各區完整的原生樹種種類統計。",
+        "answer": "根據提供的資料片段，資料中**沒有答案**可供判斷哪一區的原生行道樹「種類」最多。\n\n原因說明：\n1. 提供的片段 [c3167, c3863, c3035, c2898, c3861, c3156, c3027, c3165] 僅列出了特定區劃下特定樹種的數量或存在與否，並未提供完整的「行道樹清冊」全貌以統計各區有多少種不同的樹。\n2. 即使嘗試從片段中歸納，資料中提到的樹種如白雞油、白千層、美人樹、菩提樹等，其「是否為原生種」的屬性並未在資料片段 [c3167, c3863, c3035, c3156, c3027, c3165] 中說明；僅有樟樹 [c2898] 在一般認知中可能與原生相關，但依據「不得使用片段以外知識」的規則，無法判定。\n3. 從現有片段看，大安區出現的樹種名稱有「樟樹」[c2898]、「白千層」[c3861]、「白雞油」[c3165]，共 3 種。松山區出現的樹種名稱有「白雞油」[c3167]、「白千層」[c3863]、「美人樹」[c3035]、「菩提樹」[c3156]，共 4 種。信義區出現的樹種名稱有「美人樹」[c3027]，共 1 種。雖然松山區在這些片段中出現的樹種名稱數量較多，但這並不代表松山區整體的原生行道樹種類就最多，因為片段是不完整的樣本，且缺乏「原生」的篩選依據。\n\n因此，基於資料不足，無法回答此問題。",
         "chunks": [
           {
             "id": "c3167",
@@ -61,7 +61,7 @@
         "correct": false
       },
       "graphrag": {
-        "answer": "\n\n僅根據提供的三元組無法判斷「臺北市哪一區的原生行道樹種類最多」。目前只有士林區的種類數量資料：士林區 (name 為士林區) [t1]，speciesCount 為 52 [t2]，但沒有其他區的比較資料，因此不足以回答哪個區最多。",
+        "answer": "根據查詢結果，排名最高的為第一列，即原生行道樹種類最多的區為士林區，共有52種原生行道樹 [t1][t2]。",
         "entities": [
           {
             "iri": "https://treegraph.kulimi.tw/id/City/%E8%87%BA%E5%8C%97%E5%B8%82",
@@ -76,7 +76,7 @@
             "matched_text": "原生"
           }
         ],
-        "sparql": "SELECT ?district (MAX(?name) AS ?name) (COUNT(DISTINCT ?species) AS ?speciesCount)\nWHERE {\n  ?tree a tg:StreetTree ;\n        tg:ofSpecies ?species ;\n        tg:locatedIn ?road .\n\n  ?species a tg:Species ;\n           tg:hasOriginStatus tg:Native .\n\n  ?road tg:partOf ?district .\n\n  ?district a tg:District ;\n            tg:partOf <https://treegraph.kulimi.tw/id/City/%E8%87%BA%E5%8C%97%E5%B8%82> .\n\n  ?district rdfs:label ?name .\n  FILTER(langMatches(lang(?name), \"zh-Hant\"))\n}\nGROUP BY ?district\nORDER BY DESC(?speciesCount)\nLIMIT 1",
+        "sparql": "SELECT ?district ?name (COUNT(DISTINCT ?species) AS ?speciesCount)\nWHERE {\n  ?tree a tg:StreetTree ;\n        tg:ofSpecies ?species ;\n        tg:locatedIn ?road .\n\n  ?species tg:hasOriginStatus tg:Native .\n\n  ?road tg:partOf ?district .\n  ?district a tg:District ;\n            tg:partOf <https://treegraph.kulimi.tw/id/City/%E8%87%BA%E5%8C%97%E5%B8%82> ;\n            rdfs:label ?name .\n\n  FILTER(langMatches(lang(?name), \"zh-Hant\"))\n}\nGROUP BY ?district ?name\nORDER BY DESC(?speciesCount)\nLIMIT 10",
         "path": [
           [
             "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A3%AB%E6%9E%97%E5%8D%80",
@@ -87,6 +87,96 @@
             "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A3%AB%E6%9E%97%E5%8D%80",
             "speciesCount",
             "52"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%8C%97%E6%8A%95%E5%8D%80",
+            "name",
+            "北投區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%8C%97%E6%8A%95%E5%8D%80",
+            "speciesCount",
+            "50"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%8D%97%E6%B8%AF%E5%8D%80",
+            "name",
+            "南港區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%8D%97%E6%B8%AF%E5%8D%80",
+            "speciesCount",
+            "50"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A4%A7%E5%AE%89%E5%8D%80",
+            "name",
+            "大安區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A4%A7%E5%AE%89%E5%8D%80",
+            "speciesCount",
+            "43"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E6%96%87%E5%B1%B1%E5%8D%80",
+            "name",
+            "文山區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E6%96%87%E5%B1%B1%E5%8D%80",
+            "speciesCount",
+            "41"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A4%A7%E5%90%8C%E5%8D%80",
+            "name",
+            "大同區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%A4%A7%E5%90%8C%E5%8D%80",
+            "speciesCount",
+            "41"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E4%BF%A1%E7%BE%A9%E5%8D%80",
+            "name",
+            "信義區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E4%BF%A1%E7%BE%A9%E5%8D%80",
+            "speciesCount",
+            "38"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E4%B8%AD%E5%B1%B1%E5%8D%80",
+            "name",
+            "中山區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E4%B8%AD%E5%B1%B1%E5%8D%80",
+            "speciesCount",
+            "38"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%85%A7%E6%B9%96%E5%8D%80",
+            "name",
+            "內湖區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E5%85%A7%E6%B9%96%E5%8D%80",
+            "speciesCount",
+            "37"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E8%90%AC%E8%8F%AF%E5%8D%80",
+            "name",
+            "萬華區"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/District/%E8%87%BA%E5%8C%97%E5%B8%82/%E8%90%AC%E8%8F%AF%E5%8D%80",
+            "speciesCount",
+            "29"
           ]
         ],
         "triples": [
@@ -103,10 +193,136 @@
             "o": "52",
             "source": "sparql",
             "inferred": false
+          },
+          {
+            "s": "北投區",
+            "p": "name",
+            "o": "北投區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "北投區",
+            "p": "speciesCount",
+            "o": "50",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "南港區",
+            "p": "name",
+            "o": "南港區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "南港區",
+            "p": "speciesCount",
+            "o": "50",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "大安區",
+            "p": "name",
+            "o": "大安區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "大安區",
+            "p": "speciesCount",
+            "o": "43",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "文山區",
+            "p": "name",
+            "o": "文山區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "文山區",
+            "p": "speciesCount",
+            "o": "41",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "大同區",
+            "p": "name",
+            "o": "大同區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "大同區",
+            "p": "speciesCount",
+            "o": "41",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "信義區",
+            "p": "name",
+            "o": "信義區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "信義區",
+            "p": "speciesCount",
+            "o": "38",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "中山區",
+            "p": "name",
+            "o": "中山區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "中山區",
+            "p": "speciesCount",
+            "o": "38",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "內湖區",
+            "p": "name",
+            "o": "內湖區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "內湖區",
+            "p": "speciesCount",
+            "o": "37",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "萬華區",
+            "p": "name",
+            "o": "萬華區",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "萬華區",
+            "p": "speciesCount",
+            "o": "29",
+            "source": "sparql",
+            "inferred": false
           }
         ],
         "status": "ok",
-        "correct": false
+        "correct": true
       },
       "faithfulness": {
         "rag": 1.0,
@@ -123,7 +339,7 @@
       "question_zh": "和榕樹同科、而且也在春天開花的行道樹有哪些？種在哪些區？",
       "gold": "榕樹 is in 桑科 (Moraceae). Street-tree species of the same family flowering in spring (March–May): 構樹 (中山區、大同區、北投區、南港區、士林區、大安區、信義區、新莊區、內湖區、中正區、萬華區、文山區、林口區); 稜果榕 (北投區、大同區、信義區、大安區、萬華區、內湖區、文山區、士林區).",
       "rag": {
-        "answer": "\n\n無法僅依片段列出符合條件的行道樹，因為片段沒有記載白榕、稜果榕、雀榕、春不老等行道樹的春天開花資訊 [c2915][c2936][c2947][c2978][c3996][c4019][c4016]。因此，資料中沒有答案 [c0][c2915][c2936][c2947][c2978][c3996][c4019][c4016]。",
+        "answer": "根據提供的資料片段，無法回答此問題。\n\n原因如下：\n1. 關於「春天開花」：片段 [c0] 僅提及榕樹為常綠大喬木、隱花果成熟時顏色變化，以及北宋時期種植榕樹以避暑熱，並未提供其他樹種或榕樹本身的具體開花季節資訊。其他片段 [c2915]、[c2936]、[c3996]、[c2978]、[c2947]、[c4019]、[c4016] 僅列出樹種名稱與數量，未包含開花時間。\n2. 關於「同科」：片段 [c0] 指出榕樹屬於桑科（Moraceae）榕屬 [c0]。雖然片段中列出的白榕 [c2915, c3996]、稜果榕 [c2936]、雀榕 [c2947, c4019, c4016] 學名均為 *Ficus* 屬（故為同科），但「春不老」[c2978] 的學名為 *Ardisia squamulosa*（紫金牛科），與桑科不同。然而，由於缺乏「春天開花」的篩選條件資料，無法確認哪些同科樹種符合該條件。\n\n因此，資料中沒有足夠答案。",
         "chunks": [
           {
             "id": "c0",
@@ -201,7 +417,7 @@
       "question_zh": "想在 3 月看到開花的樹，台科大和大安區有哪些可以看？",
       "gold": "Flowering in March — NTUST campus: 大王椰子、小葉欖仁、日本櫻花、欖仁、茄冬、菲島福木、豔紫荊、黃連木. Daan District street trees (tree count): 樟樹 (1694)、茄冬 (1259)、楓香 (943)、白千層 (843)、木棉 (831)、大王椰子 (544)、小葉欖仁 (253)、楝 (124)、山櫻花 (107)、豔紫荊 (77)、恆春福木 (69)、大葉桃花心木 (59)、青楓 (53)、蒲葵 (38)、黃連木 (35)、烏桕 (32)、荔枝 (30)、芒果 (29)、蘭嶼羅漢松 (26)、黃花風鈴木 (17)、柚 (17)、龍眼 (15)、櫸 (14)、火焰木 (13)、緬梔屬 (11)、血桐 (8)、楊桃 (8)、九芎 (8)、臺灣海棗 (6)、番石榴 (6)、朴樹 (4)、構樹 (4)、水柳 (4)、竹柏 (3)、欖仁 (3)、青剛櫟 (2)、洋紫荊 (2)、厚皮香 (2)、酪梨 (2)、風箱樹 (2)、稜果榕 (2)、楊梅 (1)、雞蛋花 (1)、濕地松 (1)、長壽金柑 (1)、香楠 (1)、藍花楹 (1)、木麻黃 (1).",
       "rag": {
-        "answer": "\n\n資料中沒有答案。提供的片段只列出臺北市大安區部分行道樹種類與數量 [c3419][c2861][c3684][c2782][c3212][c2766][c3224][c3499]，沒有臺科大相關樹木資料，也沒有這些樹是否在 3 月開花的資訊 [c3419][c2861][c3684][c2782][c3212][c2766][c3224][c3499]，因此無法回答 3 月在台科大和大安區可以看到哪些開花樹。",
+        "answer": "很抱歉，提供的資料片段僅列出了臺北市大安區特定樹種的行道樹數量，並未包含該些樹種的「花期」資訊，也未提及「台灣科技大學（台科大）」校內的樹木資料或花期。因此，根據現有資料無法回答哪些樹種會在 3 月開花。",
         "chunks": [
           {
             "id": "c3419",
@@ -279,9 +495,57 @@
       "question_zh": "台科大的麵包樹是原生、特有還是外來種？它在分類階層中屬於哪一屬、哪一科？正確學名是什麼？",
       "gold": "The NTUST 麵包樹 is 太平洋麵包樹 Artocarpus altilis (TaiCOL t0104511); origin status: 栽培; taxonomy: Artocarpus (波羅蜜屬) → Moraceae (桑科) → Rosales (薔薇目). Synonyms include Artocarpus communis, Artocarpus incisa (Thunb.) L. f, Artocarpus incisifolius, Artocarpus incisus, Radermachia incisa. Note: the Chinese name 麵包樹 alone resolves to a different taxon, Artocarpus treculianus (TaiCOL Q4801382).",
       "rag": {
-        "answer": "",
-        "chunks": [],
-        "error": "LLMUnavailable: timed out",
+        "answer": "根據提供的資料片段，回答如下：\n\n1.  **原生、特有或外來狀態**：\n    依 TaiCOL，麵包樹（*Artocarpus treculianus*）的原生狀態為**原生** [c1216]。\n    *備註：資料片段中未出現「台科大」相關資訊，僅描述該物種在臺灣的分佈狀態為原生 [c1216]，且為多分佈於臺灣者 [c509]。*\n\n2.  **分類階層**：\n    麵包樹屬於**桑科**（Moraceae）下的**波羅蜜屬**（*Artocarpus*，又名桂木屬） [c509] [c1215]。\n\n3.  **正確學名**：\n    其學名為 ***Artocarpus treculianus*** [c509] [c1215]。",
+        "chunks": [
+          {
+            "id": "c509",
+            "text": "麵包樹（ Artocarpus treculianus ）為臺灣常見之波羅蜜屬（Artocarpus，又名桂木屬）植物，於2022年由中央研究院鍾國芳教授將原太平洋廣泛分佈之麵包樹發表分類仍為太平洋麵包樹（Arotcarpus altilis ），而多分佈於臺灣、原產於菲律賓（為其特有物種）者新稱為麵包樹（Arotcarpus treculianus ）。 == 參考資料 == 張樂妍. 臺灣的「麵包樹」不是「麵包樹」？解開百年誤會的奇幻旅程 [中央研究院生物多樣性研究中心 副研究員鍾國芳專訪]. 科學月刊Science Monthly. 2023-03-30 [2026-01-16]. （原始內容存檔於2023-06-12）.",
+            "score": 0.7004,
+            "source": "wiki"
+          },
+          {
+            "id": "c1215",
+            "text": "依 TaiCOL，麵包樹（Artocarpus treculianus）屬於波羅蜜屬（Artocarpus）、桑科（Moraceae）。According to TaiCOL, Artocarpus treculianus belongs to genus Artocarpus, family Moraceae.",
+            "score": 0.6234,
+            "source": "kg:taxonomy"
+          },
+          {
+            "id": "c1071",
+            "text": "太平洋麵包樹（學名：Artocarpus altilis），舊稱麵包樹，又稱麵包果、羅蜜樹、馬檳榔、麵磅樹，夏威夷當地人稱為Ulu，屬桑科桂木屬。桂木屬又名「波羅蜜屬」，太平洋麵包樹的果實很像「菠蘿蜜」水果，但是體積較「菠蘿蜜」小，大約是一個手掌大小。 太平洋麵包樹原產於新幾內亞以及馬來群島，如今因人類傳播而分佈玻里尼西亞，印度南部，加勒比地區等熱帶地區。成熟的果實呈現黃色，外型類似麵包且可食用，因此而得名breadfruit tree（麵包樹），樹木高可達10公尺以上。 桂木屬(又稱波羅蜜屬)在過去有多種植物俗名皆被稱麵包樹，以下僅介紹兩種： 一種為實際意義上之麵包樹：太平洋麵包樹 breadfruit （Artocarpus altilis），舊稱麵包樹，原產馬來群島至西密克羅尼西亞群島，不結種子或僅有少量種子，以根莖扦插繁殖，果實堅硬，富含澱粉，可直接烘烤食用，口感優異，據稱如加奶油",
+            "score": 0.6202,
+            "source": "wiki"
+          },
+          {
+            "id": "c1216",
+            "text": "依 TaiCOL，麵包樹（Artocarpus treculianus）的原生狀態為原生。TaiCOL origin status of Artocarpus treculianus: Native.",
+            "score": 0.6104,
+            "source": "kg:origin"
+          },
+          {
+            "id": "c1072",
+            "text": "太平洋麵包樹：，不結種子或僅有少量種子，以根莖扦插繁殖，果實堅硬，富含澱粉，可直接烘烤食用，口感優異，據稱如加奶油的優質麵包，並具有馬鈴薯般的風味，東南亞地區稱該種為「富人的麵包樹」；該品種分佈及廣泛引進於南亞和東南亞，太平洋，加勒比海，中美洲，非洲等熱帶地區。歷史典籍、小說作品記載的麵包樹皆為此種麵包樹，惟因樹性怕冷，臺灣難以越冬，故臺灣並無分佈或引進。 一種為臺灣常見之麵包樹：麵包樹 Breadnut（Artocarpus treculianus），種源來自菲律賓，由達悟族與阿美族分別傳入蘭嶼及花蓮、臺東種植，另有一說蘭嶼亦為產地，目前臺灣皆為此種品種，果實有大量種子，果外皮有富含黏性的乳汁，無法直接烘烤食用，須以烹煮方式料理，口感差，東南亞地區稱該種為「窮人的麵包樹」。該品種較耐寒，但實際分佈範圍並不大，僅於臺灣、越南、印尼、馬來西亞、新加坡等少數國家有引進種植。 == 形態 == 太平洋麵包樹是",
+            "score": 0.6013,
+            "source": "wiki"
+          },
+          {
+            "id": "c1078",
+            "text": "麵包樹（Artocarpus incisa (Thunb.) L. f）：大喬木。葉長30～60㎝，厚革質，卵形至卵狀長橢圓形，全緣或具3～9裂片，側脈9～12對。花序單生葉腋，雄花序長25～40㎝，雄花長2～5㎜，花被2裂，雄蕊1枚；雌花序廣卵形，長4～6㎝，徑3～5㎝；雌花具雌蕊1枚，花柱單一，柱頭2裂。聚合果球形或橢圓形，徑10～20㎝，有海棉狀果托，種子扁卵形，長1.4～1.7㎝。聚合果肉部組織海綿狀，有如土司麵包，可烤食或如麥麩之為湯料，乃有麵包樹之稱。樹型高大，供為園林樹；木材為熱帶之主要用材。",
+            "score": 0.5953,
+            "source": "campus"
+          },
+          {
+            "id": "c2717",
+            "text": "依 TaiCOL，太平洋麵包樹（Artocarpus altilis）屬於波羅蜜屬（Artocarpus）、桑科（Moraceae）。According to TaiCOL, Artocarpus altilis belongs to genus Artocarpus, family Moraceae.",
+            "score": 0.5935,
+            "source": "kg:taxonomy"
+          },
+          {
+            "id": "c2718",
+            "text": "依 TaiCOL，太平洋麵包樹（Artocarpus altilis）的原生狀態為栽培。TaiCOL origin status of Artocarpus altilis: Cultivated.",
+            "score": 0.5896,
+            "source": "kg:origin"
+          }
+        ],
         "correct": false
       },
       "graphrag": {
@@ -295,7 +559,7 @@
         "correct": false
       },
       "faithfulness": {
-        "rag": 0.0,
+        "rag": 1.0,
         "graphrag": 0.0
       },
       "winner": null,
@@ -309,7 +573,7 @@
       "question_zh": "茄苳的樹皮和葉子長什麼樣子？",
       "gold": null,
       "rag": {
-        "answer": "\n\n茄苳的樹皮與葉子可從資料片段歸納如下：\n\n- 樹皮呈赤褐色，表面粗糙不平，且會層狀剝落 [c4]。\n- 老樹幹上會產生瘤狀突起 [c4]。\n- 葉具長柄，為掌狀三出複葉 [c1097]。\n- 三出複葉呈螺旋狀互生，又稱旋生 [c4]。\n- 小葉為卵形或橢圓形，長約 7～15 釐米、寬約 4～8 釐米 [c4]。\n- 葉面光滑，邊緣具細鋸齒 [c4]；另有資料簡述小葉邊緣具鋸齒 [c1097]。\n- 葉片前端圓鈍，但帶有尖突出 [c4]。\n- 若依民間食用類型，紅骨茄苳的葉柄與嫩芽心帶紅褐色，白骨茄苳則呈青綠色 [c6]。",
+        "answer": "茄苳的樹皮呈赤褐色，表面粗糙不平，且會呈現層狀剝落的樣子；老樹的樹幹上還可能有瘤狀突起 [c4]。\n\n關於葉子的特徵如下：\n1.  **構造與形狀**：葉子具有長柄，為掌狀三出複葉 [c1097]，小葉呈卵形或橢圓形 [c4]。\n2.  **尺寸**：小葉長度約 7-15 釐米，寬度約 4-8 釐米 [c4]。\n3.  **邊緣與表面**：葉面光滑，邊緣具有細鋸齒 [c1097][c4]。\n4.  **形態細節**：小葉前端圓鈍，但有一個尖突 [c4]。\n5.  **著生方式**：三出複葉以螺旋狀互生（旋生）的方式排列 [c4]。\n6.  **顏色變異**：依據「紅骨」或「白骨」品種，葉柄與嫩芽的顏色有所不同。紅骨茄苳的葉柄與嫩芽心帶紅褐色；白骨茄苳則呈青綠色 [c6][c7]。",
         "chunks": [
           {
             "id": "c1097",
@@ -363,18 +627,416 @@
         "correct": null
       },
       "graphrag": {
-        "answer": "",
-        "entities": [],
-        "sparql": null,
-        "path": [],
-        "triples": [],
-        "status": "error",
-        "error": "LLMUnavailable: timed out",
+        "answer": "根據提供的查詢結果，茄苳（茄冬）的葉子特徵如下：\n\n*   **葉型**：為複葉 [t3][t4][t23][t24]。\n*   **葉序**：為互生 [t7][t8][t27][t28]。\n*   **葉性**：具有常綠或半落葉的特性 [t11][t12][t15][t16][t19][t20][t31][t32]。\n\n關於樹皮的樣貌，提供的三元組中僅包含與樹皮相關屬性（tg:hasBark）的定義欄位，但沒有實際的樹皮具體描述值，因此無法回答樹皮長什麼樣子。",
+        "entities": [
+          {
+            "iri": "http://www.wikidata.org/entity/Q8248272",
+            "label": "茄冬",
+            "type": "Species",
+            "matched_text": "茄苳"
+          },
+          {
+            "iri": "https://treegraph.kulimi.tw/id/species/t0040381",
+            "label": "茄冬",
+            "type": "Species",
+            "matched_text": "茄苳"
+          }
+        ],
+        "sparql": "SELECT DISTINCT ?species ?speciesLabel ?traitProperty ?trait ?traitLabel\nWHERE {\n  VALUES ?species {\n    <http://www.wikidata.org/entity/Q8248272>\n    <https://treegraph.kulimi.tw/id/species/t0040381>\n  }\n  VALUES ?traitProperty {\n    tg:hasBark\n    tg:hasLeafHabit\n    tg:hasLeafType\n    tg:hasLeafArrangement\n  }\n  ?species ?traitProperty ?trait .\n  ?trait rdfs:label ?traitLabel .\n  FILTER(langMatches(lang(?traitLabel), \"zh-Hant\"))\n  OPTIONAL {\n    ?species rdfs:label ?speciesLabel\n    FILTER(langMatches(lang(?speciesLabel), \"zh-Hant\"))\n  }\n}",
+        "path": [
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafType"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#Compound"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitLabel",
+            "複葉"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafArrangement"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#Alternate"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitLabel",
+            "互生"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafHabit"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#Evergreen"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitLabel",
+            "常綠"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafHabit"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#SemiDeciduous"
+          ],
+          [
+            "http://www.wikidata.org/entity/Q8248272",
+            "traitLabel",
+            "半落葉"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafHabit"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#SemiDeciduous"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitLabel",
+            "半落葉"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafType"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#Compound"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitLabel",
+            "複葉"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafArrangement"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#Alternate"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitLabel",
+            "互生"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "speciesLabel",
+            "茄冬"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitProperty",
+            "https://treegraph.kulimi.tw/ontology#hasLeafHabit"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "trait",
+            "https://treegraph.kulimi.tw/ontology#Evergreen"
+          ],
+          [
+            "https://treegraph.kulimi.tw/id/species/t0040381",
+            "traitLabel",
+            "常綠"
+          ]
+        ],
+        "triples": [
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉型",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "複葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "複葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉序",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "互生",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "互生",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉性",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "常綠",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "常綠",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉性",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "半落葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "半落葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉性",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "半落葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "半落葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉型",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "複葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "複葉",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉序",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "互生",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "互生",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "speciesLabel",
+            "o": "茄冬",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitProperty",
+            "o": "具有葉性",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "trait",
+            "o": "常綠",
+            "source": "sparql",
+            "inferred": false
+          },
+          {
+            "s": "茄冬",
+            "p": "traitLabel",
+            "o": "常綠",
+            "source": "sparql",
+            "inferred": false
+          }
+        ],
+        "status": "ok",
         "correct": null
       },
       "faithfulness": {
         "rag": 1.0,
-        "graphrag": 0.0
+        "graphrag": 1.0
       },
       "winner": null,
       "reason": null,
@@ -383,8 +1045,8 @@
   ],
   "summary": {
     "rag_correct": 0,
-    "graphrag_correct": 0,
-    "rag_faithfulness": 0.8,
-    "graphrag_faithfulness": 0.2
+    "graphrag_correct": 1,
+    "rag_faithfulness": 1.0,
+    "graphrag_faithfulness": 0.4
   }
 }
