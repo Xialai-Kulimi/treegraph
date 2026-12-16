@@ -1,6 +1,7 @@
+import { useT } from '../i18n'
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { ApiError } from '../api'
+import { ApiError, errorText } from '../api'
 
 export interface Async<T> { data: T | null; error: Error | null; loading: boolean }
 
@@ -21,27 +22,31 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): Async<T> {
 
 export const fmt = (n: unknown, digits = 0): string => {
   if (typeof n !== 'number' || Number.isNaN(n)) return '—'
-  return n.toLocaleString('en-US', { maximumFractionDigits: digits, minimumFractionDigits: digits })
+  return n.toLocaleString(typeof document === 'undefined' ? 'en' : document.documentElement.lang, { maximumFractionDigits: digits, minimumFractionDigits: digits })
 }
 export const pct = (n: unknown, digits = 0): string => (typeof n === 'number' ? `${(n * 100).toFixed(digits)}%` : '—')
 
-export function Loading({ what = 'Loading' }: { what?: string }) {
-  return <div className="loading" role="status">{what}…</div>
+export function Loading({ what }: { what?: string }) {
+  const tr = useT()
+  return <div className="loading" role="status">{what ?? tr('common.loading')}…</div>
 }
 
 export function ErrorBox({ error, what }: { error: Error; what?: string }) {
+  const tr = useT()
   const notReady = error instanceof ApiError && (error.status === 404 || error.status === 503)
-  if (notReady) return <NoData>{what ? `No ${what} yet` : 'No data'} — this artifact has not been generated.</NoData>
-  return <div className="errorbox">Could not load {what ?? 'this section'}: {error.message}</div>
+  if (notReady) return <NoData>{what ? tr('common.notReady', { resource: what }) : tr('common.noData')} {tr('common.thisArtifactHasNotBeenGenerated')}</NoData>
+  return <div className="errorbox">{tr('common.couldNotLoad', { resource: what ?? tr('common.thisSection'), message: errorText(error, tr) })}</div>
 }
 
 export function NoData({ children }: { children?: ReactNode }) {
-  return <div className="nodata">{children ?? 'No data'}</div>
+  const tr = useT()
+  return <div className="nodata">{children ?? tr('common.noData')}</div>
 }
 
 /** Renders loading / error / content for one async resource. */
 export function Load<T>({ state, what, children }: { state: Async<T>; what?: string; children: (d: T) => ReactNode }) {
-  if (state.loading && !state.data) return <Loading what={what ? `Loading ${what}` : 'Loading'} />
+  const tr = useT()
+  if (state.loading && !state.data) return <Loading what={what ? tr('common.loadingResource', { resource: what }) : tr('common.loading')} />
   if (state.error) return <ErrorBox error={state.error} what={what} />
   if (!state.data) return <NoData />
   return <>{children(state.data)}</>
@@ -63,9 +68,10 @@ export function Section({ title, sub, right, children, id }: { title: string; su
 }
 
 export function How({ children }: { children: ReactNode }) {
+  const tr = useT()
   return (
     <aside className="how">
-      <strong>How this works</strong>
+      <strong>{tr('common.howThisWorks')}</strong>
       {children}
     </aside>
   )
@@ -120,10 +126,11 @@ export function taxonFromIri(id: string | undefined | null): string | null {
   return m ? decodeURIComponent(m[1]) : null
 }
 
-export function originPill(alien?: string, endemic?: boolean) {
+export function OriginPill({ alien, endemic }: { alien?: string; endemic?: boolean }) {
+  const tr = useT()
   return (
     <>
-      {endemic && <span className="pill green">Endemic to Taiwan</span>}
+      {endemic && <span className="pill green">{tr('common.endemicToTaiwan')}</span>}
       {alien && <span className={`pill ${alien === 'native' ? 'green' : alien === 'invasive' ? 'brick' : 'slate'}`}>{alien[0].toUpperCase() + alien.slice(1)}</span>}
     </>
   )

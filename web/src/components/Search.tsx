@@ -1,8 +1,10 @@
+import { useT } from '../i18n'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { api, type SearchResult } from '../api'
 
 export default function Search() {
+  const tr = useT()
   const [q, setQ] = useState('')
   const [results, setResults] = useState<SearchResult[] | null>(null)
   const [open, setOpen] = useState(false)
@@ -35,7 +37,7 @@ export default function Search() {
     <div className="search" ref={box}>
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
       <input
-        type="search" value={q} placeholder="Find a species — 榕樹, Ficus, 正榕…" aria-label="Search species"
+        type="search" value={q} placeholder={tr('search.findASpeciesFicus')} aria-label={tr('search.searchSpecies')}
         onChange={(e) => { setQ(e.target.value); setOpen(true) }}
         onFocus={() => setOpen(true)}
         onKeyDown={(e) => {
@@ -48,12 +50,12 @@ export default function Search() {
       />
       {open && results && (
         <ul className="search-results" role="listbox">
-          {results.length === 0 && <li className="empty">No species matches “{q.trim()}”.</li>}
+          {results.length === 0 && <li className="empty">{tr.rich('search.noMatches', { query: q.trim() })}</li>}
           {results.map((r, i) => (
             <li key={r.taxon_id}>
               <button className={i === hl ? 'hl' : ''} onMouseEnter={() => setHl(i)} onClick={() => pick(r)} role="option" aria-selected={i === hl}>
                 {r.zh_label} <span className="sci">{r.accepted_name}</span>
-                {r.match && <span className="match">{r.match}</span>}
+                {r.match && <span className="match">{r.match === 'name' ? tr('search.name') : r.match}</span>}
               </button>
             </li>
           ))}

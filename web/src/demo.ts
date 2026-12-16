@@ -1,54 +1,55 @@
+import type { MessageKey } from './i18n'
 // Page registry, rubric badge map (spec §7) and demo route (spec "Demo 模式").
 
 export type PageKey =
   | 'overview' | 'sources' | 'eda' | 'entity-resolution' | 'ontology' | 'construction' | 'explorer'
   | 'reasoning' | 'ask' | 'comparison' | 'graph-ml' | 'discoveries' | 'species' | 'campus' | 'about'
 
-export interface PageMeta { key: PageKey; num: string; title: string; path: string; group: string }
+export interface PageMeta { key: PageKey; num: string; title: MessageKey; path: string; group: MessageKey | '' }
 
 export const PAGES: PageMeta[] = [
-  { key: 'overview', num: 'P0', title: 'Overview', path: '/', group: '' },
-  { key: 'sources', num: 'P1', title: 'Sources', path: '/sources', group: 'Data' },
-  { key: 'eda', num: 'P2', title: 'Cleaning & EDA', path: '/eda', group: 'Data' },
-  { key: 'entity-resolution', num: 'P3', title: 'Entity Resolution', path: '/entity-resolution', group: 'Data' },
-  { key: 'ontology', num: 'P4', title: 'Ontology', path: '/ontology', group: 'Knowledge' },
-  { key: 'construction', num: 'P5', title: 'Construction', path: '/construction', group: 'Knowledge' },
-  { key: 'explorer', num: 'P6', title: 'Explorer', path: '/explorer', group: 'Knowledge' },
-  { key: 'reasoning', num: 'P7', title: 'Reasoning', path: '/reasoning', group: 'Knowledge' },
-  { key: 'ask', num: 'P8', title: 'Ask', path: '/ask', group: 'Retrieval' },
-  { key: 'comparison', num: 'P9', title: 'RAG vs GraphRAG', path: '/comparison', group: 'Retrieval' },
-  { key: 'graph-ml', num: 'P10', title: 'Graph ML', path: '/graph-ml', group: 'Discovery' },
-  { key: 'discoveries', num: 'P11', title: 'Discoveries', path: '/discoveries', group: 'Discovery' },
-  { key: 'species', num: 'P12', title: 'Species', path: '/species/t0046305', group: 'Apply' },
-  { key: 'campus', num: 'P13', title: 'Campus', path: '/campus', group: 'Apply' },
-  { key: 'about', num: 'P14', title: 'About', path: '/about', group: '' },
+  { key: 'overview', num: 'P0', title: 'nav.overview', path: '/', group: '' },
+  { key: 'sources', num: 'P1', title: 'nav.sources', path: '/sources', group: 'nav.groupData' },
+  { key: 'eda', num: 'P2', title: 'nav.eda', path: '/eda', group: 'nav.groupData' },
+  { key: 'entity-resolution', num: 'P3', title: 'nav.entity-resolution', path: '/entity-resolution', group: 'nav.groupData' },
+  { key: 'ontology', num: 'P4', title: 'nav.ontology', path: '/ontology', group: 'nav.groupKnowledge' },
+  { key: 'construction', num: 'P5', title: 'nav.construction', path: '/construction', group: 'nav.groupKnowledge' },
+  { key: 'explorer', num: 'P6', title: 'nav.explorer', path: '/explorer', group: 'nav.groupKnowledge' },
+  { key: 'reasoning', num: 'P7', title: 'nav.reasoning', path: '/reasoning', group: 'nav.groupKnowledge' },
+  { key: 'ask', num: 'P8', title: 'nav.ask', path: '/ask', group: 'nav.groupRetrieval' },
+  { key: 'comparison', num: 'P9', title: 'nav.comparison', path: '/comparison', group: 'nav.groupRetrieval' },
+  { key: 'graph-ml', num: 'P10', title: 'nav.graph-ml', path: '/graph-ml', group: 'nav.groupDiscovery' },
+  { key: 'discoveries', num: 'P11', title: 'nav.discoveries', path: '/discoveries', group: 'nav.groupDiscovery' },
+  { key: 'species', num: 'P12', title: 'nav.species', path: '/species/t0046305', group: 'nav.groupApply' },
+  { key: 'campus', num: 'P13', title: 'nav.campus', path: '/campus', group: 'nav.groupApply' },
+  { key: 'about', num: 'P14', title: 'nav.about', path: '/about', group: '' },
 ]
 
 export const pageMeta = (key: PageKey) => PAGES.find((p) => p.key === key)!
 
-export const RUBRIC_NAMES: Record<string, string> = {
-  '1.1': 'Problem definition and knowledge-discovery goals',
-  '1.2': 'Contributions (3–5) and related work',
-  '1.3': 'Data collection and preprocessing',
-  '2.1': 'Core concepts and class hierarchy',
-  '2.2': 'Relations and attributes',
-  '2.3': 'Rules, constraints and reasoning',
-  '2.4': 'Reuse and alignment',
-  '2.5': 'Ontology diagram and field mapping',
-  '3.1': 'System architecture',
-  '3.2': 'Ontology-guided construction and entity resolution',
-  '3.3': 'Graph storage and querying',
-  '3.4': 'GraphRAG and multi-hop reasoning',
-  '4.1': 'Side-by-side comparison',
-  '4.2': 'Explanation of the comparison',
-  '5.1': 'Working graph machine learning',
-  '5.2': 'Discovered knowledge and reflection',
-  '6.3': 'Demo quality',
-  'GitHub': 'Bonus: public GitHub repository',
-  'iStaging': 'Bonus: iStaging virtual tour linked to species pages',
-  'OWL': 'Bonus: OWL ontology with a reasoner',
-  'Eval': 'Bonus: quantitative evaluation',
-  'Viz': 'Bonus: reproducible pipeline and advanced visualisation',
+export const RUBRIC_NAMES: Record<string, MessageKey> = {
+  '1.1': 'rubric.1.1',
+  '1.2': 'rubric.1.2',
+  '1.3': 'rubric.1.3',
+  '2.1': 'rubric.2.1',
+  '2.2': 'rubric.2.2',
+  '2.3': 'rubric.2.3',
+  '2.4': 'rubric.2.4',
+  '2.5': 'rubric.2.5',
+  '3.1': 'rubric.3.1',
+  '3.2': 'rubric.3.2',
+  '3.3': 'rubric.3.3',
+  '3.4': 'rubric.3.4',
+  '4.1': 'rubric.4.1',
+  '4.2': 'rubric.4.2',
+  '5.1': 'rubric.5.1',
+  '5.2': 'rubric.5.2',
+  '6.3': 'rubric.6.3',
+  'GitHub': 'rubric.GitHub',
+  'iStaging': 'rubric.iStaging',
+  'OWL': 'rubric.OWL',
+  'Eval': 'rubric.Eval',
+  'Viz': 'rubric.Viz',
 }
 
 export const RUBRIC: Record<PageKey, string[]> = {
@@ -71,18 +72,18 @@ export const RUBRIC: Record<PageKey, string[]> = {
 
 export const DEMO_TAXON = 't0046305'
 
-export interface DemoStep { path: string; page: PageKey; note: string }
+export interface DemoStep { path: string; page: PageKey; note: MessageKey }
 
 export const DEMO_STEPS: DemoStep[] = [
-  { path: '/', page: 'overview', note: 'We turned four public tree datasets into one OWL knowledge graph, and every number on this page is counted live from it.' },
-  { path: '/ontology', page: 'ontology', note: 'The ontology reuses SKOS, PROV and Darwin Core, adds our own tree classes, and every class carries the reason it exists.' },
-  { path: '/construction', page: 'construction', note: 'The LLM may only emit facts the ontology allows, each with its source sentence; everything else is rejected with a reason.' },
-  { path: '/reasoning', page: 'reasoning', note: 'The reasoner adds facts nobody wrote down — amber marks every inferred triple — and SHACL checks the result.' },
-  { path: '/ask', page: 'ask', note: 'The same question goes to plain RAG on the left and GraphRAG on the right, so you can see which one follows the graph.' },
-  { path: '/graph-ml', page: 'graph-ml', note: 'Remove the taxonomy edges and the communities regroup species by shared traits across plant families.' },
-  { path: '/discoveries', page: 'discoveries', note: 'The graph also found problems in the sources themselves: outdated names, inconsistent spellings and conflicts.' },
-  { path: `/species/${DEMO_TAXON}`, page: 'species', note: 'Every species has a stable page that pulls all of this together; this is where the iStaging tour links.' },
-  { path: '/campus', page: 'campus', note: 'On the NTUST campus, each panorama hotspot opens the species page for the tree you are looking at.' },
+  { path: '/', page: 'overview', note: 'demo.overview' },
+  { path: '/ontology', page: 'ontology', note: 'demo.ontology' },
+  { path: '/construction', page: 'construction', note: 'demo.construction' },
+  { path: '/reasoning', page: 'reasoning', note: 'demo.reasoning' },
+  { path: '/ask', page: 'ask', note: 'demo.ask' },
+  { path: '/graph-ml', page: 'graph-ml', note: 'demo.graph-ml' },
+  { path: '/discoveries', page: 'discoveries', note: 'demo.discoveries' },
+  { path: `/species/${DEMO_TAXON}`, page: 'species', note: 'demo.species' },
+  { path: '/campus', page: 'campus', note: 'demo.campus' },
 ]
 
 export function demoIndexFor(pathname: string): number {

@@ -1,3 +1,4 @@
+import { useT, useLang } from './i18n'
 import { useEffect, useState } from 'react'
 import { NavLink, Route, Routes, useLocation, useNavigate, Link } from 'react-router-dom'
 import { PAGES, DEMO_STEPS } from './demo'
@@ -33,7 +34,8 @@ function Mark() {
 }
 
 function Sidebar({ open, onNavigate }: { open: boolean; onNavigate: () => void }) {
-  const groups: { name: string; pages: typeof PAGES }[] = []
+  const tr = useT()
+  const groups: { name: typeof PAGES[number]['group']; pages: typeof PAGES }[] = []
   for (const p of PAGES) {
     const g = groups.find((x) => x.name === p.group && p.group !== '')
     if (g) g.pages.push(p)
@@ -41,34 +43,36 @@ function Sidebar({ open, onNavigate }: { open: boolean; onNavigate: () => void }
   }
   const loc = useLocation()
   return (
-    <nav className={`sidebar${open ? ' open' : ''}`} aria-label="Pages">
+    <nav className={`sidebar${open ? ' open' : ''}`} aria-label={tr('app.pages')}>
       <Link to="/" className="brand" onClick={onNavigate}>
-        <div className="brand-mark"><Mark /><span className="brand-name">Taiwan Tree Graph</span></div>
-        <div className="brand-sub">A knowledge graph of Taiwan’s street and landscape trees</div>
+        <div className="brand-mark"><Mark /><span className="brand-name">{tr('app.taiwanTreeGraph')}</span></div>
+        <div className="brand-sub">{tr('app.tagline')}</div>
       </Link>
       <div className="nav">
         {groups.map((g, gi) => (
           <div className="nav-group" key={gi}>
-            {g.name && <div className="nav-group-title">{g.name}</div>}
+            {g.name && <div className="nav-group-title">{tr(g.name)}</div>}
             {g.pages.map((p) => (
               <NavLink
                 key={p.key} to={p.path} end={p.path === '/'} onClick={onNavigate}
                 className={({ isActive }) => `nav-link${isActive || (p.key === 'species' && loc.pathname.startsWith('/species/')) ? ' active' : ''}`}
               >
-                <span className="num">{p.num}</span><span>{p.title}</span>
+                <span className="num">{p.num}</span><span>{tr(p.title)}</span>
               </NavLink>
             ))}
           </div>
         ))}
       </div>
-      <div className="sidebar-foot">Group 5, Data Mining and Knowledge Discovery, NTUST 2026{STATIC && <><br />Offline copy (static export)</>}</div>
+      <div className="sidebar-foot">{tr('app.credit')}{STATIC && <><br />{tr('app.offlineCopyStaticExport')}</>}</div>
     </nav>
   )
 }
 
 export default function App() {
+  const tr = useT()
   const loc = useLocation()
   const navigate = useNavigate()
+  const { lang, setLang } = useLang()
   const [menu, setMenu] = useState(false)
   const [demo, setDemo] = useState<boolean>(() => {
     const p = new URLSearchParams(window.location.search).get('demo')
@@ -86,8 +90,10 @@ export default function App() {
 
   useEffect(() => {
     const meta = PAGES.find((p) => p.path === loc.pathname)
-    document.title = meta && meta.key !== 'overview' ? `${meta.title} — Taiwan Tree Graph` : 'Taiwan Tree Graph'
-  }, [loc.pathname])
+    const brand = tr('app.taiwanTreeGraph')
+    document.title = meta && meta.key !== 'overview' ? `${tr(meta.title)} — ${brand}` : brand
+    document.querySelector('meta[name="description"]')?.setAttribute('content', tr('app.description'))
+  }, [loc.pathname, tr])
 
   const toggleDemo = () => {
     if (!demo) { setDemo(true); navigate(DEMO_STEPS[0].path) }
@@ -100,13 +106,18 @@ export default function App() {
       <div className={`scrim${menu ? ' open' : ''}`} onClick={() => setMenu(false)} />
       <div className="main-col">
         <div className="topbar">
-          <button className="btn small menu-btn" onClick={() => setMenu((m) => !m)} aria-label="Open page list">☰</button>
+          <button className="btn small menu-btn" onClick={() => setMenu((m) => !m)} aria-label={tr('app.openPageList')}>☰</button>
           <Search />
           <span className="topbar-spacer" />
           <button className={`btn small demo-toggle${demo ? ' on' : ''}`} onClick={toggleDemo} aria-pressed={demo} data-testid="demo-toggle">
             <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7-4.5z" fill="currentColor" /></svg>
-            <span className="lbl">{demo ? 'Demo on' : 'Demo'}</span>
+            <span className="lbl">{demo ? tr('app.demoOn') : tr('app.demo')}</span>
           </button>
+          <div className="language" role="group" aria-label={tr('app.language')}>
+            <button lang="en" aria-pressed={lang === 'en'} onClick={() => setLang('en')}>EN</button>
+            <span aria-hidden="true"> | </span>
+            <button lang="zh-Hant" aria-pressed={lang === 'zh'} onClick={() => setLang('zh')}>中文</button>
+          </div>
         </div>
         <main className="content">
           <Routes>
@@ -125,7 +136,7 @@ export default function App() {
             <Route path="/species/:taxonId" element={<Species />} />
             <Route path="/campus" element={<Campus />} />
             <Route path="/about" element={<About />} />
-            <Route path="*" element={<div className="nodata" style={{ marginTop: 40 }}>This page does not exist. <Link to="/">Go to the overview</Link>.</div>} />
+            <Route path="*" element={<div className="nodata" style={{ marginTop: 40 }}>{tr('app.thisPageDoesNotExist')} <Link to="/">{tr('app.goToTheOverview')}</Link>.</div>} />
           </Routes>
         </main>
       </div>

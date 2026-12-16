@@ -1,12 +1,14 @@
+import { useT, useLang } from '../i18n'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api } from '../api'
 import { useAsync, Load, fmt, Section, How, NoData, Stat } from '../components/common'
 import PageHeader, { N } from '../components/PageHeader'
 
-const METHOD: Record<string, string> = { sci: 'scientific name', zh: 'Chinese name', wiki: 'Wikipedia redirect' }
-
 export default function EntityResolution() {
+  const tr = useT()
+  const { lang } = useLang()
+  const METHOD: Record<string, string> = { sci: tr('entityResolution.scientificName'), zh: tr('entityResolution.chineseName'), wiki: tr('entityResolution.wikipediaRedirect') }
   const s = useAsync(() => api.merges(), [])
   const [q, setQ] = useState('')
   const [method, setMethod] = useState('')
@@ -25,31 +27,31 @@ export default function EntityResolution() {
     <>
       <PageHeader
         page="entity-resolution"
-        lede={<><N>{s.loading ? '…' : fmt(spellings.size)}</N> different spellings across sources collapse into <N>{s.loading ? '…' : fmt(taxa.size)}</N> species nodes, each keyed by its TaiCOL taxon ID.</>}
-        intro="A tree is the same entity whether a source writes 臺灣欒樹 or 台灣欒樹, uses an outdated Latin name or adds the author. We match the scientific name first, and fall back to the Chinese name only when no scientific name is given."
+        lede={<>{tr.rich('entityResolution.hero', { spellings: <N>{s.loading ? '…' : fmt(spellings.size)}</N>, species: <N>{s.loading ? '…' : fmt(taxa.size)}</N> })}</>}
+        intro={tr('entityResolution.intro')}
       />
-      <Load state={s} what="merge records">
+      <Load state={s} what={tr('entityResolution.mergeRecords')}>
         {(d) => (
           <>
             <div className="stats" style={{ marginBottom: 32 }}>
-              <Stat value={fmt(merges.length)} label="name records examined" />
-              <Stat value={fmt(resolved.length)} label="resolved to a TaiCOL taxon" />
-              <Stat value={fmt(taxa.size)} label="distinct species nodes" />
-              <Stat value={fmt(d.unresolved?.length ?? merges.length - resolved.length)} label="left unresolved" tone="brick" />
+              <Stat value={fmt(merges.length)} label={tr('entityResolution.nameRecordsExamined')} />
+              <Stat value={fmt(resolved.length)} label={tr('entityResolution.resolvedToATaiCOLTaxon')} />
+              <Stat value={fmt(taxa.size)} label={tr('entityResolution.distinctSpeciesNodes')} />
+              <Stat value={fmt(d.unresolved?.length ?? merges.length - resolved.length)} label={tr('entityResolution.leftUnresolved')} tone="brick" />
             </div>
 
             {(d.featured ?? []).slice(0, 1).map((f, i) => (
-              <Section key={i} title={f.title ?? 'The 麵包樹 trap'} sub="Why a Chinese name alone is not an identifier.">
+              <Section key={i} title={(lang === 'zh' ? f.title_zh : undefined) ?? f.title ?? tr('entityResolution.theTrap')} sub={tr('entityResolution.whyAChineseNameAloneIs')}>
                 <div className="card" data-testid="featured-case">
-                  <p style={{ maxWidth: '70ch' }}>{f.explanation ?? 'Matching by Chinese name alone links the tree to the wrong taxon; matching by scientific name finds the right one.'}</p>
+                  <p style={{ maxWidth: '70ch' }}>{(lang === 'zh' ? f.explanation_zh : undefined) ?? f.explanation ?? tr('entityResolution.matchingByChineseNameAloneLinks')}</p>
                   <div className="featured">
                     <div className="side wrong">
-                      <div className="k">Matched by Chinese name only</div>
+                      <div className="k">{tr('entityResolution.matchedByChineseNameOnly')}</div>
                       <div className="n">{f.zh_only?.name ?? '—'}</div>
                       <div className="mono small">{f.zh_only?.taxon_id ?? '—'}</div>
                     </div>
                     <div className="side right">
-                      <div className="k">Matched by scientific name</div>
+                      <div className="k">{tr('entityResolution.matchedByScientificName')}</div>
                       <div className="n">{f.with_sci?.name ?? '—'}</div>
                       <div className="mono small">{f.with_sci?.taxon_id ? <Link to={`/species/${encodeURIComponent(f.with_sci.taxon_id)}`}>{f.with_sci.taxon_id}</Link> : '—'}</div>
                     </div>
@@ -57,26 +59,26 @@ export default function EntityResolution() {
                 </div>
               </Section>
             ))}
-            {!d.featured?.length && <Section title="Featured case"><NoData>No featured case recorded</NoData></Section>}
+            {!d.featured?.length && <Section title={tr('entityResolution.featuredCase')}><NoData>{tr('entityResolution.noFeaturedCaseRecorded')}</NoData></Section>}
 
             <Section
-              title="Merge records"
-              sub={`${fmt(filtered.length)} of ${fmt(merges.length)} records`}
+              title={tr('entityResolution.mergeRecords2')}
+              sub={tr('entityResolution.recordCount', { shown: fmt(filtered.length), total: fmt(merges.length) })}
               right={
                 <div className="row">
-                  <input className="field" placeholder="Filter by name, ID or source" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Filter merges" />
-                  <select className="field" value={method} onChange={(e) => setMethod(e.target.value)} aria-label="Match method">
-                    <option value="">All methods</option>
-                    <option value="sci">Scientific name</option>
-                    <option value="zh">Chinese name</option>
-                    <option value="wiki">Wikipedia redirect</option>
+                  <input className="field" placeholder={tr('entityResolution.filterByNameIDOrSource')} value={q} onChange={(e) => setQ(e.target.value)} aria-label={tr('entityResolution.filterMerges')} />
+                  <select className="field" value={method} onChange={(e) => setMethod(e.target.value)} aria-label={tr('entityResolution.matchMethod')}>
+                    <option value="">{tr('entityResolution.allMethods')}</option>
+                    <option value="sci">{tr('entityResolution.scientificName2')}</option>
+                    <option value="zh">{tr('entityResolution.chineseName')}</option>
+                    <option value="wiki">{tr('entityResolution.wikipediaRedirect')}</option>
                   </select>
                 </div>
               }
             >
               <div className="table-wrap table-scroll">
                 <table className="t">
-                  <thead><tr><th>Raw name</th><th>Source</th><th>Normalised</th><th>Matched by</th><th>Taxon ID</th><th>Result</th></tr></thead>
+                  <thead><tr><th>{tr('entityResolution.rawName')}</th><th>{tr('entityResolution.source')}</th><th>{tr('entityResolution.normalised')}</th><th>{tr('entityResolution.matchedBy')}</th><th>{tr('entityResolution.taxonID')}</th><th>{tr('entityResolution.result')}</th></tr></thead>
                   <tbody>
                     {filtered.slice(0, 400).map((m, i) => (
                       <tr key={i}>
@@ -94,21 +96,21 @@ export default function EntityResolution() {
                   </tbody>
                 </table>
               </div>
-              {filtered.length > 400 && <p className="small muted" style={{ marginTop: 6 }}>Showing the first 400; narrow the filter to see the rest.</p>}
+              {filtered.length > 400 && <p className="small muted" style={{ marginTop: 6 }}>{tr('entityResolution.showingTheFirst400NarrowThe')}</p>}
             </Section>
 
-            <Section title="Unresolved names" sub="No accepted TaiCOL taxon was found; these stay out of the core graph.">
+            <Section title={tr('entityResolution.unresolvedNames')} sub={tr('entityResolution.noAcceptedTaiCOLTaxonWasFound')}>
               {d.unresolved?.length ? (
                 <div className="chips">
                   {d.unresolved.map((u, i) => <span key={i} className="pill brick" title={u.note}>{u.raw_name}{u.raw_sci ? ` (${u.raw_sci})` : ''} <span className="muted">{u.source}</span></span>)}
                 </div>
-              ) : <NoData>Every name was resolved</NoData>}
+              ) : <NoData>{tr('entityResolution.everyNameWasResolved')}</NoData>}
             </Section>
           </>
         )}
       </Load>
       <How>
-        <p>Names are normalised first (see Cleaning), then looked up in the TaiCOL API. A record marked <span className="pill amber">not-accepted</span> used a synonym that TaiCOL maps to the accepted name; the graph keeps the old name as <code>skos:altLabel</code> and flags it on the Discoveries page.</p>
+        <p>{tr.rich('entityResolution.how', { status: <span className="pill amber">{tr('entityResolution.notAccepted')}</span>, altLabel: <code>skos:altLabel</code> })}</p>
       </How>
     </>
   )

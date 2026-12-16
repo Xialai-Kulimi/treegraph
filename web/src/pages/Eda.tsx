@@ -1,3 +1,4 @@
+import { useT } from '../i18n'
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { api, type EdaResponse } from '../api'
@@ -5,12 +6,7 @@ import { useAsync, Load, fmt, pct, Section, How, NoData } from '../components/co
 import PageHeader, { N } from '../components/PageHeader'
 import Chart, { hbarOption } from '../components/Chart'
 
-const STEP_TEXT: Record<string, string> = {
-  normalize_zh: 'Unify Chinese names: Simplified to Traditional, 台 to 臺, variant characters',
-  normalize_sci: 'Strip authors, hybrid signs and extra spaces from scientific names',
-}
-
-function missingTop(d: EdaResponse) {
+function missingTop(d: EdaResponse, tr: ReturnType<typeof useT>) {
   const out: { name: string; value: number }[] = []
   for (const [src, fields] of Object.entries(d.missing_rates ?? {})) {
     const entries = Object.entries(fields)
@@ -18,7 +14,7 @@ function missingTop(d: EdaResponse) {
     const treeCols = entries.filter(([k]) => /^tree_\d+$/.test(k))
     if (treeCols.length > 3) {
       const avg = treeCols.reduce((a, [, v]) => a + v, 0) / treeCols.length
-      out.push({ name: `${src} · tree_1…${treeCols.length} (avg)`, value: avg })
+      out.push({ name: tr('eda.treeAverage', { source: src, columns: treeCols.length }), value: avg })
     }
     for (const [k, v] of entries) if (!/^tree_\d+$/.test(k) && v > 0) out.push({ name: `${src} · ${k}`, value: v })
   }
@@ -40,11 +36,16 @@ function coverageItems(cov: Record<string, unknown> | undefined) {
 }
 
 export default function Eda() {
+  const tr = useT()
+  const STEP_TEXT: Record<string, string> = {
+    normalize_zh: tr('eda.unifyChineseNamesSimplifiedToTraditional'),
+    normalize_sci: tr('eda.stripAuthorsHybridSignsAndExtra'),
+  }
   const s = useAsync(() => api.eda(), [])
   const d = s.data
   const top = useMemo(() => (d?.top_species ?? []).slice(0, 20).map((x) => ({ name: x.species_name, value: x.count })), [d])
   const districts = useMemo(() => Object.entries(d?.species_per_district ?? {}).map(([name, value]) => ({ name, value })).sort((a, b) => b.value - a.value), [d])
-  const missing = useMemo(() => (d ? missingTop(d) : []), [d])
+  const missing = useMemo(() => (d ? missingTop(d, tr) : []), [d, tr])
   const coverage = useMemo(() => coverageItems(d?.coverage), [d])
   const topShare = d?.top_species?.[0] && d.sources?.[0]?.rows ? d.top_species[0].count / d.sources[0].rows : null
 
@@ -52,17 +53,17 @@ export default function Eda() {
     <>
       <PageHeader
         page="eda"
-        lede={top[0] ? <>One species, <N>{top[0].name}</N>, makes up <N>{pct(topShare)}</N> of Taipei’s street trees; cleaning touched <N>{fmt((d?.cleaning_steps ?? []).reduce((a, x) => a + (x.affected_rows ?? 0), 0))}</N> rows.</> : <>How the raw data looks before and after cleaning.</>}
-        intro="Cleaning normalises names so the same tree written two ways becomes one row. The charts below describe the cleaned data that feeds entity resolution."
+        lede={top[0] ? <>{tr.rich('eda.hero', { species: <N>{top[0].name}</N>, share: <N>{pct(topShare)}</N>, rows: <N>{fmt((d?.cleaning_steps ?? []).reduce((a, x) => a + (x.affected_rows ?? 0), 0))}</N> })}</> : <>{tr('eda.howTheRawDataLooksBefore')}</>}
+        intro={tr('eda.intro')}
       />
-      <Load state={s} what="EDA results">
+      <Load state={s} what={tr('eda.edaResults')}>
         {(d) => (
           <>
-            <Section title="Cleaning steps" sub="Each step with a real before and after example from the data.">
+            <Section title={tr('eda.cleaningSteps')} sub={tr('eda.eachStepWithARealBefore')}>
               {d.cleaning_steps?.length ? (
                 <div className="table-wrap">
                   <table className="t">
-                    <thead><tr><th>Step</th><th>What it does</th><th>Before</th><th>After</th><th className="num">Rows affected</th></tr></thead>
+                    <thead><tr><th>{tr('eda.step')}</th><th>{tr('eda.whatItDoes')}</th><th>{tr('eda.before')}</th><th>{tr('eda.after')}</th><th className="num">{tr('eda.rowsAffected')}</th></tr></thead>
                     <tbody>
                       {d.cleaning_steps.map((c) => (
                         <tr key={c.step}>
@@ -76,39 +77,39 @@ export default function Eda() {
                     </tbody>
                   </table>
                 </div>
-              ) : <NoData>No cleaning steps recorded</NoData>}
+              ) : <NoData>{tr('eda.noCleaningStepsRecorded')}</NoData>}
             </Section>
 
             <div className="grid two">
-              <Section title="Top 20 species in Taipei" sub="Number of trees in the Taipei inventory.">
-                <div className="card">{top.length ? <Chart option={hbarOption(top)} height={520} label="Top 20 species bar chart" /> : <NoData />}</div>
+              <Section title={tr('eda.top20SpeciesInTaipei')} sub={tr('eda.numberOfTreesInTheTaipei')}>
+                <div className="card">{top.length ? <Chart option={hbarOption(top)} height={520} label={tr('eda.top20SpeciesBarChart')} /> : <NoData />}</div>
               </Section>
-              <Section title="Species per district" sub="Distinct core species in each Taipei district.">
-                <div className="card">{districts.length ? <Chart option={hbarOption(districts, { color: '#4f6d7a' })} height={520} label="Species per district bar chart" /> : <NoData />}</div>
+              <Section title={tr('eda.speciesPerDistrict')} sub={tr('eda.distinctCoreSpeciesInEachTaipei')}>
+                <div className="card">{districts.length ? <Chart option={hbarOption(districts, { color: '#4f6d7a' })} height={520} label={tr('eda.speciesPerDistrictBarChart')} /> : <NoData />}</div>
               </Section>
             </div>
 
             <div className="grid two">
-              <Section title="Missing values" sub="Share of empty cells per field; fields with no gaps are omitted.">
-                <div className="card">{missing.length ? <Chart option={hbarOption(missing, { color: '#a5452f', percent: true })} height={420} label="Missing rate bar chart" /> : <NoData>No missing values recorded</NoData>}</div>
+              <Section title={tr('eda.missingValues')} sub={tr('eda.shareOfEmptyCellsPerField')}>
+                <div className="card">{missing.length ? <Chart option={hbarOption(missing, { color: '#a5452f', percent: true })} height={420} label={tr('eda.missingRateBarChart')} /> : <NoData>{tr('eda.noMissingValuesRecorded')}</NoData>}</div>
               </Section>
-              <Section title="Enrichment coverage" sub="Share of core species with a Wikipedia article, flowering data and a Wikidata QID.">
-                <div className="card">{coverage.length ? <Chart option={hbarOption(coverage, { color: '#7fa35b', percent: true })} height={420} label="Coverage bar chart" /> : <NoData>No coverage data yet — enrichment has not run.</NoData>}</div>
+              <Section title={tr('eda.enrichmentCoverage')} sub={tr('eda.shareOfCoreSpeciesWithA')}>
+                <div className="card">{coverage.length ? <Chart option={hbarOption(coverage, { color: '#7fa35b', percent: true })} height={420} label={tr('eda.coverageBarChart')} /> : <NoData>{tr('eda.noCoverageDataYetEnrichmentHas')}</NoData>}</div>
               </Section>
             </div>
 
-            <Section title="Limitations">
+            <Section title={tr('eda.limitations')}>
               <ul>
-                <li>New Taipei publishes species per road segment, not per tree, so its counts are groups of trees rather than individuals.</li>
-                <li>District rankings count only core species resolved to TaiCOL, so a few rare or unresolved names are left out (see <Link to="/entity-resolution">Entity Resolution</Link>).</li>
-                <li>Inventories record planting, not natural occurrence; a species absent from a district may still grow there.</li>
+                <li>{tr('eda.newTaipeiPublishesSpeciesPerRoad')}</li>
+                <li>{tr.rich('eda.districtLimitations', { link: <Link to="/entity-resolution">{tr('eda.entityResolution')}</Link> })}</li>
+                <li>{tr('eda.inventoriesRecordPlantingNotNaturalOccurrence')}</li>
               </ul>
             </Section>
           </>
         )}
       </Load>
       <How>
-        <p>The cleaning code applies OpenCC Simplified-to-Traditional conversion, a 臺/台 rule and author stripping, and counts every row it changed. The charts read <code>eda.json</code>, produced by the same pipeline run as the graph.</p>
+        <p>{tr.rich('eda.how', { file: <code>eda.json</code> })}</p>
       </How>
     </>
   )

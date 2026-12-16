@@ -1,21 +1,22 @@
+import { useT } from '../i18n'
 import { Link } from 'react-router-dom'
 import { api } from '../api'
 import { useAsync, fmt, Section, How, ErrorBox } from '../components/common'
 import PageHeader, { N } from '../components/PageHeader'
 
-const PIPE: { n: string; t: string; d: string; to: string; cls?: string }[] = [
-  { n: 'P1', t: 'Sources', d: '4 open datasets + references', to: '/sources' },
-  { n: 'P2', t: 'Cleaning', d: 'normalise names, EDA', to: '/eda' },
-  { n: 'P3', t: 'Entity resolution', d: 'TaiCOL taxon IDs', to: '/entity-resolution' },
-  { n: 'P5', t: 'Ontology-guided extraction', d: 'LLM, schema-checked', to: '/construction' },
-  { n: 'P4·P6', t: 'Knowledge graph', d: 'OWL + RDF store', to: '/ontology', cls: 'kg' },
-  { n: 'P7', t: 'Reasoner', d: 'OWL RL + SHACL', to: '/reasoning', cls: 'reason' },
-  { n: 'P8', t: 'GraphRAG', d: 'vs plain RAG', to: '/ask' },
-  { n: 'P10', t: 'Graph ML', d: 'communities, node2vec', to: '/graph-ml' },
-  { n: 'P12', t: 'Apps', d: 'species pages, campus tour', to: '/species/t0046305' },
-]
-
 export function Pipeline() {
+  const tr = useT()
+  const PIPE: { n: string; t: string; d: string; to: string; cls?: string }[] = [
+    { n: 'P1', t: tr('overview.sources'), d: tr('overview.4OpenDatasetsReferences'), to: '/sources' },
+    { n: 'P2', t: tr('overview.cleaning'), d: tr('overview.normaliseNamesEDA'), to: '/eda' },
+    { n: 'P3', t: tr('overview.entityResolution'), d: tr('overview.taicolTaxonIDs'), to: '/entity-resolution' },
+    { n: 'P5', t: tr('overview.ontologyGuidedExtraction'), d: tr('overview.llmSchemaChecked'), to: '/construction' },
+    { n: 'P4·P6', t: tr('overview.knowledgeGraph'), d: tr('overview.owlRDFStore'), to: '/ontology', cls: 'kg' },
+    { n: 'P7', t: tr('overview.reasoner'), d: tr('overview.owlRLSHACL'), to: '/reasoning', cls: 'reason' },
+    { n: 'P8', t: tr('overview.graphrag'), d: tr('overview.vsPlainRAG'), to: '/ask' },
+    { n: 'P10', t: tr('overview.graphML'), d: tr('overview.communitiesNode2vec'), to: '/graph-ml' },
+    { n: 'P12', t: tr('overview.apps'), d: tr('overview.speciesPagesCampusTour'), to: '/species/t0046305' },
+  ]
   return (
     <div className="pipeline" data-testid="pipeline">
       {PIPE.map((p, i) => (
@@ -33,66 +34,67 @@ export function Pipeline() {
 }
 
 export default function Overview() {
+  const tr = useT()
   const stats = useAsync(() => api.stats(), [])
   const c = stats.data?.contributions ?? {}
   const v = (n: number | null | undefined) => (stats.loading ? '…' : fmt(n ?? undefined))
   const trees = (c.street_trees ?? 0) + (c.street_tree_groups ?? 0)
 
   const cards = [
-    { v: v(c.species), t: 'One species list from four sources', d: `${v(c.sources)} sources merged onto TaiCOL taxon IDs, so 臺/台 spellings, old Latin names and cultivars become one node each.`, to: '/entity-resolution' },
-    { v: v(c.classes), t: 'An OWL ontology with design reasons', d: `${v(c.classes)} classes, ${v(c.object_properties)} object and ${v(c.data_properties)} data properties, ${v(c.rules)} rules; SKOS, PROV and Darwin Core reused.`, to: '/ontology' },
-    { v: v(c.triples), t: 'A reasoned knowledge graph', d: `${v(c.triples)} triples, of which ${v(c.inferred_triples)} were inferred by the reasoner and checked with SHACL.`, to: '/reasoning' },
-    { v: c.graphrag_correct == null ? '—' : `${c.graphrag_correct}/${c.questions ?? '?'}`, t: 'GraphRAG against plain RAG', d: c.rag_correct == null ? 'Same corpus, same model, five questions; results appear when the comparison has run.' : `Same corpus and model: GraphRAG answered ${c.graphrag_correct} of ${c.questions}, plain RAG ${c.rag_correct}.`, to: '/comparison' },
-    { v: v(c.issues), t: 'Discoveries in the data itself', d: `${v(c.issues)} data issues found by rules, ${v(c.communities)} trait communities and ${v(c.cross_family_groups)} cross-family groups from graph ML.`, to: '/discoveries' },
+    { v: v(c.species), t: tr('overview.oneSpeciesListFromFourSources'), d: tr('overview.sourceSummary', { sources: v(c.sources) }), to: '/entity-resolution' },
+    { v: v(c.classes), t: tr('overview.anOWLOntologyWithDesignReasons'), d: tr('overview.ontologySummary', { classes: v(c.classes), objectProperties: v(c.object_properties), dataProperties: v(c.data_properties), rules: v(c.rules) }), to: '/ontology' },
+    { v: v(c.triples), t: tr('overview.aReasonedKnowledgeGraph'), d: tr('overview.tripleSummary', { triples: v(c.triples), inferred: v(c.inferred_triples) }), to: '/reasoning' },
+    { v: c.graphrag_correct == null ? '—' : `${c.graphrag_correct}/${c.questions ?? '?'}`, t: tr('overview.graphragAgainstPlainRAG'), d: c.rag_correct == null ? tr('overview.sameCorpusSameModelFiveQuestions') : tr('overview.retrievalResults', { graphCorrect: c.graphrag_correct, questions: c.questions, ragCorrect: c.rag_correct }), to: '/comparison' },
+    { v: v(c.issues), t: tr('overview.discoveriesInTheDataItself'), d: tr('overview.discoverySummary', { issues: v(c.issues), communities: v(c.communities), groups: v(c.cross_family_groups) }), to: '/discoveries' },
   ]
 
   return (
     <>
       <PageHeader
         page="overview"
-        lede={<>A knowledge graph of Taiwan’s landscape and street trees — <N>{v(c.species)}</N> species, <N>{trees ? fmt(trees) : v(c.street_trees)}</N> trees, <N>{v(c.sources)}</N> sources, reasoned with OWL.</>}
-        intro={<>Taipei and New Taipei publish tree inventories, the Forestry Agency describes native trees, and NTUST documents its campus. Each source names trees differently and none of them can answer a question that crosses the others. We joined them under one ontology so questions like “which native evergreen trees flower in spring and grow in Daan District?” have one answer with a traceable source.</>}
+        lede={<>{tr.rich('overview.hero', { species: <N>{v(c.species)}</N>, trees: <N>{trees ? fmt(trees) : v(c.street_trees)}</N>, sources: <N>{v(c.sources)}</N> })}</>}
+        intro={<>{tr('overview.intro')}</>}
       />
-      {stats.error && <div style={{ marginBottom: 24 }}><ErrorBox error={stats.error} what="live statistics" /></div>}
+      {stats.error && <div style={{ marginBottom: 24 }}><ErrorBox error={stats.error} what={tr('overview.liveStatistics')} /></div>}
 
-      <Section title="What the graph contributes" sub="Every number is counted from the graph when this page loads. Each card opens its evidence.">
+      <Section title={tr('overview.whatTheGraphContributes')} sub={tr('overview.everyNumberIsCountedFromThe')}>
         <div className="contrib">
           {cards.map((k) => (
             <Link className="card" to={k.to} key={k.t}>
               <div className="v">{k.v}</div>
               <div className="t">{k.t}</div>
               <div className="d">{k.d}</div>
-              <div className="go">See the evidence</div>
+              <div className="go">{tr('overview.seeTheEvidence')}</div>
             </Link>
           ))}
         </div>
       </Section>
 
-      <Section title="How the system is built" sub="Click a step to open its page.">
+      <Section title={tr('overview.howTheSystemIsBuilt')} sub={tr('overview.clickAStepToOpenIts')}>
         <div className="card"><Pipeline /></div>
       </Section>
 
       <div className="grid two">
-        <Section title="Questions the graph answers">
+        <Section title={tr('overview.questionsTheGraphAnswers')}>
           <ol className="questions">
-            <li><strong>Aggregation.</strong> Which species are planted most often in each Taipei district?</li>
-            <li><strong>Multi-hop.</strong> Which native trees on the NTUST campus also line Taipei streets, and when do they flower?</li>
-            <li><strong>Class hierarchy.</strong> How many Moraceae trees does Taipei plant, counting every genus under the family?</li>
-            <li><strong>Description.</strong> What does 榕樹 <span className="sci">Ficus microcarpa</span> look like, according to which source?</li>
-            <li><strong>Discovery.</strong> Which trees share traits across unrelated families, and where do the sources contradict each other?</li>
+            <li>{tr.rich('overview.aggregationQuestion', { category: <strong>{tr('overview.aggregation')}</strong> })}</li>
+            <li>{tr.rich('overview.multiHopQuestion', { category: <strong>{tr('overview.multiHop')}</strong> })}</li>
+            <li>{tr.rich('overview.hierarchyQuestion', { category: <strong>{tr('overview.classHierarchy')}</strong> })}</li>
+            <li>{tr.rich('overview.descriptionQuestion', { category: <strong>{tr('overview.description')}</strong>, species: <span className="sci">{tr('overview.ficusMicrocarpa')}</span> })}</li>
+            <li>{tr.rich('overview.discoveryQuestion', { category: <strong>{tr('overview.discovery')}</strong> })}</li>
           </ol>
         </Section>
-        <Section title="Team">
+        <Section title={tr('overview.team')}>
           <div className="card">
-            <p style={{ marginBottom: 6 }}><strong>Group 5</strong> — 曹禕中, 陳怡蓁, 廖子儀, 王怡璇</p>
-            <p className="muted small" style={{ marginBottom: 10 }}>Final project, Data Mining and Knowledge Discovery, National Taiwan University of Science and Technology.</p>
-            <Link to="/about">Data licences, limitations and related work</Link>
+            <p style={{ marginBottom: 6 }}><strong>{tr('overview.group5')}</strong> — 曹禕中, 陳怡蓁, 廖子儀, 王怡璇</p>
+            <p className="muted small" style={{ marginBottom: 10 }}>{tr('overview.finalProjectDataMiningAndKnowledge')}</p>
+            <Link to="/about">{tr('overview.dataLicencesLimitationsAndRelatedWork')}</Link>
           </div>
         </Section>
       </div>
 
       <How>
-        <p>The numbers come from <code>/api/stats</code>, which counts the live RDF store after reasoning. The pipeline runs end to end with one command; see the About page for how to rebuild it.</p>
+        <p>{tr.rich('overview.how', { endpoint: <code>/api/stats</code> })}</p>
       </How>
     </>
   )

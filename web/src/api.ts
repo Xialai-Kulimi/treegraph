@@ -1,3 +1,5 @@
+import type { MessageKey, useT } from './i18n'
+
 // Single API client. In a VITE_STATIC=1 build it reads pre-exported JSON from /static-api/.
 
 export const STATIC = import.meta.env.VITE_STATIC === '1'
@@ -5,11 +7,17 @@ export const STATIC = import.meta.env.VITE_STATIC === '1'
 export class ApiError extends Error {
   status: number
   detail?: string
-  constructor(status: number, message: string, detail?: string) {
-    super(message)
+  key: MessageKey
+  constructor(status: number, key: MessageKey, detail?: string) {
+    super(detail ?? key)
+    this.key = key
     this.status = status
     this.detail = detail
   }
+}
+
+export function errorText(error: Error, tr: ReturnType<typeof useT>) {
+  return error instanceof ApiError ? error.detail ?? tr(error.key, { status: error.status }) : error.message
 }
 
 /* ---------- Types (all fields that might be missing are optional) ---------- */
@@ -45,6 +53,8 @@ export interface Featured {
   zh_only?: { taxon_id?: string; name?: string }
   with_sci?: { taxon_id?: string; name?: string }
   explanation?: string
+  explanation_zh?: string
+  title_zh?: string
 }
 export interface MergesResponse { merges?: Merge[]; unresolved?: Merge[]; featured?: Featured[] }
 
@@ -145,7 +155,7 @@ async function readJson<T>(res: Response): Promise<T> {
       const body = await res.json()
       detail = typeof body?.detail === 'string' ? body.detail : undefined
     } catch { /* not JSON */ }
-    throw new ApiError(res.status, detail ?? `Request failed (${res.status})`, detail)
+    throw new ApiError(res.status, 'api.request', detail)
   }
   return (await res.json()) as T
 }
@@ -211,7 +221,7 @@ export const api = {
     return get(`/api/search?q=${enc(q)}`, '')
   },
   sparql: (query: string) => {
-    if (STATIC) return Promise.reject(new ApiError(501, 'SPARQL needs the live server; this is the offline copy of the site.'))
+    if (STATIC) return Promise.reject(new ApiError(501, 'api.sparql'))
     return post<SparqlResponse>('/api/sparql', { query })
   },
   presets: async (): Promise<{ presets?: Preset[] }> => {
@@ -241,6 +251,6 @@ export const api = {
 async function staticPreset(id?: number): Promise<ComparisonQuestion> {
   const c = await api.comparison()
   const q = (c.questions ?? []).find((x) => x.id === id)
-  if (!q) throw new ApiError(501, 'The offline copy of the site can only answer the five preset questions.')
+  if (!q) throw new ApiError(501, 'api.presets')
   return q
 }

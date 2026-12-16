@@ -1,3 +1,4 @@
+import { useT } from '../i18n'
 import { useMemo, useState } from 'react'
 import { api, STATIC, type OntClass, type Ontology as Ont, type OntProp, type GraphElements } from '../api'
 import { useAsync, Load, fmt, Section, How, NoData, Stat } from '../components/common'
@@ -7,6 +8,7 @@ import GraphView from '../components/GraphView'
 const cur = (iri?: string | null) => (iri ?? '').replace('https://treegraph.kulimi.tw/ontology#', 'tg:')
 
 function ClassTree({ classes }: { classes: OntClass[] }) {
+  const tr = useT()
   const byId = useMemo(() => new Map(classes.map((c) => [cur(c.iri), c])), [classes])
   const children = useMemo(() => {
     const m = new Map<string, OntClass[]>()
@@ -29,7 +31,7 @@ function ClassTree({ classes }: { classes: OntClass[] }) {
     return (
       <li key={id}>
         <div className="tree-node">
-          <button className={`tree-toggle${kids.length ? '' : ' leaf'}`} onClick={() => kids.length && toggle(id)} aria-expanded={kids.length ? open : undefined} aria-label={kids.length ? `${open ? 'Collapse' : 'Expand'} ${c.label}` : undefined} tabIndex={kids.length ? 0 : -1}>
+          <button className={`tree-toggle${kids.length ? '' : ' leaf'}`} onClick={() => kids.length && toggle(id)} aria-expanded={kids.length ? open : undefined} aria-label={kids.length ? tr(open ? 'ontology.collapse' : 'ontology.expand', { label: c.label }) : undefined} tabIndex={kids.length ? 0 : -1}>
             {kids.length ? (open ? '−' : '+') : '·'}
           </button>
           <span className="tree-label">{c.label ?? id}</span>
@@ -45,7 +47,7 @@ function ClassTree({ classes }: { classes: OntClass[] }) {
     <ul className="tree" data-testid="class-tree">
       {roots.map((r) => (
         <li key={r}>
-          <div className="tree-node"><span className="tree-toggle leaf">◦</span><span className="tree-ext">{r}</span><span className="tree-zh">reused parent</span></div>
+          <div className="tree-node"><span className="tree-toggle leaf">◦</span><span className="tree-ext">{r}</span><span className="tree-zh">{tr('ontology.reusedParent')}</span></div>
           <ul>{(children.get(r) ?? []).map(render)}</ul>
         </li>
       ))}
@@ -54,11 +56,12 @@ function ClassTree({ classes }: { classes: OntClass[] }) {
 }
 
 function PropTable({ props, kind }: { props: OntProp[]; kind: 'object' | 'data' }) {
+  const tr = useT()
   if (!props.length) return <NoData />
   return (
     <div className="table-wrap table-scroll">
       <table className="t">
-        <thead><tr><th>Property</th><th>Domain</th><th>Range</th><th>Characteristics</th><th>Source</th></tr></thead>
+        <thead><tr><th>{tr('ontology.property')}</th><th>{tr('ontology.domain')}</th><th>{tr('ontology.range')}</th><th>{tr('ontology.characteristics')}</th><th>{tr('ontology.source')}</th></tr></thead>
         <tbody>
           {props.map((p) => (
             <tr key={p.iri}>
@@ -100,6 +103,7 @@ function schemaGraph(o: Ont): GraphElements {
 }
 
 export default function Ontology() {
+  const tr = useT()
   const s = useAsync(() => api.ontology(), [])
   const o = s.data
   const graph = useMemo(() => (o ? schemaGraph(o) : { nodes: [], edges: [] }), [o])
@@ -109,35 +113,35 @@ export default function Ontology() {
     <>
       <PageHeader
         page="ontology"
-        lede={<>The ontology defines <N>{fmt(counts.classes ?? o?.classes?.length)}</N> classes, <N>{fmt((counts.object_properties ?? 0) + (counts.data_properties ?? 0) || undefined)}</N> properties and <N>{fmt(counts.rules ?? o?.rules?.length)}</N> rules, and reuses <N>{s.loading ? '…' : reused}</N> terms from existing vocabularies.</>}
-        intro={<>It was designed from the questions on the Overview page, and every class records why it exists. The OWL file opens in Protégé: <a href={STATIC ? '/static-api/ontology.ttl' : '/api/ontology.ttl'} download="treegraph.ttl">download treegraph.ttl</a>.</>}
+        lede={<>{tr.rich('ontology.hero', { classes: <N>{fmt(counts.classes ?? o?.classes?.length)}</N>, properties: <N>{fmt((counts.object_properties ?? 0) + (counts.data_properties ?? 0) || undefined)}</N>, rules: <N>{fmt(counts.rules ?? o?.rules?.length)}</N>, terms: <N>{s.loading ? '…' : reused}</N> })}</>}
+        intro={<>{tr.rich('ontology.intro', { download: <a href={STATIC ? '/static-api/ontology.ttl' : '/api/ontology.ttl'} download="treegraph.ttl">{tr('ontology.downloadTreegraphTtl')}</a> })}</>}
       />
-      <Load state={s} what="the ontology">
+      <Load state={s} what={tr('ontology.theOntology')}>
         {(o) => (
           <>
             <div className="stats" style={{ marginBottom: 32 }}>
-              <Stat value={fmt(o.classes?.length)} label="classes" />
-              <Stat value={fmt(o.object_properties?.length)} label="object properties" />
-              <Stat value={fmt(o.data_properties?.length)} label="data properties" />
-              <Stat value={fmt(o.rules?.length)} label="rules" tone="amber" />
-              <Stat value={fmt(o.alignments?.length)} label="alignments to other vocabularies" />
+              <Stat value={fmt(o.classes?.length)} label={tr('ontology.classes')} />
+              <Stat value={fmt(o.object_properties?.length)} label={tr('ontology.objectProperties')} />
+              <Stat value={fmt(o.data_properties?.length)} label={tr('ontology.dataProperties')} />
+              <Stat value={fmt(o.rules?.length)} label={tr('ontology.rules')} tone="amber" />
+              <Stat value={fmt(o.alignments?.length)} label={tr('ontology.alignmentsToOtherVocabularies')} />
             </div>
 
-            <Section title="Schema graph" sub="Every class that takes part in an object property, linked from domain to range; dotted lines are subclass links. The full hierarchy is in the tree below. Drag to rearrange, scroll to zoom.">
+            <Section title={tr('ontology.schemaGraph')} sub={tr('ontology.everyClassThatTakesPartIn')}>
               <GraphView elements={graph} height={600} onNodeClick={() => {}} />
             </Section>
 
             <div className="grid two" style={{ alignItems: 'start' }}>
-              <Section title="Class hierarchy" sub="With the design reason for each class.">
+              <Section title={tr('ontology.classHierarchy')} sub={tr('ontology.withTheDesignReasonForEach')}>
                 <div className="card" style={{ maxHeight: 720, overflowY: 'auto' }}>{o.classes?.length ? <ClassTree classes={o.classes} /> : <NoData />}</div>
               </Section>
-              <Section title="Rules" sub="OWL axioms, SHACL shapes and custom rules, each with an example.">
+              <Section title={tr('ontology.rules2')} sub={tr('ontology.owlAxiomsSHACLShapesAndCustom')}>
                 <div className="stack">
                   {(o.rules ?? []).map((r) => (
                     <div className="card" key={r.id}>
                       <div className="row" style={{ marginBottom: 4 }}><strong>{r.id}</strong><span className={`pill ${r.kind === 'owl' ? 'green' : r.kind === 'shacl' ? 'slate' : 'amber'}`}>{r.kind?.toUpperCase()}</span></div>
                       <div className="small">{r.text}</div>
-                      {r.example_fact && <div className="small muted" style={{ marginTop: 6 }}>Example: {r.example_fact}</div>}
+                      {r.example_fact && <div className="small muted" style={{ marginTop: 6 }}>{tr('ontology.example')} {r.example_fact}</div>}
                     </div>
                   ))}
                   {!o.rules?.length && <NoData />}
@@ -145,29 +149,29 @@ export default function Ontology() {
               </Section>
             </div>
 
-            <Section title="Object properties" sub="Domain → range, OWL characteristics and the source that supplies each relation.">
+            <Section title={tr('ontology.objectProperties2')} sub={tr('ontology.domainRangeOWLCharacteristicsAndThe')}>
               <PropTable props={o.object_properties ?? []} kind="object" />
             </Section>
-            <Section title="Data properties" sub="Literal-valued attributes with their XSD types.">
+            <Section title={tr('ontology.dataProperties2')} sub={tr('ontology.literalValuedAttributesWithTheirXSD')}>
               <PropTable props={o.data_properties ?? []} kind="data" />
             </Section>
 
             <div className="grid two" style={{ alignItems: 'start' }}>
-              <Section title="Alignment with existing vocabularies" sub={`${reused} reused, ${(o.alignments?.length ?? 0) - reused} added.`}>
+              <Section title={tr('ontology.alignmentWithExistingVocabularies')} sub={tr('ontology.alignmentSummary', { reused: reused, added: (o.alignments?.length ?? 0) - reused })}>
                 {o.alignments?.length ? (
                   <div className="table-wrap table-scroll">
                     <table className="t">
-                      <thead><tr><th>Our term</th><th>Their term</th><th>Relation</th><th></th></tr></thead>
+                      <thead><tr><th>{tr('ontology.ourTerm')}</th><th>{tr('ontology.theirTerm')}</th><th>{tr('ontology.relation')}</th><th></th></tr></thead>
                       <tbody>{o.alignments.map((a, i) => <tr key={i}><td>{a.ours}</td><td className="mono">{a.theirs}</td><td>{a.relation}</td><td><span className={`pill ${a.reused_or_added === 'reused' ? 'green' : 'amber'}`}>{a.reused_or_added}</span></td></tr>)}</tbody>
                     </table>
                   </div>
                 ) : <NoData />}
               </Section>
-              <Section title="Source abbreviations" sub="Used in the Source column of the property tables.">
+              <Section title={tr('ontology.sourceAbbreviations')} sub={tr('ontology.usedInTheSourceColumnOf')}>
                 {o.sources?.length ? (
                   <div className="table-wrap table-scroll">
                     <table className="t">
-                      <thead><tr><th>Abbr.</th><th>What</th><th>How</th></tr></thead>
+                      <thead><tr><th>{tr('ontology.abbr')}</th><th>{tr('ontology.what')}</th><th>{tr('ontology.how')}</th></tr></thead>
                       <tbody>{o.sources.map((x) => <tr key={x.abbr}><td><strong>{x.abbr}</strong></td><td className="small">{x.what}</td><td className="small">{x.how}</td></tr>)}</tbody>
                     </table>
                   </div>
@@ -175,11 +179,11 @@ export default function Ontology() {
               </Section>
             </div>
 
-            <Section title="Field mapping" sub="How each raw field becomes classes and properties.">
+            <Section title={tr('ontology.fieldMapping')} sub={tr('ontology.howEachRawFieldBecomesClasses')}>
               {o.field_mapping?.length ? (
                 <div className="table-wrap">
                   <table className="t">
-                    <thead><tr><th>Source</th><th>Field</th><th>Maps to</th></tr></thead>
+                    <thead><tr><th>{tr('ontology.source')}</th><th>{tr('ontology.field')}</th><th>{tr('ontology.mapsTo')}</th></tr></thead>
                     <tbody>{o.field_mapping.map((f, i) => <tr key={i}><td>{f.source}</td><td className="mono">{f.field}</td><td>{f.maps_to}</td></tr>)}</tbody>
                   </table>
                 </div>
@@ -189,7 +193,7 @@ export default function Ontology() {
         )}
       </Load>
       <How>
-        <p>The ontology is written in Turtle and loaded into the same RDF store as the data. The reasoner (OWL RL) applies the transitive, inverse and chain axioms; SHACL shapes check cardinality; three custom rules detect data issues. Characteristics marked amber produce inferred facts.</p>
+        <p>{tr('ontology.theOntologyIsWrittenInTurtle')}</p>
       </How>
     </>
   )

@@ -1,24 +1,26 @@
+import { useT } from '../i18n'
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { api, type SpeciesDetail } from '../api'
-import { useAsync, Section, How, NoData, Loading, ErrorBox, originPill } from '../components/common'
+import { useAsync, Section, How, NoData, Loading, ErrorBox, OriginPill } from '../components/common'
 import PageHeader, { N } from '../components/PageHeader'
 
 const ISTAGING = (import.meta.env.VITE_ISTAGING_URL as string | undefined) ?? ''
 const SCENES = ['S01', 'S02', 'S03', 'S04', 'S05', 'S06', 'S07', 'S08']
-const SCENE_NAMES: Record<string, string> = {
-  S01: '行政大樓周邊 Around the Administration Building',
-  S02: '行政大樓前方 In front of the Administration Building',
-  S03: '大門口 Main gate',
-  S04: '圖書館前方 In front of the Library',
-  S05: '工程一館側邊 Beside Engineering Building I',
-  S06: '館院草地四顆大樹 Four big trees on the lawn',
-  S07: '館院前方人行道 Sidewalk in front of the buildings',
-  S08: '館院草地 Lawn',
-}
 const PENDING = new Set(['S03', 'S04', 'S05'])
 
 export default function Campus() {
+  const tr = useT()
+  const SCENE_NAMES: Record<string, string> = {
+    S01: tr('campus.aroundTheAdministrationBuilding'),
+    S02: tr('campus.inFrontOfTheAdministrationBuilding'),
+    S03: tr('campus.mainGate'),
+    S04: tr('campus.inFrontOfTheLibrary'),
+    S05: tr('campus.besideEngineeringBuildingI'),
+    S06: tr('campus.fourBigTreesOnTheLawn'),
+    S07: tr('campus.sidewalkInFrontOfTheBuildings'),
+    S08: tr('campus.lawn'),
+  }
   const s = useAsync(async () => {
     const { species = [] } = await api.species()
     const campus = species.filter((x) => x.campus)
@@ -29,11 +31,11 @@ export default function Campus() {
   const zones = useMemo(() => {
     const m = new Map<string, SpeciesDetail[]>()
     for (const d of s.data?.details ?? []) {
-      const zs = d.campus?.length ? d.campus.map((c) => c.zone) : ['Zone not recorded']
+      const zs = d.campus?.length ? d.campus.map((c) => c.zone) : [tr('campus.zoneNotRecorded')]
       for (const z of new Set(zs)) { if (!m.has(z)) m.set(z, []); m.get(z)!.push(d) }
     }
     return [...m.entries()].sort((a, b) => b[1].length - a[1].length)
-  }, [s.data])
+  }, [s.data, tr])
 
   const scenes = useMemo(() => {
     const m = new Map<string, { zones: Set<string>; species: SpeciesDetail[] }>()
@@ -51,14 +53,14 @@ export default function Campus() {
     <>
       <PageHeader
         page="campus"
-        lede={<>The NTUST campus guide documents <N>{s.loading ? '…' : s.data?.campus.length ?? '—'}</N> species; each panorama hotspot in the virtual tour opens its species page.</>}
+        lede={<>{tr.rich('campus.hero', { count: <N>{s.loading ? '…' : s.data?.campus.length ?? '—'}</N> })}</>}
         intro={ISTAGING
-          ? <>Open the <a href={ISTAGING} target="_blank" rel="noreferrer">iStaging virtual tour</a> and click a tree label to land on its page here.</>
-          : <>The iStaging virtual tour is coming soon. Its hotspots will link to the species pages listed below.</>}
+          ? <>{tr.rich('campus.tourPrompt', { tour: <a href={ISTAGING} target="_blank" rel="noreferrer">{tr('campus.istagingVirtualTour')}</a> })}</>
+          : <>{tr('campus.theIStagingVirtualTourIsComing')}</>}
       />
-      {s.loading ? <Loading what="Loading campus species" /> : s.error ? <ErrorBox error={s.error} what="campus species" /> : (
+      {s.loading ? <Loading what={tr('campus.loadingCampusSpecies')} /> : s.error ? <ErrorBox error={s.error} what={tr('campus.campusSpecies')} /> : (
         <>
-          <Section title="Species by campus zone" sub="Zones as written on the NTUST plant guide.">
+          <Section title={tr('campus.speciesByCampusZone')} sub={tr('campus.zonesAsWrittenOnTheNTUST')}>
             {zones.length ? (
               <div className="grid two">
                 {zones.map(([zone, list]) => (
@@ -67,40 +69,40 @@ export default function Campus() {
                     <ul style={{ margin: 0, paddingLeft: 18 }}>
                       {list.map((d) => (
                         <li key={d.species.taxon_id} style={{ marginBottom: 4 }}>
-                          <Link to={`/species/${encodeURIComponent(d.species.taxon_id)}`}>{d.species.zh_label}</Link> <span className="sci muted">{d.species.accepted_name}</span> <span className="chips" style={{ display: 'inline-flex' }}>{originPill(d.species.alien_type, d.species.is_endemic)}</span>
+                          <Link to={`/species/${encodeURIComponent(d.species.taxon_id)}`}>{d.species.zh_label}</Link> <span className="sci muted">{d.species.accepted_name}</span> <span className="chips" style={{ display: 'inline-flex' }}><OriginPill alien={d.species.alien_type} endemic={d.species.is_endemic} /></span>
                         </li>
                       ))}
                     </ul>
                   </div>
                 ))}
               </div>
-            ) : <NoData>No campus species in the graph</NoData>}
+            ) : <NoData>{tr('campus.noCampusSpeciesInTheGraph')}</NoData>}
           </Section>
 
-          <Section title="Panorama scenes" sub="Eight 360° scenes; S03–S05 stay empty until the team verifies which trees they show.">
+          <Section title={tr('campus.panoramaScenes')} sub={tr('campus.eight360ScenesS03S05Stay')}>
             <div className="grid four">
               {scenes.map(([sc, e]) => (
                 <div className="card scene" key={sc}>
-                  <div className="row"><span className="sid">{sc}</span>{PENDING.has(sc) && <span className="pill amber">Pending verification</span>}</div>
+                  <div className="row"><span className="sid">{sc}</span>{PENDING.has(sc) && <span className="pill amber">{tr('campus.pendingVerification')}</span>}</div>
                   <div className="small muted" style={{ margin: '4px 0 6px' }}>{SCENE_NAMES[sc]}{e.zones.size ? ` · ${[...e.zones].join(', ')}` : ''}</div>
                   {!PENDING.has(sc) && e.species.length ? (
                     <div className="chips">{e.species.map((d) => <Link key={d.species.taxon_id} className="pill green" to={`/species/${encodeURIComponent(d.species.taxon_id)}`}>{d.species.zh_label}</Link>)}</div>
-                  ) : <div className="small muted">{PENDING.has(sc) ? 'Plants not yet assigned.' : 'No trees mapped yet.'}</div>}
+                  ) : <div className="small muted">{PENDING.has(sc) ? tr('campus.plantsNotYetAssigned') : tr('campus.noTreesMappedYet')}</div>}
                 </div>
               ))}
             </div>
           </Section>
 
-          <Section title="Virtual tour">
+          <Section title={tr('campus.virtualTour')}>
             <div className="card row">
-              {ISTAGING ? <a className="btn primary" href={ISTAGING} target="_blank" rel="noreferrer">Open the iStaging tour</a> : <span className="pill amber">Coming soon</span>}
-              <span className="small muted">Hotspot links use the stable address <span className="mono">/species/&lt;TaiCOL taxon ID&gt;</span>, e.g. <Link to="/species/t0046305">/species/t0046305</Link>.</span>
+              {ISTAGING ? <a className="btn primary" href={ISTAGING} target="_blank" rel="noreferrer">{tr('campus.openTheIStagingTour')}</a> : <span className="pill amber">{tr('campus.comingSoon')}</span>}
+              <span className="small muted">{tr('campus.hotspotLinksUseTheStableAddress')} <span className="mono">/species/&lt;{tr('campus.taxonId')}&gt;</span>{tr('campus.eG')} <Link to="/species/t0046305">/species/t0046305</Link>.</span>
             </div>
           </Section>
         </>
       )}
       <How>
-        <p>Campus species come from the NTUST General Affairs plant guide, matched to TaiCOL like every other source. Panorama scene IDs are annotated by the team; only verified scene–tree pairs are shown.</p>
+        <p>{tr('campus.campusSpeciesComeFromTheNTUST')}</p>
       </How>
     </>
   )

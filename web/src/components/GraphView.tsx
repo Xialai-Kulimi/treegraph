@@ -1,3 +1,4 @@
+import { useT } from '../i18n'
 import { useEffect, useRef } from 'react'
 import cytoscape from 'cytoscape'
 import { useNavigate } from 'react-router-dom'
@@ -13,12 +14,34 @@ export const TYPE_COLORS: Record<string, string> = {
 const TAXON_TYPES = new Set(['Taxon', 'Species'])
 
 export function Legend({ types }: { types?: string[] }) {
+  const tr = useT()
+  const labels: Record<string, string> = {
+    Taxon: tr('legend.Taxon'),
+    Species: tr('legend.Species'),
+    Family: tr('legend.Family'),
+    Genus: tr('legend.Genus'),
+    Order: tr('legend.Order'),
+    Place: tr('legend.Place'),
+    District: tr('legend.District'),
+    City: tr('legend.City'),
+    Campus: tr('legend.Campus'),
+    CampusZone: tr('legend.CampusZone'),
+    Trait: tr('legend.Trait'),
+    Month: tr('legend.Month'),
+    Use: tr('legend.Use'),
+    OriginStatus: tr('legend.OriginStatus'),
+    Source: tr('legend.Source'),
+    DataIssue: tr('legend.DataIssue'),
+    Class: tr('legend.Class'),
+    External: tr('legend.External'),
+    Other: tr('legend.Other'),
+  }
   const shown = types ?? ['Taxon', 'Place', 'Trait', 'Source', 'DataIssue']
   return (
     <div className="graph-legend">
-      {shown.map((t) => <span key={t}><i className="dot" style={{ background: TYPE_COLORS[t] ?? '#b8b0a0' }} />{t}</span>)}
-      <span><i className="line" />asserted edge</span>
-      <span><i className="dash" />inferred edge</span>
+      {shown.map((t) => <span key={t}><i className="dot" style={{ background: TYPE_COLORS[t] ?? '#b8b0a0' }} />{labels[t] ?? t}</span>)}
+      <span><i className="line" />{tr('graphView.assertedEdge')}</span>
+      <span><i className="dash" />{tr('graphView.inferredEdge')}</span>
     </div>
   )
 }
@@ -40,6 +63,7 @@ function norm(els: GraphElements) {
 }
 
 export default function GraphView({ elements, height = 460, center, onNodeClick, layout = 'cose', edgeLabels = true, dense = false }: Props) {
+  const tr = useT()
   const ref = useRef<HTMLDivElement>(null)
   const navigate = useNavigate()
   const clickRef = useRef(onNodeClick)
@@ -57,7 +81,7 @@ export default function GraphView({ elements, height = 460, center, onNodeClick,
       style: [
         { selector: 'node', style: {
           'background-color': (n: cytoscape.NodeSingular) => TYPE_COLORS[n.data('type')] ?? '#b8b0a0',
-          label: 'data(label)', 'font-family': 'Inter Variable, PingFang TC, sans-serif', 'font-size': dense ? 13 : 11, color: '#1d2b22',
+          label: 'data(label)', 'font-family': getComputedStyle(ref.current).fontFamily, 'font-size': dense ? 13 : 11, color: '#1d2b22',
           'text-valign': 'bottom', 'text-margin-y': 4, 'text-wrap': 'ellipsis', 'text-max-width': '110px',
           'text-background-color': '#fdfcf8', 'text-background-opacity': 0.8, 'text-background-padding': '1px',
           width: 16, height: 16, 'border-width': 1, 'border-color': '#fdfcf8',
@@ -88,12 +112,12 @@ export default function GraphView({ elements, height = 460, center, onNodeClick,
       if (tid && TAXON_TYPES.has(d.type)) navigate(`/species/${encodeURIComponent(tid)}`)
     })
     return () => cy.destroy()
-  }, [elements, center, layout, edgeLabels, dense, navigate])
+  }, [elements, center, layout, edgeLabels, dense, navigate, tr])
 
   const empty = !(elements.nodes?.length)
   return (
     <div className="graph-box" style={{ height }}>
-      {empty ? <div className="nodata" style={{ margin: 16 }}>No graph data</div> : <div ref={ref} style={{ width: '100%', height: '100%' }} data-testid="graph" />}
+      {empty ? <div className="nodata" style={{ margin: 16 }}>{tr('graphView.noGraphData')}</div> : <div ref={ref} style={{ width: '100%', height: '100%' }} data-testid="graph" />}
     </div>
   )
 }

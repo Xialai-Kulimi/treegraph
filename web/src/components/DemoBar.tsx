@@ -1,8 +1,10 @@
+import { useT } from '../i18n'
 import { useEffect, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { DEMO_STEPS, RUBRIC, demoIndexFor } from '../demo'
 
 export default function DemoBar({ onExit }: { onExit: () => void }) {
+  const tr = useT()
   const loc = useLocation()
   const navigate = useNavigate()
   const [showNote, setShowNote] = useState(true)
@@ -30,24 +32,24 @@ export default function DemoBar({ onExit }: { onExit: () => void }) {
 
   const step = idx >= 0 ? DEMO_STEPS[idx] : null
   return (
-    <div className="demo-bar" role="region" aria-label="Demo controls" data-testid="demo-bar">
-      <button className="btn small" onClick={() => go(idx - 1)} disabled={idx <= 0}>Prev</button>
-      <span className="step" data-testid="demo-step">{idx >= 0 ? `Step ${idx + 1} / ${total}` : `Off route / ${total}`}</span>
+    <div className="demo-bar" role="region" aria-label={tr('demoBar.demoControls')} data-testid="demo-bar">
+      <button className="btn small" onClick={() => go(idx - 1)} disabled={idx <= 0}>{tr('demoBar.prev')}</button>
+      <span className="step" data-testid="demo-step">{idx >= 0 ? tr('demoBar.step', { step: idx + 1, total: total }) : tr('demoBar.offRoute', { total: total })}</span>
       <div className="demo-dots" aria-hidden="true">
         {DEMO_STEPS.map((_, i) => <i key={i} className={i === idx ? 'on' : i < idx ? 'done' : ''} />)}
       </div>
       <div className="note" data-testid="demo-note">
         {showNote && step && (
           <>
-            <span className="badge-list">{RUBRIC[step.page].map((r) => (/^\d/.test(r) ? `Rubric ${r}` : `Bonus ${r}`)).join('  ')}</span>
-            {step.note}
+            <span className="badge-list">{RUBRIC[step.page].map((r) => (/^\d/.test(r) ? tr('demoBar.rubric', { id: r }) : tr('demoBar.bonus', { id: r }))).join('  ')}</span>
+            {tr(step.note)}
           </>
         )}
-        {showNote && !step && <span>This page is outside the demo route. Press Next to return to step 1.</span>}
+        {showNote && !step && <span>{tr('demoBar.thisPageIsOutsideTheDemo')}</span>}
       </div>
-      <span className="hint">← → to move, H hides notes</span>
-      <button className="btn small primary" onClick={() => go(idx < 0 ? 0 : idx + 1)} disabled={idx === total - 1}>Next</button>
-      <button className="btn small" onClick={onExit} aria-label="Exit demo mode">Exit</button>
+      <span className="hint">{tr('demoBar.toMoveHHidesNotes')}</span>
+      <button className="btn small primary" onClick={() => go(idx < 0 ? 0 : idx + 1)} disabled={idx === total - 1}>{tr('demoBar.next')}</button>
+      <button className="btn small" onClick={onExit} aria-label={tr('demoBar.exitDemoMode')}>{tr('demoBar.exit')}</button>
     </div>
   )
 }

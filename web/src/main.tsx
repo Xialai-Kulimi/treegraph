@@ -6,12 +6,13 @@ import '@fontsource-variable/fraunces/opsz-italic.css'
 import '@fontsource-variable/inter'
 import '@fontsource-variable/jetbrains-mono'
 import './index.css'
+import { LangProvider } from './i18n'
 import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <BrowserRouter>
-      <App />
+      <LangProvider><App /></LangProvider>
     </BrowserRouter>
   </StrictMode>,
 )

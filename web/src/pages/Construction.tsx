@@ -1,10 +1,9 @@
+import { useT } from '../i18n'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { api, type ExtractionDetail } from '../api'
 import { useAsync, Load, fmt, Section, How, NoData, Stat, Loading, ErrorBox } from '../components/common'
 import PageHeader, { N } from '../components/PageHeader'
 import { Pipeline } from './Overview'
-
-const SRC: Record<string, string> = { wiki: 'Chinese Wikipedia (CC BY-SA)', forestry: 'Forestry Agency native-tree platform (short excerpt)' }
 
 function highlight(text: string, accepted: string[], rejected: string[]): ReactNode[] {
   const spans: { s: number; e: number; rej: boolean }[] = []
@@ -30,6 +29,8 @@ function highlight(text: string, accepted: string[], rejected: string[]): ReactN
 }
 
 function Detail({ d }: { d: ExtractionDetail }) {
+  const tr = useT()
+  const SRC: Record<string, string> = { wiki: tr('construction.chineseWikipediaCCBYSA'), forestry: tr('construction.forestryAgencyNativeTreePlatformShort') }
   const acc = d.accepted ?? []
   const rej = d.rejected ?? []
   return (
@@ -39,23 +40,23 @@ function Detail({ d }: { d: ExtractionDetail }) {
           {(d.sources ?? []).length ? (d.sources ?? []).map((s) => (
             <div className="card" key={s.source_id}>
               <div className="row" style={{ marginBottom: 8 }}>
-                <div className="card-title" style={{ margin: 0 }}>Source text</div>
+                <div className="card-title" style={{ margin: 0 }}>{tr('construction.sourceText')}</div>
                 <span className="pill">{SRC[s.source_id] ?? s.source_id}</span>
               </div>
               <div className="source-text" data-testid="source-text">
                 {highlight(s.text, acc.filter((f) => !f.source_id || f.source_id === s.source_id).map((f) => f.evidence ?? ''), rej.filter((r) => !r.fact.source_id || r.fact.source_id === s.source_id).map((r) => r.fact.evidence ?? ''))}
               </div>
-              <div className="row small muted" style={{ marginTop: 10 }}><mark>accepted evidence</mark><mark className="rej">rejected evidence</mark></div>
+              <div className="row small muted" style={{ marginTop: 10 }}><mark>{tr('construction.acceptedEvidence')}</mark><mark className="rej">{tr('construction.rejectedEvidence')}</mark></div>
             </div>
-          )) : <NoData>No source text for this species</NoData>}
+          )) : <NoData>{tr('construction.noSourceTextForThisSpecies')}</NoData>}
         </div>
         <div className="stack">
           <div className="card">
-            <div className="card-title">Accepted facts ({acc.length})</div>
+            <div className="card-title">{tr('construction.acceptedFacts', { count: acc.length })}</div>
             {acc.length ? (
               <div className="table-wrap" style={{ border: 0 }}>
                 <table className="t">
-                  <thead><tr><th>Property</th><th>Value</th><th>Evidence</th></tr></thead>
+                  <thead><tr><th>{tr('construction.property')}</th><th>{tr('construction.value')}</th><th>{tr('construction.evidence')}</th></tr></thead>
                   <tbody>
                     {acc.map((f, i) => (
                       <tr key={i}>
@@ -67,10 +68,10 @@ function Detail({ d }: { d: ExtractionDetail }) {
                   </tbody>
                 </table>
               </div>
-            ) : <NoData>No facts accepted</NoData>}
+            ) : <NoData>{tr('construction.noFactsAccepted')}</NoData>}
           </div>
           <div className="card" style={{ borderLeft: '3px solid var(--brick)' }}>
-            <div className="card-title">Rejected by the ontology ({rej.length})</div>
+            <div className="card-title">{tr('construction.rejectedByTheOntology', { count: rej.length })}</div>
             {rej.length ? (
               <ul className="triples">
                 {rej.map((r, i) => (
@@ -81,7 +82,7 @@ function Detail({ d }: { d: ExtractionDetail }) {
                   </li>
                 ))}
               </ul>
-            ) : <NoData>Nothing rejected for this species</NoData>}
+            ) : <NoData>{tr('construction.nothingRejectedForThisSpecies')}</NoData>}
           </div>
         </div>
       </div>
@@ -90,6 +91,7 @@ function Detail({ d }: { d: ExtractionDetail }) {
 }
 
 export default function Construction() {
+  const tr = useT()
   const list = useAsync(() => api.extractionList(), [])
   const stats = useAsync(() => api.stats(), [])
   const species = useMemo(() => [...(list.data?.species ?? [])].sort((a, b) => (b.accepted ?? 0) + (b.rejected ?? 0) - (a.accepted ?? 0) - (a.rejected ?? 0)), [list.data])
@@ -106,34 +108,34 @@ export default function Construction() {
     <>
       <PageHeader
         page="construction"
-        lede={list.data ? <>The LLM proposed <N>{fmt(totals.acc + totals.rej)}</N> facts for <N>{fmt(species.length)}</N> species; the ontology kept <N>{fmt(totals.acc)}</N> and rejected <N>{fmt(totals.rej)}</N>.</> : <>The LLM may only write facts the ontology allows, each with the sentence it came from.</>}
-        intro="For each species the model reads the Wikipedia and forestry text. The prompt lists only the properties and values the ontology defines, and every fact must quote the sentence it came from. Facts with a value outside the ontology, or a quote that is not in the text, are rejected with a reason."
+        lede={list.data ? <>{tr.rich('construction.hero', { proposed: <N>{fmt(totals.acc + totals.rej)}</N>, species: <N>{fmt(species.length)}</N>, accepted: <N>{fmt(totals.acc)}</N>, rejected: <N>{fmt(totals.rej)}</N> })}</> : <>{tr('construction.theLLMMayOnlyWriteFacts')}</>}
+        intro={tr('construction.intro')}
       />
-      <Section title="Where extraction sits in the pipeline">
+      <Section title={tr('construction.whereExtractionSitsInThePipeline')}>
         <div className="card"><Pipeline /></div>
       </Section>
 
       <Section
-        title="Extraction, one species at a time"
-        sub="Highlighted sentences are the evidence for each accepted fact."
+        title={tr('construction.extractionOneSpeciesAtATime')}
+        sub={tr('construction.highlightedSentencesAreTheEvidenceFor')}
         right={species.length > 0 && (
-          <select className="field" value={sel} onChange={(e) => setSel(e.target.value)} aria-label="Choose species" data-testid="species-picker">
-            {species.map((s) => <option key={s.taxon_id} value={s.taxon_id}>{s.zh_label ?? s.taxon_id} — {s.accepted ?? 0} kept, {s.rejected ?? 0} rejected</option>)}
+          <select className="field" value={sel} onChange={(e) => setSel(e.target.value)} aria-label={tr('construction.chooseSpecies')} data-testid="species-picker">
+            {species.map((s) => <option key={s.taxon_id} value={s.taxon_id}>{s.zh_label ?? s.taxon_id} — {s.accepted ?? 0} {tr('construction.kept')} {s.rejected ?? 0} {tr('construction.rejected')}</option>)}
           </select>
         )}
       >
-        <Load state={list} what="extractions">
-          {() => (detail.loading ? <Loading what="Loading extraction" /> : detail.error ? <ErrorBox error={detail.error} what="this extraction" /> : detail.data ? <Detail d={detail.data} /> : <NoData>Choose a species</NoData>)}
+        <Load state={list} what={tr('construction.extractions')}>
+          {() => (detail.loading ? <Loading what={tr('construction.loadingExtraction')} /> : detail.error ? <ErrorBox error={detail.error} what={tr('construction.thisExtraction')} /> : detail.data ? <Detail d={detail.data} /> : <NoData>{tr('construction.chooseASpecies')}</NoData>)}
         </Load>
       </Section>
 
-      <Section title="Knowledge graph size" sub="Counted from the RDF store after loading and reasoning.">
+      <Section title={tr('construction.knowledgeGraphSize')} sub={tr('construction.countedFromTheRDFStoreAfter')}>
         {kgNums.length ? (
           <div className="stats">{kgNums.map(([k, v]) => <Stat key={k} value={fmt(v)} label={k.replace(/_/g, ' ')} tone={/infer/.test(k) ? 'amber' : undefined} />)}</div>
-        ) : stats.loading ? <Loading /> : <NoData>No graph statistics yet</NoData>}
+        ) : stats.loading ? <Loading /> : <NoData>{tr('construction.noGraphStatisticsYet')}</NoData>}
       </Section>
       <How>
-        <p>Allowed predicates are <code>hasLeafType</code>, <code>hasLeafArrangement</code>, <code>hasFlowerColor</code>, <code>hasFruitType</code>, <code>hasLeafHabit</code>, <code>floweringIn</code>, <code>fruitingIn</code> and <code>hasUse</code>, with values taken from the ontology’s enumerations, so “leaves alternate” must become <code>tg:Alternate</code>. A validator then checks the value against the enumeration and that the evidence is a verbatim substring of the source; failures are kept with their reason instead of being silently dropped.</p>
+        <p>{tr.rich('construction.how', { leafType: <code>hasLeafType</code>, arrangement: <code>hasLeafArrangement</code>, flowerColor: <code>hasFlowerColor</code>, fruitType: <code>hasFruitType</code>, habit: <code>hasLeafHabit</code>, flowering: <code>floweringIn</code>, fruiting: <code>fruitingIn</code>, use: <code>hasUse</code>, example: <code>tg:Alternate</code> })}</p>
       </How>
     </>
   )

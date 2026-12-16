@@ -41,6 +41,10 @@ ASK_TIMEOUT, SPARQL_TIMEOUT, SPARQL_ROWS = 15.0, 5.0, 500
 MODEL_DOWN = (llm.LLMUnavailable, cf.TimeoutError, httpx.HTTPError)
 
 
+
+SOURCE_ZH = {"taipei": "臺北市行道樹清冊", "newtaipei": "新北市行道樹清冊", "forestry": "林業署原生樹種",
+             "campus": "台科大校園植物"}
+
 class AskBody(BaseModel):
     question: str = ""
     mode: str = "graphrag"
@@ -326,7 +330,12 @@ class Server:
                                  f"{a['name']} ({a['taxon_id']}). The {with_sci['source']} record also gives the "
                                  f"scientific name {with_sci.get('raw_sci') or '?'}, which TaiCOL resolves to "
                                  f"{b['name']} ({b['taxon_id']}). Resolving by scientific name first keeps the two "
-                                 f"taxa apart.")))
+                                 f"taxa apart."),
+                    title_zh=f"{with_sci['raw_name']}：同一個中文名，兩個分類群",
+                    explanation_zh=(f"只用中文名「{zh_only['raw_name']}」比對（{SOURCE_ZH.get(zh_only['source'], zh_only['source'])}），"
+                                    f"會得到 {a['name']}（{a['taxon_id']}）。{SOURCE_ZH.get(with_sci['source'], with_sci['source'])}"
+                                    f"的紀錄另外附了學名 {with_sci.get('raw_sci') or '?'}，TaiCOL 把它對到 {b['name']}（{b['taxon_id']}）。"
+                                    f"先比對學名，才能把這兩個分類群分開。")))
             featured.sort(key=lambda f: (not f["title"].startswith("麵包樹"), f["title"]))
             return featured[:6]
         return self.files.derived("featured", build)
