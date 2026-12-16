@@ -126,12 +126,16 @@ export function taxonFromIri(id: string | undefined | null): string | null {
   return m ? decodeURIComponent(m[1]) : null
 }
 
+const ORIGIN_KEYS: Record<string, 'origin.native' | 'origin.naturalized' | 'origin.invasive' | 'origin.cultured'> = {
+  native: 'origin.native', naturalized: 'origin.naturalized', invasive: 'origin.invasive', cultured: 'origin.cultured',
+}
+
 export function OriginPill({ alien, endemic }: { alien?: string; endemic?: boolean }) {
   const tr = useT()
   return (
     <>
       {endemic && <span className="pill green">{tr('common.endemicToTaiwan')}</span>}
-      {alien && <span className={`pill ${alien === 'native' ? 'green' : alien === 'invasive' ? 'brick' : 'slate'}`}>{alien[0].toUpperCase() + alien.slice(1)}</span>}
+      {alien && <span className={`pill ${alien === 'native' ? 'green' : alien === 'invasive' ? 'brick' : 'slate'}`}>{ORIGIN_KEYS[alien] ? tr(ORIGIN_KEYS[alien]) : alien[0].toUpperCase() + alien.slice(1)}</span>}
     </>
   )
 }

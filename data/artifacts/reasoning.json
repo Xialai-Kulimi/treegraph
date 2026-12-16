@@ -1,33 +1,33 @@
 {
-  "new_triples": 130529,
+  "new_triples": 130493,
   "examples": [
     {
       "rule_id": "Transitivity",
       "premises": [
-        "忠孝東路四段 隸屬地點 大安區",
-        "大安區 隸屬地點 臺北市"
+        "中央路 隸屬地點 蘆洲區",
+        "蘆洲區 隸屬地點 新北市"
       ],
-      "conclusion": "忠孝東路四段 隸屬地點 臺北市",
+      "conclusion": "中央路 隸屬地點 新北市",
       "kind": "observed"
     },
     {
       "rule_id": "Transitivity",
       "premises": [
-        "通河東街一段 隸屬地點 士林區",
-        "士林區 隸屬地點 臺北市",
-        "臺北市 隸屬地點 臺灣"
+        "樹林區 隸屬地點 新北市",
+        "新北市 隸屬地點 臺灣"
       ],
-      "conclusion": "通河東街一段 隸屬地點 臺灣",
+      "conclusion": "樹林區 隸屬地點 臺灣",
       "kind": "observed"
     },
     {
       "rule_id": "Transitivity",
       "premises": [
-        "松河街 隸屬地點 南港區",
-        "南港區 隸屬地點 臺北市",
+        "圖書館右側 隸屬地點 國立臺灣科技大學",
+        "國立臺灣科技大學 隸屬地點 大安區",
+        "大安區 隸屬地點 臺北市",
         "臺北市 隸屬地點 臺灣"
       ],
-      "conclusion": "松河街 隸屬地點 臺灣",
+      "conclusion": "圖書館右側 隸屬地點 臺灣",
       "kind": "observed"
     },
     {

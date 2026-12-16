@@ -116,7 +116,7 @@ export default {
   "campus.campusSpeciesComeFromTheNTUST": "Campus species come from the NTUST General Affairs plant guide, matched to TaiCOL like every other source. Panorama scene IDs are annotated by the team; only verified scene–tree pairs are shown.",
   "campus.comingSoon": "Coming soon",
   "campus.eG": ", e.g.",
-  "campus.eight360ScenesS03S05Stay": "Eight 360° scenes; S03–S05 stay empty until the team verifies which trees they show.",
+  "campus.eight360ScenesS03S05Stay": "Eight 360° scenes; trees identified by the team in each panorama.",
   "campus.fourBigTreesOnTheLawn": "館院草地四顆大樹 Four big trees on the lawn",
   "campus.hero": "The NTUST campus guide documents {count} species; each panorama hotspot in the virtual tour opens its species page.",
   "campus.hotspotLinksUseTheStableAddress": "Hotspot links use the stable address",
@@ -691,5 +691,9 @@ export default {
   "tripleList.inferred": "inferred",
   "tripleList.inferredByReasoner": "inferred by reasoner",
   "tripleList.noTriples": "No triples",
-  "tripleList.source": "source: {name}"
+  "tripleList.source": "source: {name}",
+  "origin.native": "Native",
+  "origin.naturalized": "Naturalized",
+  "origin.invasive": "Invasive",
+  "origin.cultured": "Cultivated",
 }

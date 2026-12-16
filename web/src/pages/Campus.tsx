@@ -7,7 +7,7 @@ import PageHeader, { N } from '../components/PageHeader'
 
 const ISTAGING = (import.meta.env.VITE_ISTAGING_URL as string | undefined) ?? ''
 const SCENES = ['S01', 'S02', 'S03', 'S04', 'S05', 'S06', 'S07', 'S08']
-const PENDING = new Set(['S03', 'S04', 'S05'])
+const PENDING = new Set<string>()  // every scene is annotated (team annotations, 2026-12-16)
 
 export default function Campus() {
   const tr = useT()

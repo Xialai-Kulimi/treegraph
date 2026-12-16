@@ -19,8 +19,9 @@ def load_campus_plants(raw=RAW) -> list[dict]:
     with path.open(encoding="utf-8-sig", newline="") as stream:
         rows = [{key: row[col].strip() for key, col in fields.items()} for row in csv.DictReader(stream)]
     for row in rows:
-        for field in ("aliases", "planting_sites"):
-            row[field] = [s.strip() for s in re.split("[，、,]", row[field]) if s.strip()]
+        row["aliases"] = [s.strip() for s in re.split("[，、,]", row["aliases"]) if s.strip()]
+        # Sites are separated by full-width commas; 、 joins parts of one site ("大草坪東、西側").
+        row["planting_sites"] = [s.strip() for s in re.split("[，,]", row["planting_sites"]) if s.strip()]
     return rows
 
 

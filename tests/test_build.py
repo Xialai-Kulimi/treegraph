@@ -98,3 +98,10 @@ def test_scene_annotations_link_trees_by_scientific_name(tmp_path, raw):
     assert depicted == {node("campus-tree", "t0104511", "大門口水池邊")}  # by scientific name, not 麵包樹 t0040269
     assert (node("campus-tree", "t0104511", "大門口水池邊"), TG.ofSpecies, node("species", "t0104511")) in g
     assert len(set(g.subjects(RDF.type, TG.Scene))) == 2
+
+
+def test_site_key_merges_wording_variants():
+    from treegraph.build import _site_key
+    assert _site_key("大草坪東、西兩側") == _site_key("大草坪東、西側")
+    assert _site_key("工程一館連大草坪的風雨走廊邊") == _site_key("工程一館連大草坪之風雨走廊邊")
+    assert _site_key("大草坪南側") != _site_key("大草坪北側")

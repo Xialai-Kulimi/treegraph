@@ -116,7 +116,7 @@ export default {
   "campus.campusSpeciesComeFromTheNTUST": "校園物種取自台科大總務處校園植物導覽，並比照其他來源對齊至 TaiCOL。環景場景編號由團隊人工標註，僅呈現已確認的場景與樹木對應。",
   "campus.comingSoon": "即將推出",
   "campus.eG": "，例如",
-  "campus.eight360ScenesS03S05Stay": "共八個 360° 場景；S03–S05 待團隊實地確認樹種後補上。",
+  "campus.eight360ScenesS03S05Stay": "共八個 360° 場景，樹木由團隊在全景圖中逐一標註。",
   "campus.fourBigTreesOnTheLawn": "館院草地四顆大樹",
   "campus.hero": "台科大校園植物導覽收錄 {count} 種植物；虛擬導覽中的每個環景熱點都會連至對應的物種頁面。",
   "campus.hotspotLinksUseTheStableAddress": "熱點連結使用固定網址",
@@ -691,5 +691,9 @@ export default {
   "tripleList.inferred": "推論",
   "tripleList.inferredByReasoner": "由推理器推論",
   "tripleList.noTriples": "無三元組",
-  "tripleList.source": "來源：{name}"
+  "tripleList.source": "來源：{name}",
+  "origin.native": "原生",
+  "origin.naturalized": "歸化",
+  "origin.invasive": "入侵",
+  "origin.cultured": "栽培",
 }

@@ -11,7 +11,7 @@ const routes = [['P00-overview', '/'], ['P01-sources', '/sources'], ['P02-eda', 
 const b = await chromium.launch();
 const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 for (const [name, r] of routes) {
-  await p.goto(base + r, { waitUntil: 'networkidle' });
+  await p.goto(base + r + (process.argv[4] ? (r.includes('?') ? '&' : '?') + 'lang=' + process.argv[4] : ''), { waitUntil: 'networkidle' });
   await p.waitForTimeout(2500);
   await p.screenshot({ path: `${out}/${name}.png`, fullPage: true });
   console.log('shot', name);

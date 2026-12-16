@@ -30,6 +30,11 @@ def _sci_key(name):
     return " ".join(words[:2])
 
 
+def _site_key(site):
+    """'大草坪東、西兩側' and '大草坪東、西側' are one place; so are '…之風雨走廊邊' and '…的風雨走廊邊'."""
+    return re.sub(r"[之的、，,。\s兩]", "", site or "")
+
+
 def source(name):
     return node("source", name)
 
@@ -248,10 +253,12 @@ def _inventory(g, merges, raw, stats, rows_for_scenes=()):
                  [(TG.individualCount, Literal(count))])
 
     campus = place("Campus", ("ntust",), "國立臺灣科技大學", district("臺北市", "大安區"))
+    sites = {}
     for row in load_campus_plants(raw):
         taxon = campus_ids.get((normalize_zh(row["title"]), row["scientific_name"]))
         if taxon:
             for site in row["planting_sites"]:
+                sites.setdefault(_site_key(site), site)
                 zone = place("CampusZone", (site,), site, campus)
                 tree = node("campus-tree", taxon.rsplit("/", 1)[1], site)
                 organism(tree, TG.CampusTree, taxon, zone, source("campus"))
@@ -273,6 +280,7 @@ def _inventory(g, merges, raw, stats, rows_for_scenes=()):
         g.add((scene, RDFS.label, Literal(f"{ann['scene_id']} {ann['scene_name']}", lang="zh-Hant")))
         g.add((scene, TG.source, source("panorama")))
         site = ann["location"] or ann["scene_name"]
+        site = sites.get(_site_key(site), site)  # the team's wording → the official site name
         zone = place("CampusZone", (site,), site, campus)
         tree = node("campus-tree", tid, site)
         organism(tree, TG.CampusTree, node("species", tid), zone, source("campus"))
