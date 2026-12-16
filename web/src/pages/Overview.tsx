@@ -44,7 +44,7 @@ export default function Overview() {
     { v: v(c.species), t: tr('overview.oneSpeciesListFromFourSources'), d: tr('overview.sourceSummary', { sources: v(c.sources) }), to: '/entity-resolution' },
     { v: v(c.classes), t: tr('overview.anOWLOntologyWithDesignReasons'), d: tr('overview.ontologySummary', { classes: v(c.classes), objectProperties: v(c.object_properties), dataProperties: v(c.data_properties), rules: v(c.rules) }), to: '/ontology' },
     { v: v(c.triples), t: tr('overview.aReasonedKnowledgeGraph'), d: tr('overview.tripleSummary', { triples: v(c.triples), inferred: v(c.inferred_triples) }), to: '/reasoning' },
-    { v: c.graphrag_correct == null ? '—' : `${c.graphrag_correct}/${c.questions ?? '?'}`, t: tr('overview.graphragAgainstPlainRAG'), d: c.rag_correct == null ? tr('overview.sameCorpusSameModelFiveQuestions') : tr('overview.retrievalResults', { graphCorrect: c.graphrag_correct, questions: c.questions, ragCorrect: c.rag_correct }), to: '/comparison' },
+    { v: c.graphrag_correct == null ? '—' : `${c.graphrag_correct}/${c.graded ?? '?'}`, t: tr('overview.graphragAgainstPlainRAG'), d: c.rag_correct == null ? tr('overview.sameCorpusSameModelFiveQuestions') : tr('overview.retrievalResults', { graphCorrect: c.graphrag_correct, questions: c.graded, ragCorrect: c.rag_correct }), to: '/comparison' },
     { v: v(c.issues), t: tr('overview.discoveriesInTheDataItself'), d: tr('overview.discoverySummary', { issues: v(c.issues), communities: v(c.communities), groups: v(c.cross_family_groups) }), to: '/discoveries' },
   ]
 

@@ -26,7 +26,7 @@ export interface Contributions {
   species?: number; street_trees?: number; street_tree_groups?: number; sources?: number
   classes?: number; object_properties?: number; data_properties?: number; rules?: number
   triples?: number; inferred_triples?: number; issues?: number; communities?: number
-  cross_family_groups?: number; rag_correct?: number | null; graphrag_correct?: number | null; questions?: number
+  cross_family_groups?: number; rag_correct?: number | null; graphrag_correct?: number | null; questions?: number; graded?: number
 }
 export interface StatsResponse { kg?: Record<string, unknown>; contributions?: Contributions }
 

@@ -12,19 +12,20 @@ export default function Comparison() {
   const s = useAsync(() => api.comparison(), [])
   const sum = s.data?.summary ?? {}
   const n = s.data?.questions?.length ?? 0
+  const graded = s.data?.questions?.filter(q => q.graphrag?.correct != null).length ?? 0
   return (
     <>
       <PageHeader
         page="comparison"
-        lede={sum.graphrag_correct != null ? <>{tr.rich('comparison.hero', { questions: n, graphCorrect: <N>{sum.graphrag_correct}</N>, ragCorrect: <N>{sum.rag_correct ?? '—'}</N>, graphFaithfulness: <N>{f2(sum.graphrag_faithfulness)}</N>, ragFaithfulness: <N>{f2(sum.rag_faithfulness)}</N> })}</> : <>{tr('comparison.fiveQuestionsTwoRetrieversOneModel')}</>}
+        lede={sum.graphrag_correct != null ? <>{tr.rich('comparison.hero', { questions: n, graded, graphCorrect: <N>{sum.graphrag_correct}</N>, ragCorrect: <N>{sum.rag_correct ?? '—'}</N>, graphFaithfulness: <N>{f2(sum.graphrag_faithfulness)}</N>, ragFaithfulness: <N>{f2(sum.rag_faithfulness)}</N> })}</> : <>{tr('comparison.fiveQuestionsTwoRetrieversOneModel')}</>}
         intro={tr('comparison.intro')}
       />
       <Load state={s} what={tr('comparison.theComparison')}>
         {(d) => (
           <>
             <div className="stats" style={{ marginBottom: 32 }}>
-              <Stat value={sum.graphrag_correct != null ? `${sum.graphrag_correct}/${n}` : '—'} label={tr('comparison.graphragCorrect')} />
-              <Stat value={sum.rag_correct != null ? `${sum.rag_correct}/${n}` : '—'} label={tr('comparison.plainRAGCorrect')} />
+              <Stat value={sum.graphrag_correct != null ? `${sum.graphrag_correct}/${graded}` : '—'} label={tr('comparison.graphragCorrect')} />
+              <Stat value={sum.rag_correct != null ? `${sum.rag_correct}/${graded}` : '—'} label={tr('comparison.plainRAGCorrect')} />
               <Stat value={typeof sum.graphrag_faithfulness === 'number' ? pct(sum.graphrag_faithfulness) : '—'} label={tr('comparison.graphragFaithfulness')} />
               <Stat value={typeof sum.rag_faithfulness === 'number' ? pct(sum.rag_faithfulness) : '—'} label={tr('comparison.plainRAGFaithfulness')} />
             </div>

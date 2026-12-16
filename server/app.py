@@ -301,6 +301,7 @@ class Server:
             rag_correct=summary.get("rag_correct"),
             graphrag_correct=summary.get("graphrag_correct"),
             questions=len(comparison.get("questions", [])),
+            graded=sum(1 for q in comparison.get("questions", []) if (q.get("graphrag") or {}).get("correct") is not None),
         )
 
     def featured_merges(self) -> list[dict]:
