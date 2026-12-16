@@ -1,3 +1,4 @@
+import httpx
 """Resolve each source identification before merging records by TaiCOL ID."""
 import re
 from typing import TypedDict
@@ -112,10 +113,10 @@ def _wiki_scientific_name(get, zh):
                     if p.get("pageprops", {}).get("wikibase_item")), None)
         if not qid:
             return None
-        ent = get(WIKIDATA_API, {"action": "wbgetentities", "ids": qid, "props": "claims", "format": "json"})
+        ent = get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json", {})
         claims = ent["entities"][qid].get("claims", {}).get("P225", [])
         return claims[0]["mainsnak"]["datavalue"]["value"] if claims else None
-    except (KeyError, IndexError, StopIteration, ValueError):
+    except (KeyError, IndexError, StopIteration, ValueError, httpx.HTTPError):
         return None
 
 

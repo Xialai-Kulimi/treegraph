@@ -36,9 +36,14 @@ class CachedHTTP:
         path = self.cache / hashlib.sha256(str(url).encode()).hexdigest()
         if path.exists():
             return path.read_bytes()
-        self.limiter(url.host)
-        response = self.request(url, headers={"User-Agent": USER_AGENT, **(headers or {})},
-                                timeout=60, follow_redirects=True)
+        for attempt in range(5):
+            self.limiter(url.host)
+            response = self.request(url, headers={"User-Agent": USER_AGENT, **(headers or {})},
+                                    timeout=60, follow_redirects=True)
+            if response.status_code not in (429, 502, 503) or attempt == 4:
+                break
+            wait = response.headers.get("Retry-After", "")
+            self.limiter.sleep(min(float(wait) if wait.isdigit() else 5 * 2 ** attempt, 60))
         response.raise_for_status()
         write_bytes(path, response.content)
         return response.content
