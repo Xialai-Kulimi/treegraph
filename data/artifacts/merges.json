@@ -1,0 +1,5062 @@
+[
+  {
+    "raw_name": "榕樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "榕樹",
+    "method": "zh",
+    "taxon_id": "t0046305",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "茄苳",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "茄苳",
+    "method": "zh",
+    "taxon_id": "t0040381",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "茄苳",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "茄苳",
+    "method": "zh",
+    "taxon_id": "t0040381",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "樟樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "樟樹",
+    "method": "zh",
+    "taxon_id": "t0040594",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "樟樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "樟樹",
+    "method": "zh",
+    "taxon_id": "t0040594",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楓香",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "楓香",
+    "method": "zh",
+    "taxon_id": "t0054279",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楓香",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "楓香",
+    "method": "zh",
+    "taxon_id": "t0054279",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣欒樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣欒樹",
+    "method": "zh",
+    "taxon_id": "t0054151",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣欒樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "臺灣欒樹",
+    "method": "zh",
+    "taxon_id": "t0054151",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "白千層",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "白千層",
+    "method": "zh",
+    "taxon_id": "t0100584",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "白千層",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "白千層",
+    "method": "zh",
+    "taxon_id": "t0100584",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黑板樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黑板樹",
+    "method": "zh",
+    "taxon_id": "t0060916",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黑板樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黑板樹",
+    "method": "zh",
+    "taxon_id": "t0060916",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "小葉欖仁",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "小葉欖仁",
+    "method": "zh",
+    "taxon_id": "t0055571",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "小葉欖仁",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "小葉欖仁",
+    "method": "zh",
+    "taxon_id": "t0055571",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大花紫薇",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大花紫薇",
+    "method": "zh",
+    "taxon_id": "t0054161",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大花紫薇",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "大花紫薇",
+    "method": "zh",
+    "taxon_id": "t0054161",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "水黃皮",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "水黃皮",
+    "method": "zh",
+    "taxon_id": "t0058550",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "水黃皮",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "水黃皮",
+    "method": "zh",
+    "taxon_id": "t0058550",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "苦楝",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "苦楝",
+    "method": "zh",
+    "taxon_id": "t0054428",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "苦楝",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "苦楝",
+    "method": "zh",
+    "taxon_id": "t0054428",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "光蠟樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "光蠟樹",
+    "method": "zh",
+    "taxon_id": "t0053733",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "光蠟樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "光蠟樹",
+    "method": "zh",
+    "taxon_id": "t0053733",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大王椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大王椰子",
+    "method": "zh",
+    "taxon_id": "t0055129",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大王椰子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "大王椰子",
+    "method": "zh",
+    "taxon_id": "t0055129",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "木棉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "木棉",
+    "method": "zh",
+    "taxon_id": "t0040407",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "木棉",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "木棉",
+    "method": "zh",
+    "taxon_id": "t0040407",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "菩提樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "菩提樹",
+    "method": "zh",
+    "taxon_id": "t0053692",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "菩提樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "菩提樹",
+    "method": "zh",
+    "taxon_id": "t0053692",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "山櫻花",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "山櫻花",
+    "method": "zh",
+    "taxon_id": "t0054969",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "山櫻花",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "山櫻花",
+    "method": "zh",
+    "taxon_id": "t0054969",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紫薇",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "紫薇",
+    "method": "zh",
+    "taxon_id": "t0054162",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紫薇",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "紫薇",
+    "method": "zh",
+    "taxon_id": "t0054162",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "盾柱木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "盾柱木",
+    "method": "zh",
+    "taxon_id": "t0058713",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "盾柱木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "盾柱木",
+    "method": "zh",
+    "taxon_id": "t0058713",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "烏桕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "烏桕",
+    "method": "zh",
+    "taxon_id": "t0055641",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "阿勃勒",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "阿勃勒",
+    "method": "zh",
+    "taxon_id": "t0073060",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "阿勃勒",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "阿勃勒",
+    "method": "zh",
+    "taxon_id": "t0073060",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蒲葵",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蒲葵",
+    "method": "zh",
+    "taxon_id": "t0074613",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蒲葵",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "蒲葵",
+    "method": "zh",
+    "taxon_id": "t0074613",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "九芎",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "九芎",
+    "method": "zh",
+    "taxon_id": "t0054164",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "九芎",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "九芎",
+    "method": "zh",
+    "taxon_id": "t0054164",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "榔榆",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "榔榆",
+    "method": "zh",
+    "taxon_id": "t0055703",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "榔榆",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "榔榆",
+    "method": "zh",
+    "taxon_id": "t0055703",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "芒果",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "芒果",
+    "method": "zh",
+    "taxon_id": "t0054396",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "芒果",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "芒果",
+    "method": "zh",
+    "taxon_id": "t0054396",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "櫸",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "櫸",
+    "method": "zh",
+    "taxon_id": "t0049380",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "福木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "福木",
+    "method": "zh",
+    "taxon_id": "t0053763",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "福木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "福木",
+    "method": "zh",
+    "taxon_id": "t0053763",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃連木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃連木",
+    "method": "zh",
+    "taxon_id": "t0054856",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃連木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黃連木",
+    "method": "zh",
+    "taxon_id": "t0054856",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "垂榕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "垂榕",
+    "method": "zh",
+    "taxon_id": "t0046293",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "垂榕",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "垂榕",
+    "method": "zh",
+    "taxon_id": "t0046293",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蘭嶼羅漢松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蘭嶼羅漢松",
+    "method": "zh",
+    "taxon_id": "t0027059",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "印度紫檀",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "印度紫檀",
+    "method": "zh",
+    "taxon_id": "t0054990",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "印度紫檀",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "印度紫檀",
+    "method": "zh",
+    "taxon_id": "t0054990",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "洋紅風鈴木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "洋紅風鈴木",
+    "method": "zh",
+    "taxon_id": "t0069518",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "羅漢松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "羅漢松",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "羅漢松",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "羅漢松",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "黃脈刺桐",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃脈刺桐",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "黃脈刺桐",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黃脈刺桐",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "富士櫻",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "富士櫻",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "美人樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "美人樹",
+    "method": "zh",
+    "taxon_id": "t0052988",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "美人樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "美人樹",
+    "method": "zh",
+    "taxon_id": "t0052988",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "欖仁樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "欖仁樹",
+    "method": "zh",
+    "taxon_id": "t0055570",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "羅比親王海棗",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "羅比親王海棗",
+    "method": "zh",
+    "taxon_id": "t0075267",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "印度橡膠樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "印度橡膠樹",
+    "method": "zh",
+    "taxon_id": "t0053690",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "肯氏蒲桃",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "肯氏蒲桃",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "黃椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃椰子",
+    "method": "zh",
+    "taxon_id": "t0052991",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃椰子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黃椰子",
+    "method": "zh",
+    "taxon_id": "t0052991",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "杜英",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "杜英",
+    "method": "zh",
+    "taxon_id": "t0103659",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "杜英",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "杜英",
+    "method": "zh",
+    "taxon_id": "t0103659",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "火焰木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "火焰木",
+    "method": "zh",
+    "taxon_id": "t0055413",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "風鈴木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "風鈴木",
+    "method": "zh",
+    "taxon_id": "t0069516",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "風鈴木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "風鈴木",
+    "method": "zh",
+    "taxon_id": "t0069516",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "青楓",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "青楓",
+    "method": "zh",
+    "taxon_id": "t0033570",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "青楓",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "青楓",
+    "method": "zh",
+    "taxon_id": "t0033570",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "豔紫荊",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "豔紫荊",
+    "method": "zh",
+    "taxon_id": "t0040354",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "豔紫荊",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "豔紫荊",
+    "method": "zh",
+    "taxon_id": "t0040354",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鐵刀木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "鐵刀木",
+    "method": "zh",
+    "taxon_id": "t0058249",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鐵刀木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "鐵刀木",
+    "method": "zh",
+    "taxon_id": "t0058249",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "流蘇",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "流蘇",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "流蘇",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "流蘇",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "鳳凰木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "鳳凰木",
+    "method": "zh",
+    "taxon_id": "t0053309",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鳳凰木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "鳳凰木",
+    "method": "zh",
+    "taxon_id": "t0053309",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉山欖",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大葉山欖",
+    "method": "zh",
+    "taxon_id": "t0054676",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉山欖",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "大葉山欖",
+    "method": "zh",
+    "taxon_id": "t0054676",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鐵冬青",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "鐵冬青",
+    "method": "zh",
+    "taxon_id": "t0054025",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鐵冬青",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "鐵冬青",
+    "method": "zh",
+    "taxon_id": "t0054025",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "猢猻木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "猢猻木",
+    "method": "zh",
+    "taxon_id": "t0060823",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "血桐",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "血桐",
+    "method": "zh",
+    "taxon_id": "t0058482",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "血桐",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "血桐",
+    "method": "zh",
+    "taxon_id": "t0058482",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "水柳",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "水柳",
+    "method": "zh",
+    "taxon_id": "t0055196",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "落羽杉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "落羽杉",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "龍柏",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "龍柏",
+    "method": "zh",
+    "taxon_id": "t0087651",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "龍柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "龍柏",
+    "method": "zh",
+    "taxon_id": "t0087651",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "桃花心木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "桃花心木",
+    "method": "zh",
+    "taxon_id": "t0055491",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "桃花心木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "桃花心木",
+    "method": "zh",
+    "taxon_id": "t0055491",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "構樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "構樹",
+    "method": "zh",
+    "taxon_id": "t0040466",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "構樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "構樹",
+    "method": "zh",
+    "taxon_id": "t0040466",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "無患子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "無患子",
+    "method": "zh",
+    "taxon_id": "t0055225",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "馬拉巴栗",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "馬拉巴慄",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "馬拉巴栗",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "馬拉巴慄",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "烏心石",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "烏心石",
+    "method": "zh",
+    "taxon_id": "t0100565",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "烏心石",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "烏心石",
+    "method": "zh",
+    "taxon_id": "t0100565",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃金風鈴木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃金風鈴木",
+    "method": "zh",
+    "taxon_id": "t0069515",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蘭嶼烏心石",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蘭嶼烏心石",
+    "method": "zh",
+    "taxon_id": "t0058497",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "刺桐",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "刺桐",
+    "method": "zh",
+    "taxon_id": "t0053601",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "刺桐",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "刺桐",
+    "method": "zh",
+    "taxon_id": "t0053601",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "龍眼",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "龍眼",
+    "method": "zh",
+    "taxon_id": "t0053395",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "龍眼",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "龍眼",
+    "method": "zh",
+    "taxon_id": "t0053395",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "雀榕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "雀榕",
+    "method": "zh",
+    "taxon_id": "t0046317",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "雀榕",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "雀榕",
+    "method": "zh",
+    "taxon_id": "t0046317",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "桑樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "桑樹",
+    "method": "zh",
+    "taxon_id": "t0054499",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "桑樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "桑樹",
+    "method": "zh",
+    "taxon_id": "t0054499",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉桉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大葉桉",
+    "method": "zh",
+    "taxon_id": "t0053606",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉桉",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "大葉桉",
+    "method": "zh",
+    "taxon_id": "t0053606",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "白玉蘭",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "白玉蘭",
+    "method": "zh",
+    "taxon_id": "t0054450",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "陰香",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "陰香",
+    "method": "zh",
+    "taxon_id": "t0073251",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "陰香",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "陰香",
+    "method": "zh",
+    "taxon_id": "t0073251",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "青剛櫟",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "青剛櫟",
+    "method": "zh",
+    "taxon_id": "t0075566",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "青剛櫟",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "青剛櫟",
+    "method": "zh",
+    "taxon_id": "t0075566",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "梅",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "梅",
+    "method": "zh",
+    "taxon_id": "t0059102",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蓮霧",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蓮霧",
+    "method": "zh",
+    "taxon_id": "t0055530",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蓮霧",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "蓮霧",
+    "method": "zh",
+    "taxon_id": "t0055530",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海檬果",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "海檬果",
+    "method": "zh",
+    "taxon_id": "t0052937",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海檬果",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "海檬果",
+    "method": "zh",
+    "taxon_id": "t0052937",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "錫蘭橄欖",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "錫蘭橄欖",
+    "method": "zh",
+    "taxon_id": "t0053498",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "朴樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "樸樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "朴樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "樸樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "大葉桃花心木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大葉桃花心木",
+    "method": "zh",
+    "taxon_id": "t0055490",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海桐",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "海桐",
+    "method": "zh",
+    "taxon_id": "t0075339",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大葉楠",
+    "method": "zh",
+    "taxon_id": "t0054366",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "櫻花",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "櫻花",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "櫻花",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "櫻花",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "緬梔",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "緬梔",
+    "method": "zh",
+    "taxon_id": "t0054888",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "緬梔",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "緬梔",
+    "method": "zh",
+    "taxon_id": "t0054888",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "羊蹄甲",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "羊蹄甲",
+    "method": "zh",
+    "taxon_id": "t0040356",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "羊蹄甲",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "羊蹄甲",
+    "method": "zh",
+    "taxon_id": "t0040356",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "木麻黃",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "木麻黃",
+    "method": "zh",
+    "taxon_id": "t0052894",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "木麻黃",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "木麻黃",
+    "method": "zh",
+    "taxon_id": "t0052894",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "第倫桃",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "第倫桃",
+    "method": "zh",
+    "taxon_id": "t0053392",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "第倫桃",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "第倫桃",
+    "method": "zh",
+    "taxon_id": "t0053392",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "小葉南洋杉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "小葉南洋杉",
+    "method": "zh",
+    "taxon_id": "t0040224",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "緬梔花",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "緬梔花",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "柚子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "柚子",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "柚子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "柚子",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "溼地松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "溼地松",
+    "method": "zh",
+    "taxon_id": "t0075302",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蠟腸樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蠟腸樹",
+    "method": "zh",
+    "taxon_id": "t0074451",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "洋玉蘭",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "洋玉蘭",
+    "method": "zh",
+    "taxon_id": "t0074696",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣海棗",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣海棗",
+    "method": "zh",
+    "taxon_id": "t0058988",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "洋紫荊",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "洋紫荊",
+    "method": "zh",
+    "taxon_id": "t0040355",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "洋紫荊",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "洋紫荊",
+    "method": "zh",
+    "taxon_id": "t0040355",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "土肉桂",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "土肉桂",
+    "method": "zh",
+    "taxon_id": "t0053008",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "土肉桂",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "土肉桂",
+    "method": "zh",
+    "taxon_id": "t0053008",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黑松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黑松",
+    "method": "zh",
+    "taxon_id": "t0054842",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "亞力山大椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "亞力山大椰子",
+    "method": "zh",
+    "taxon_id": "t0061023",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紅花鐵刀木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "紅花鐵刀木",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "酪梨",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "酪梨",
+    "method": "zh",
+    "taxon_id": "t0054753",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "竹柏",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "竹柏",
+    "method": "zh",
+    "taxon_id": "t0027058",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "竹柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "竹柏",
+    "method": "zh",
+    "taxon_id": "t0027058",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楊桃",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "楊桃",
+    "method": "zh",
+    "taxon_id": "t0052681",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楊桃",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "楊桃",
+    "method": "zh",
+    "taxon_id": "t0052681",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "華盛頓椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "華盛頓椰子",
+    "method": "zh",
+    "taxon_id": "t0057495",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "華盛頓椰子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "華盛頓椰子",
+    "method": "zh",
+    "taxon_id": "t0057495",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣赤楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣赤楠",
+    "method": "zh",
+    "taxon_id": "t0055525",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣櫸",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣櫸",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "臺灣櫸",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "臺灣櫸",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "檳榔",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "檳榔",
+    "method": "zh",
+    "taxon_id": "t0040238",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "檳榔",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "檳榔",
+    "method": "zh",
+    "taxon_id": "t0040238",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣海桐",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣海桐",
+    "method": "zh",
+    "taxon_id": "t0121664",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "稜果榕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "稜果榕",
+    "method": "zh",
+    "taxon_id": "t0046316",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "桂花",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "桂花",
+    "method": "zh",
+    "taxon_id": "t0054660",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "桂花",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "桂花",
+    "method": "zh",
+    "taxon_id": "t0054660",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "掌葉蘋婆",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "掌葉蘋婆",
+    "method": "zh",
+    "taxon_id": "t0076030",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "掌葉蘋婆",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "掌葉蘋婆",
+    "method": "zh",
+    "taxon_id": "t0076030",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "番石榴",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "番石榴",
+    "method": "zh",
+    "taxon_id": "t0054982",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "酒瓶椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "酒瓶椰子",
+    "method": "zh",
+    "taxon_id": "t0054406",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "酒瓶椰子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "酒瓶椰子",
+    "method": "zh",
+    "taxon_id": "t0054406",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "荔枝",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "荔枝",
+    "method": "zh",
+    "taxon_id": "t0054283",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "山黃麻",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "山黃麻",
+    "method": "zh",
+    "taxon_id": "t0069669",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "山黃麻",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "山黃麻",
+    "method": "zh",
+    "taxon_id": "t0069669",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "肯氏南洋杉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "肯氏南洋杉",
+    "method": "zh",
+    "taxon_id": "t0052612",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "肯氏南洋杉",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "肯氏南洋杉",
+    "method": "zh",
+    "taxon_id": "t0052612",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "森氏紅淡比",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "森氏紅淡比",
+    "method": "zh",
+    "taxon_id": "t0086698",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "扁柏",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "扁柏",
+    "method": "zh",
+    "taxon_id": "t0055606",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "扁柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "扁柏",
+    "method": "zh",
+    "taxon_id": "t0055606",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海棗",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "海棗",
+    "method": "zh",
+    "taxon_id": "t0100833",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海棗",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "海棗",
+    "method": "zh",
+    "taxon_id": "t0100833",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "麵包樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "麵包樹",
+    "method": "zh",
+    "taxon_id": "t0040269",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "麵包樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "麵包樹",
+    "method": "zh",
+    "taxon_id": "t0040269",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "落羽松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "落羽松",
+    "method": "zh",
+    "taxon_id": "t0055559",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "落羽松",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "落羽松",
+    "method": "zh",
+    "taxon_id": "t0055559",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "香楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "香楠",
+    "method": "zh",
+    "taxon_id": "t0054369",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "香楠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "香楠",
+    "method": "zh",
+    "taxon_id": "t0054369",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "棍棒椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "棍棒椰子",
+    "method": "zh",
+    "taxon_id": "t0074343",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "棍棒椰子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "棍棒椰子",
+    "method": "zh",
+    "taxon_id": "t0074343",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "石朴",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "石樸",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "槭葉翅子木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "槭葉翅子木",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "銀合歡",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "銀合歡",
+    "method": "zh",
+    "taxon_id": "t0054221",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣三角楓",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣三角楓",
+    "method": "zh",
+    "taxon_id": "t0086587",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楊梅",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "楊梅",
+    "method": "zh",
+    "taxon_id": "t0054523",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楊梅",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "楊梅",
+    "method": "zh",
+    "taxon_id": "t0054523",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "吉野櫻",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "吉野櫻",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "厚皮香",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "厚皮香",
+    "method": "zh",
+    "taxon_id": "t0058359",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "厚皮香",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "厚皮香",
+    "method": "zh",
+    "taxon_id": "t0058359",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "側柏",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "側柏",
+    "method": "zh",
+    "taxon_id": "t0055606",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "側柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "側柏",
+    "method": "zh",
+    "taxon_id": "t0055606",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "琴葉榕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "琴葉榕",
+    "method": "zh",
+    "taxon_id": "t0053691",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紅楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "紅楠",
+    "method": "zh",
+    "taxon_id": "t0054368",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "印度黃檀",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "印度黃檀",
+    "method": "zh",
+    "taxon_id": "t0053292",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "穗花棋盤腳",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "穗花棋盤腳",
+    "method": "zh",
+    "taxon_id": "t0040347",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "穗花棋盤腳",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "穗花棋盤腳",
+    "method": "zh",
+    "taxon_id": "t0040347",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蛋黃果",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蛋黃果",
+    "method": "zh",
+    "taxon_id": "t0054325",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鵝掌柴",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "鵝掌柴",
+    "method": "zh",
+    "taxon_id": "t0046127",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海南菜豆樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "海南菜豆樹",
+    "method": "zh",
+    "taxon_id": "t0123762",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "海南菜豆樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "海南菜豆樹",
+    "method": "zh",
+    "taxon_id": "t0123762",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "藍花楹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "藍花楹",
+    "method": "zh",
+    "taxon_id": "t0074407",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "藍花楹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "藍花楹",
+    "method": "zh",
+    "taxon_id": "t0074407",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃金榕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃金榕",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "黃褥花",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃褥花",
+    "method": "zh",
+    "taxon_id": "t0054386",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "島榕",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "島榕",
+    "method": "zh",
+    "taxon_id": "t0046322",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "可可椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "可可椰子",
+    "method": "zh",
+    "taxon_id": "t0053079",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "波羅蜜",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "波羅蜜",
+    "method": "zh",
+    "taxon_id": "t0052637",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "柑橘",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "柑橘",
+    "method": "zh",
+    "taxon_id": "t0073268",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "柑橘",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "柑橘",
+    "method": "zh",
+    "taxon_id": "t0073268",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "石栗",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "石慄",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "石栗",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "石慄",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "凍子椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "凍子椰子",
+    "method": "zh",
+    "taxon_id": "t0040521",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "枇杷",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "枇杷",
+    "method": "zh",
+    "taxon_id": "t0053585",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "枇杷",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "枇杷",
+    "method": "zh",
+    "taxon_id": "t0053585",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "春不老",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "春不老",
+    "method": "zh",
+    "taxon_id": "t0052616",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "馬尼拉椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "馬尼拉椰子",
+    "method": "zh",
+    "taxon_id": "t0069773",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "香椿",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "香椿",
+    "method": "zh",
+    "taxon_id": "t0058404",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "香龍血樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "香龍血樹",
+    "method": "zh",
+    "taxon_id": "t0053442",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "相思樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "相思樹",
+    "method": "zh",
+    "taxon_id": "t0033549",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "野梨",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "野梨",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "厚葉石斑木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "厚葉石斑木",
+    "method": "zh",
+    "taxon_id": "t0059175",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "龍眼樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "龍眼樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "臺灣肖楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣肖楠",
+    "method": "zh",
+    "taxon_id": "t0052784",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蒲桃",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蒲桃",
+    "method": "zh",
+    "taxon_id": "t0055527",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蒲桃",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "蒲桃",
+    "method": "zh",
+    "taxon_id": "t0055527",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "木瓜",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "木瓜",
+    "method": "zh",
+    "taxon_id": "t0031390",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "木瓜",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "木瓜",
+    "method": "zh",
+    "taxon_id": "t0031390",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "檸檬",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "檸檬",
+    "method": "zh",
+    "taxon_id": "t0053033",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "瓊崖海棠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "瓊崖海棠",
+    "method": "zh",
+    "taxon_id": "t0052787",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "瓊崖海棠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "瓊崖海棠",
+    "method": "zh",
+    "taxon_id": "t0052787",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "象牙柿",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "象牙柿",
+    "method": "zh",
+    "taxon_id": "t0053417",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "串錢柳",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "串錢柳",
+    "method": "zh",
+    "taxon_id": "t0072986",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "串錢柳",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "串錢柳",
+    "method": "zh",
+    "taxon_id": "t0072986",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "金桔",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "金桔",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "金桔",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "金桔",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "臺灣石楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣石楠",
+    "method": "zh",
+    "taxon_id": "t0054953",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "檬果",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "檬果",
+    "method": "zh",
+    "taxon_id": "t0054396",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "檬果",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "檬果",
+    "method": "zh",
+    "taxon_id": "t0054396",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "檸檬桉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "檸檬桉",
+    "method": "zh",
+    "taxon_id": "t0073459",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "玉蘭",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "玉蘭",
+    "method": "zh",
+    "taxon_id": "t0054450",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "玉蘭",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "玉蘭",
+    "method": "zh",
+    "taxon_id": "t0054450",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "銀樺",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "銀樺",
+    "method": "zh",
+    "taxon_id": "t0053867",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "銀樺",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "銀樺",
+    "method": "zh",
+    "taxon_id": "t0053867",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "月橘",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "月橘",
+    "method": "zh",
+    "taxon_id": "t0058583",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紅淡比",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "紅淡比",
+    "method": "zh",
+    "taxon_id": "t0053069",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紅淡比",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "紅淡比",
+    "method": "zh",
+    "taxon_id": "t0053069",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣五葉松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣五葉松",
+    "method": "zh",
+    "taxon_id": "t0054840",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "樹杞",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "樹杞",
+    "method": "zh",
+    "taxon_id": "t0040235",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "珊瑚樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "珊瑚樹",
+    "method": "zh",
+    "taxon_id": "t0049291",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "八重櫻",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "八重櫻",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "八重櫻",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "八重櫻",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "大葉合歡",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "大葉合歡",
+    "method": "zh",
+    "taxon_id": "t0033677",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉合歡",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "大葉合歡",
+    "method": "zh",
+    "taxon_id": "t0033677",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "欖仁",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "欖仁",
+    "method": "zh",
+    "taxon_id": "t0055570",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "欖仁",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "欖仁",
+    "method": "zh",
+    "taxon_id": "t0055570",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃花風鈴木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃花風鈴木",
+    "method": "zh",
+    "taxon_id": "t0069515",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃花風鈴木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黃花風鈴木",
+    "method": "zh",
+    "taxon_id": "t0069515",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "旅人蕉",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "旅人蕉",
+    "method": "zh",
+    "taxon_id": "t0055049",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "釋迦",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "釋迦",
+    "method": "zh",
+    "taxon_id": "t0040179",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "釋迦",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "釋迦",
+    "method": "zh",
+    "taxon_id": "t0040179",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "蘭嶼肉桂",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "蘭嶼肉桂",
+    "method": "zh",
+    "taxon_id": "t0053006",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺灣二葉松",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺灣二葉松",
+    "method": "zh",
+    "taxon_id": "t0054839",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "風箱樹",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "風箱樹",
+    "method": "zh",
+    "taxon_id": "t0058749",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃槿",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "黃槿",
+    "method": "zh",
+    "taxon_id": "t0053938",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃槿",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黃槿",
+    "method": "zh",
+    "taxon_id": "t0053938",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "山菜豆",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "山菜豆",
+    "method": "zh",
+    "taxon_id": "t0055027",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臺東漆",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "臺東漆",
+    "method": "zh",
+    "taxon_id": "t0055305",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "銀杏",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "銀杏",
+    "method": "zh",
+    "taxon_id": "t0053818",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "銀杏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "銀杏",
+    "method": "zh",
+    "taxon_id": "t0053818",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "魚木",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "魚木",
+    "method": "zh",
+    "taxon_id": "t0053153",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "圓柏",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "圓柏",
+    "method": "zh",
+    "taxon_id": "t0074435",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "圓柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "圓柏",
+    "method": "zh",
+    "taxon_id": "t0074435",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "九重葛",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "九重葛",
+    "method": "zh",
+    "taxon_id": "t0040422",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "九重葛",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "九重葛",
+    "method": "zh",
+    "taxon_id": "t0040422",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "軟毛柿",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "軟毛柿",
+    "method": "zh",
+    "taxon_id": "t0053418",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "牛樟",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "牛樟",
+    "method": "zh",
+    "taxon_id": "t0102043",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "食茱萸",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "食茱萸",
+    "method": "zh",
+    "taxon_id": "t0069841",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "賽赤楠",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "賽赤楠",
+    "method": "zh",
+    "taxon_id": "t0055521",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "亞歷山大椰子",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "亞歷山大椰子",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "芭樂",
+    "raw_sci": null,
+    "source": "taipei",
+    "normalized": "芭樂",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "芭樂",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "芭樂",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "(台灣)海桐",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "臺灣海桐",
+    "method": "zh",
+    "taxon_id": "t0121664",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "中東海棗",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "中東海棗",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "刺柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "刺柏",
+    "method": "zh",
+    "taxon_id": "t0074436",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "南洋杉",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "南洋杉",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "印度橡膠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "印度橡膠",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "台灣海棗(刺葵)",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "臺灣海棗刺葵",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "台灣肖楠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "臺灣肖楠",
+    "method": "zh",
+    "taxon_id": "t0052784",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "合歡",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "合歡",
+    "method": "zh",
+    "taxon_id": "t0033675",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "含笑",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "含笑",
+    "method": "zh",
+    "taxon_id": "t0028443",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "咖啡",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "咖啡",
+    "method": "zh",
+    "taxon_id": "t0053082",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "土楠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "土楠",
+    "method": "zh",
+    "taxon_id": "t0053189",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "大葉欖仁",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "大葉欖仁",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "尤加利樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "尤加利樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "山欖",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "山欖",
+    "method": "zh",
+    "taxon_id": "t0054862",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "巴西乳香",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "巴西乳香",
+    "method": "zh",
+    "taxon_id": "t0075333",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "松樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "松樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "柳樹(垂柳)",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "柳樹垂柳",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "梅樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "梅樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "梔子花",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "梔子花",
+    "method": "zh",
+    "taxon_id": "t0053766",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "楓樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "楓樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "榆",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "榆",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "榕樹(錐形榕、矮榕、層次榕)",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "榕樹錐形榕矮榕層次榕",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "槐樹(及黃槐)",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "槐樹及黃槐",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "槭樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "槭樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "橄欖樹(錫蘭)",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "橄欖樹錫蘭",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "橡膠樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "橡膠樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "檀香柏",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "檀香柏",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "櫻桃",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "櫻桃",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "欏木石楠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "欏木石楠",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "歷山大椰",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "歷山大椰",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "烏班樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "烏班樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "烏臼",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "烏臼",
+    "method": "zh",
+    "taxon_id": "t0055641",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "牛油果",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "牛油果",
+    "method": "zh",
+    "taxon_id": "t0074824",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "班葉九重",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "班葉九重",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "白水木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "白水木",
+    "method": "zh",
+    "taxon_id": "t0053912",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "紅花(洋紅)風鈴木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "紅花洋紅風鈴木",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "羅望子",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "羅望子",
+    "method": "zh",
+    "taxon_id": "t0055551",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "肉桂",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "肉桂",
+    "method": "zh",
+    "taxon_id": "t0053004",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "腰果楠",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "腰果楠",
+    "method": "zh",
+    "taxon_id": "t0053308",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "臘腸樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "臘腸樹",
+    "method": "zh",
+    "taxon_id": "t0074451",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "艷紫荊",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "艷紫荊",
+    "method": "zh",
+    "taxon_id": "t0040354",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "荷花木蘭",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "荷花木蘭",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "莿桐",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "莿桐",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "象牙木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "象牙木",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "雞冠莿桐",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "雞冠莿桐",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "雞油木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "雞油木",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "雞蛋花",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "雞蛋花",
+    "method": "zh",
+    "taxon_id": "t0054888",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "霸王鞭",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "霸王鞭",
+    "method": "zh",
+    "taxon_id": "t0073923",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "鴨腳木",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "鴨腳木",
+    "method": "zh",
+    "taxon_id": "t0046127",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "黃葛樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "黃葛樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "龍舌蘭",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "龍舌蘭",
+    "method": "zh",
+    "taxon_id": "t0033633",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "龍血樹",
+    "raw_sci": null,
+    "source": "newtaipei",
+    "normalized": "龍血樹",
+    "method": "zh",
+    "taxon_id": null,
+    "result": "unresolved",
+    "note": "No accepted taxon found"
+  },
+  {
+    "raw_name": "日本女貞",
+    "raw_sci": "Ligustrum liukiuense Koidz.",
+    "source": "forestry",
+    "normalized": "Ligustrum liukiuense",
+    "method": "sci",
+    "taxon_id": "t0054229",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣三角楓",
+    "raw_sci": "Acer buerferianum Miq. var. formosanum (Hayata) Sasaki",
+    "source": "forestry",
+    "normalized": "Acer buerferianum var. formosanum",
+    "method": "sci",
+    "taxon_id": "t0086587",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "蘭嶼柿",
+    "raw_sci": "Diospyros kotoensis T.Yamaz.",
+    "source": "forestry",
+    "normalized": "Diospyros kotoensis",
+    "method": "sci",
+    "taxon_id": "t0053421",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "蘭嶼肉桂",
+    "raw_sci": "Cinnamomum kotoense Kaneh. & Sasaki",
+    "source": "forestry",
+    "normalized": "Cinnamomum kotoense",
+    "method": "sci",
+    "taxon_id": "t0053006",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "穗花棋盤腳",
+    "raw_sci": "Barringtonia racemosa (L.) Spreng.",
+    "source": "forestry",
+    "normalized": "Barringtonia racemosa",
+    "method": "sci",
+    "taxon_id": "t0040347",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "烏心石",
+    "raw_sci": "Michelia compressa (Maxim.) Sargent var. formosana Kanah.",
+    "source": "forestry",
+    "normalized": "Michelia compressa var. formosana",
+    "method": "sci",
+    "taxon_id": "t0086525",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "小西氏石櫟",
+    "raw_sci": " Lithocarpus konishii (Hayata) Hayata",
+    "source": "forestry",
+    "normalized": "Lithocarpus konishii",
+    "method": "sci",
+    "taxon_id": "t0054288",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "椬梧",
+    "raw_sci": "Elaeagnus oldhamii Maxim.",
+    "source": "forestry",
+    "normalized": "Elaeagnus oldhamii",
+    "method": "sci",
+    "taxon_id": "t0053487",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "恆春福木",
+    "raw_sci": "Garcinia multiflora Champ.",
+    "source": "forestry",
+    "normalized": "Garcinia multiflora",
+    "method": "sci",
+    "taxon_id": "t0053763",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "桃實百日青",
+    "raw_sci": "Podocarpus nakaii Hayata ",
+    "source": "forestry",
+    "normalized": "Podocarpus nakaii",
+    "method": "sci",
+    "taxon_id": "t0027063",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "小葉羅漢松",
+    "raw_sci": "Podocarpus macrophyllus (Thunb.) Sweet var. maki Siebold & Zucc.",
+    "source": "forestry",
+    "normalized": "Podocarpus macrophyllus var. maki",
+    "method": "sci",
+    "taxon_id": "t0027062",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "野鴉椿",
+    "raw_sci": "Euscaphis japonica (Thunb.) Kanitz",
+    "source": "forestry",
+    "normalized": "Euscaphis japonica",
+    "method": "sci",
+    "taxon_id": "t0053665",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "繖楊",
+    "raw_sci": "Thespesia populnea (L.) Sol. ex Corrêa",
+    "source": "forestry",
+    "normalized": "Thespesia populnea",
+    "method": "sci",
+    "taxon_id": "t0069621",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "赤皮",
+    "raw_sci": "Quercus gilva Blume",
+    "source": "forestry",
+    "normalized": "Quercus gilva",
+    "method": "sci",
+    "taxon_id": "t0055014",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "蘭嶼羅漢松",
+    "raw_sci": "Podocarpus costalis C.Presl",
+    "source": "forestry",
+    "normalized": "Podocarpus costalis",
+    "method": "sci",
+    "taxon_id": "t0027059",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "光蠟樹",
+    "raw_sci": "Fraxinus griffithii C. B. Clarke",
+    "source": "forestry",
+    "normalized": "Fraxinus griffithii",
+    "method": "sci",
+    "taxon_id": "t0053733",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "茄冬",
+    "raw_sci": "Bischofia jabanica  Blume.",
+    "source": "forestry",
+    "normalized": "Bischofia jabanica",
+    "method": "sci",
+    "taxon_id": "t0040381",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "野牡丹",
+    "raw_sci": "Melastoma candidum D.Don",
+    "source": "forestry",
+    "normalized": "Melastoma candidum",
+    "method": "sci",
+    "taxon_id": "t0046119",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "海桐",
+    "raw_sci": "Pittosporum tobira W.T.Aiton",
+    "source": "forestry",
+    "normalized": "Pittosporum tobira",
+    "method": "sci",
+    "taxon_id": "t0075339",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "桃金孃",
+    "raw_sci": "Rhodomyrtus tomentosa (Aiton) Hassk.",
+    "source": "forestry",
+    "normalized": "Rhodomyrtus tomentosa",
+    "method": "sci",
+    "taxon_id": "t0055083",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣肖楠",
+    "raw_sci": "Calocedrus macrolepis Kurz var. formosana (Florin) W.C.Cheng & L.K.Fu",
+    "source": "forestry",
+    "normalized": "Calocedrus macrolepis var. formosana",
+    "method": "sci",
+    "taxon_id": "t0052784",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "黃連木",
+    "raw_sci": "Pistacia chinensis ",
+    "source": "forestry",
+    "normalized": "Pistacia chinensis",
+    "method": "sci",
+    "taxon_id": "t0054856",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "楓香",
+    "raw_sci": "Liquidambar formosana Hance",
+    "source": "forestry",
+    "normalized": "Liquidambar formosana",
+    "method": "sci",
+    "taxon_id": "t0054279",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "忍冬",
+    "raw_sci": "Lonicera japonica Thunb.",
+    "source": "forestry",
+    "normalized": "Lonicera japonica",
+    "method": "sci",
+    "taxon_id": "t0054317",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "珊瑚樹",
+    "raw_sci": "Viburnum odoratissimum Ker Gawl.",
+    "source": "forestry",
+    "normalized": "Viburnum odoratissimum",
+    "method": "sci",
+    "taxon_id": "t0049291",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "筆筒樹",
+    "raw_sci": "Alsophila lepifera J.Sm. ex Hook.",
+    "source": "forestry",
+    "normalized": "Alsophila lepifera",
+    "method": "sci",
+    "taxon_id": "t0026462",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "捲斗櫟",
+    "raw_sci": "Quercus pachyloma Seemen",
+    "source": "forestry",
+    "normalized": "Quercus pachyloma",
+    "method": "sci",
+    "taxon_id": "t0055018",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "長尾尖葉櫧",
+    "raw_sci": "Castanopsis cuspidata (Thunb.) Schottky var. carlesii (Hemsl.) T.Yamaz.",
+    "source": "forestry",
+    "normalized": "Castanopsis cuspidata var. carlesii",
+    "method": "sci",
+    "taxon_id": "t0058734",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "象牙樹",
+    "raw_sci": "Diospyros ferrea (Willd.) Bakh.f.",
+    "source": "forestry",
+    "normalized": "Diospyros ferrea",
+    "method": "sci",
+    "taxon_id": "t0053417",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "海埔姜",
+    "raw_sci": "Vitex rotundifolia L.f.",
+    "source": "forestry",
+    "normalized": "Vitex rotundifolia",
+    "method": "sci",
+    "taxon_id": "t0049331",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "小葉黃鱔藤",
+    "raw_sci": "Berchemia lineata (L.) DC.",
+    "source": "forestry",
+    "normalized": "Berchemia lineata",
+    "method": "sci",
+    "taxon_id": "t0052725",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣海棗",
+    "raw_sci": "Phoenix hanceana Naudin",
+    "source": "forestry",
+    "normalized": "Phoenix hanceana",
+    "method": "sci",
+    "taxon_id": "t0058988",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "燈稱花",
+    "raw_sci": "Ilex asprella (Hook. & Arn.) Champ. ex Benth. ",
+    "source": "forestry",
+    "normalized": "Ilex asprella",
+    "method": "sci",
+    "taxon_id": "t0054009",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "楓港柿",
+    "raw_sci": "Diospyros vaccinioides Lindl.",
+    "source": "forestry",
+    "normalized": "Diospyros vaccinioides",
+    "method": "sci",
+    "taxon_id": "t0053426",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "楊梅",
+    "raw_sci": "Myrica rubra (Lour.) Siebold & Zucc. ",
+    "source": "forestry",
+    "normalized": "Myrica rubra",
+    "method": "sci",
+    "taxon_id": "t0054523",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "白水木",
+    "raw_sci": "Tournefortia argentea L.f.",
+    "source": "forestry",
+    "normalized": "Tournefortia argentea",
+    "method": "sci",
+    "taxon_id": "t0053912",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "山櫻花",
+    "raw_sci": "Prunus campanulata Maxim.",
+    "source": "forestry",
+    "normalized": "Prunus campanulata",
+    "method": "sci",
+    "taxon_id": "t0054969",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "榔榆",
+    "raw_sci": "Ulmus parvifolia Jacq. ",
+    "source": "forestry",
+    "normalized": "Ulmus parvifolia",
+    "method": "sci",
+    "taxon_id": "t0055703",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣樹蘭",
+    "raw_sci": "Aglaia formosana Hayata",
+    "source": "forestry",
+    "normalized": "Aglaia formosana",
+    "method": "sci",
+    "taxon_id": "t0060878",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "蘭嶼肉豆蔻",
+    "raw_sci": "Myristica ceylanica  A. DC. var. cagayanensis (Merr.) J. Sinclair 1968",
+    "source": "forestry",
+    "normalized": "Myristica ceylanica var. cagayanensis",
+    "method": "sci",
+    "taxon_id": "t0086903",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "恆春紅豆樹",
+    "raw_sci": "Ormosia hengchuniana T.C.Huang, S.F.Huang & K.C.Yang",
+    "source": "forestry",
+    "normalized": "Ormosia hengchuniana",
+    "method": "sci",
+    "taxon_id": "t0054643",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "鐵冬青",
+    "raw_sci": "Ilex rotunda Thunb.",
+    "source": "forestry",
+    "normalized": "Ilex rotunda",
+    "method": "sci",
+    "taxon_id": "t0054025",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣赤楠",
+    "raw_sci": "Syzygium formosanum (Hayata) Mori",
+    "source": "forestry",
+    "normalized": "Syzygium formosanum",
+    "method": "sci",
+    "taxon_id": "t0055525",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "九芎",
+    "raw_sci": "Lagerstroemia subcostata Koehne",
+    "source": "forestry",
+    "normalized": "Lagerstroemia subcostata",
+    "method": "sci",
+    "taxon_id": "t0054164",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "巒大杉",
+    "raw_sci": "Cunninghamia konishii Hayata",
+    "source": "forestry",
+    "normalized": "Cunninghamia konishii",
+    "method": "sci",
+    "taxon_id": "t0053200",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "大武石櫟",
+    "raw_sci": "Lithocarpus chiaratuangensis (J.C.Liao) J.C.Liao ",
+    "source": "forestry",
+    "normalized": "Lithocarpus chiaratuangensis",
+    "method": "sci",
+    "taxon_id": "t0058459",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "江某",
+    "raw_sci": "Schefflera octophylla (Lour.) Harms",
+    "source": "forestry",
+    "normalized": "Schefflera octophylla",
+    "method": "sci",
+    "taxon_id": "t0046127",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "山菜豆",
+    "raw_sci": "Radermachera sinica (Hance) Hemsl.",
+    "source": "forestry",
+    "normalized": "Radermachera sinica",
+    "method": "sci",
+    "taxon_id": "t0055027",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "朴樹",
+    "raw_sci": "Celtis sinensis Pers.",
+    "source": "forestry",
+    "normalized": "Celtis sinensis",
+    "method": "sci",
+    "taxon_id": "t0052914",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "毛柿",
+    "raw_sci": "Diospyros blancoi A. DC.",
+    "source": "forestry",
+    "normalized": "Diospyros blancoi",
+    "method": "sci",
+    "taxon_id": "t0057252",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "賽赤楠",
+    "raw_sci": "Syzygium acuminatissimum (Blume) DC.",
+    "source": "forestry",
+    "normalized": "Syzygium acuminatissimum",
+    "method": "sci",
+    "taxon_id": "t0055521",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "香楠",
+    "raw_sci": "Machilus zuihoensis Hayata",
+    "source": "forestry",
+    "normalized": "Machilus zuihoensis",
+    "method": "sci",
+    "taxon_id": "t0054369",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣朴樹",
+    "raw_sci": "Celtis formosana Hayata",
+    "source": "forestry",
+    "normalized": "Celtis formosana",
+    "method": "sci",
+    "taxon_id": "t0052910",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "薜荔",
+    "raw_sci": "Ficus pumila L. ",
+    "source": "forestry",
+    "normalized": "Ficus pumila",
+    "method": "sci",
+    "taxon_id": "t0046311",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺東火刺木",
+    "raw_sci": "Pyracantha koidzumii (Hayata) Rehder",
+    "source": "forestry",
+    "normalized": "Pyracantha koidzumii",
+    "method": "sci",
+    "taxon_id": "t0059139",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣梭羅樹",
+    "raw_sci": "Reevesia formosana Sprague",
+    "source": "forestry",
+    "normalized": "Reevesia formosana",
+    "method": "sci",
+    "taxon_id": "t0055050",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "黃荊",
+    "raw_sci": "Vitex negundo L.",
+    "source": "forestry",
+    "normalized": "Vitex negundo",
+    "method": "sci",
+    "taxon_id": "t0049330",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "後大埔石櫟",
+    "raw_sci": "Lithocarpus corneus (Lour.) Rehder",
+    "source": "forestry",
+    "normalized": "Lithocarpus corneus",
+    "method": "sci",
+    "taxon_id": "t0058460",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "小葉赤楠",
+    "raw_sci": "Syzygium buxifolium Hook. & Arn.",
+    "source": "forestry",
+    "normalized": "Syzygium buxifolium",
+    "method": "sci",
+    "taxon_id": "t0055522",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "山黃梔",
+    "raw_sci": "Gardenia jasminoides Ellis",
+    "source": "forestry",
+    "normalized": "Gardenia jasminoides",
+    "method": "sci",
+    "taxon_id": "t0053766",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "猴歡喜",
+    "raw_sci": "Sloanea formosana H.L.Li",
+    "source": "forestry",
+    "normalized": "Sloanea formosana",
+    "method": "sci",
+    "taxon_id": "t0055358",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "杜虹花",
+    "raw_sci": "Callicarpa formosana Rolfe",
+    "source": "forestry",
+    "normalized": "Callicarpa formosana",
+    "method": "sci",
+    "taxon_id": "t0072975",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "大葉山欖",
+    "raw_sci": "Palaquium formosanum Hayata",
+    "source": "forestry",
+    "normalized": "Palaquium formosanum",
+    "method": "sci",
+    "taxon_id": "t0054676",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "米碎柃木",
+    "raw_sci": "Eurya chinensis R.Br.",
+    "source": "forestry",
+    "normalized": "Eurya chinensis",
+    "method": "sci",
+    "taxon_id": "t0053652",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "杜英",
+    "raw_sci": " Elaeocarpus decipiens Hemsl. ex F.B. Forbes & Hemsl.",
+    "source": "forestry",
+    "normalized": "Elaeocarpus decipiens",
+    "method": "sci",
+    "taxon_id": "t0103248",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "大葉楠",
+    "raw_sci": "Machilus japonica Siebold & Zucc. var. kusanoi (Hayata) J.C.Liao",
+    "source": "forestry",
+    "normalized": "Machilus japonica var. kusanoi",
+    "method": "sci",
+    "taxon_id": "t0054366",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣假黃楊",
+    "raw_sci": "Liodendron formosanum (Kaneh. & Sasaki) H. Keng",
+    "source": "forestry",
+    "normalized": "Liodendron formosanum",
+    "method": "sci",
+    "taxon_id": "t0058175",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣馬醉木",
+    "raw_sci": "Pieris taiwanensis Hayata",
+    "source": "forestry",
+    "normalized": "Pieris taiwanensis",
+    "method": "sci",
+    "taxon_id": "t0075281",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "欖仁樹",
+    "raw_sci": "Terminalia catappa L.",
+    "source": "forestry",
+    "normalized": "Terminalia catappa",
+    "method": "sci",
+    "taxon_id": "t0055570",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣欒樹",
+    "raw_sci": "Koelreuteria henryi Dummer",
+    "source": "forestry",
+    "normalized": "Koelreuteria henryi",
+    "method": "sci",
+    "taxon_id": "t0054151",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣欒樹",
+    "raw_sci": "Koelreuteria henryi Dummer",
+    "source": "campus",
+    "normalized": "Koelreuteria henryi",
+    "method": "sci",
+    "taxon_id": "t0054151",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "恆春厚殼樹",
+    "raw_sci": "Ehretia resinosa Hance",
+    "source": "forestry",
+    "normalized": "Ehretia resinosa",
+    "method": "sci",
+    "taxon_id": "t0053479",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "魚木",
+    "raw_sci": "Crateva formosensis (Jacobs) B.S. Sun",
+    "source": "forestry",
+    "normalized": "Crateva formosensis",
+    "method": "sci",
+    "taxon_id": "t0053153",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "金毛杜鵑",
+    "raw_sci": "Rhododendron oldhamii Maxim.",
+    "source": "forestry",
+    "normalized": "Rhododendron oldhamii",
+    "method": "sci",
+    "taxon_id": "t0055079",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "相思樹",
+    "raw_sci": "Acacia confusa Merr.",
+    "source": "forestry",
+    "normalized": "Acacia confusa",
+    "method": "sci",
+    "taxon_id": "t0033549",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "棋盤腳樹",
+    "raw_sci": "Barringtonia asiatica (L.) Kurz.",
+    "source": "forestry",
+    "normalized": "Barringtonia asiatica",
+    "method": "sci",
+    "taxon_id": "t0040346",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": " 山胡椒 ",
+    "raw_sci": "Litsea cubeba (Lour.) Pers.",
+    "source": "forestry",
+    "normalized": "Litsea cubeba",
+    "method": "sci",
+    "taxon_id": "t0074609",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣苦櫧",
+    "raw_sci": "Castanopsis formosana (Skan) Hayata ",
+    "source": "forestry",
+    "normalized": "Castanopsis formosana",
+    "method": "sci",
+    "taxon_id": "t0058735",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣山茶花",
+    "raw_sci": "Camellia japonica L.",
+    "source": "forestry",
+    "normalized": "Camellia japonica",
+    "method": "sci",
+    "taxon_id": "t0040583",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "山素英",
+    "raw_sci": "Jasminum nervosum Lour.",
+    "source": "forestry",
+    "normalized": "Jasminum nervosum",
+    "method": "sci",
+    "taxon_id": "t0054113",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "青剛櫟",
+    "raw_sci": "Quercus glauca Thunb.",
+    "source": "forestry",
+    "normalized": "Quercus glauca",
+    "method": "sci",
+    "taxon_id": "t0075566",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣紅豆樹",
+    "raw_sci": "Ormosia formosana Kanehira",
+    "source": "forestry",
+    "normalized": "Ormosia formosana",
+    "method": "sci",
+    "taxon_id": "t0054642",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "食茱萸",
+    "raw_sci": "Zanthoxylum ailanthoides Siebold & Zucc. ",
+    "source": "forestry",
+    "normalized": "Zanthoxylum ailanthoides",
+    "method": "sci",
+    "taxon_id": "t0069841",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "鐘萼木",
+    "raw_sci": "Bretschneidera sinensis Hemsl.",
+    "source": "forestry",
+    "normalized": "Bretschneidera sinensis",
+    "method": "sci",
+    "taxon_id": "t0052751",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "鐵色",
+    "raw_sci": "Drypetes littoralis (C.B. Rob.) Merr.",
+    "source": "forestry",
+    "normalized": "Drypetes littoralis",
+    "method": "sci",
+    "taxon_id": "t0057295",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "牛樟",
+    "raw_sci": "Cinnamomum kanehirae Hayata ",
+    "source": "forestry",
+    "normalized": "Cinnamomum kanehirae",
+    "method": "sci",
+    "taxon_id": "t0102043",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "臺灣杉",
+    "raw_sci": "Taiwania cryptomerioides Hayata",
+    "source": "forestry",
+    "normalized": "Taiwania cryptomerioides",
+    "method": "sci",
+    "taxon_id": "t0055549",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣五葉松",
+    "raw_sci": "Pinus morrisonicola Hayata ",
+    "source": "forestry",
+    "normalized": "Pinus morrisonicola",
+    "method": "sci",
+    "taxon_id": "t0054840",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "枯里珍",
+    "raw_sci": "Antidesma pentandrum (Blanco) Merr. var. barbatum (C.Presl) Merr.",
+    "source": "forestry",
+    "normalized": "Antidesma pentandrum var. barbatum",
+    "method": "sci",
+    "taxon_id": "t0040199",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "臺灣海桐",
+    "raw_sci": " Pittosporum pentandrum (Blanco) Merr.",
+    "source": "forestry",
+    "normalized": "Pittosporum pentandrum",
+    "method": "sci",
+    "taxon_id": "t0054861",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "森氏紅淡比",
+    "raw_sci": "Cleyera japonica Thunb. var. morii (Yamam.) Masam.",
+    "source": "forestry",
+    "normalized": "Cleyera japonica var. morii",
+    "method": "sci",
+    "taxon_id": "t0086698",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "大頭茶",
+    "raw_sci": "Gordonia axillaris (Roxb.) Dietr.",
+    "source": "forestry",
+    "normalized": "Gordonia axillaris",
+    "method": "sci",
+    "taxon_id": "t0059078",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "薯豆",
+    "raw_sci": "Elaeocarpus japonicus Sieb. & Zucc.",
+    "source": "forestry",
+    "normalized": "Elaeocarpus japonicus",
+    "method": "sci",
+    "taxon_id": "t0053495",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "水黃皮",
+    "raw_sci": "Millettia pinnata (L.) G.Panigrahi",
+    "source": "forestry",
+    "normalized": "Millettia pinnata",
+    "method": "sci",
+    "taxon_id": "t0058550",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "樹杞",
+    "raw_sci": "Ardisia sieboldii Miq.",
+    "source": "forestry",
+    "normalized": "Ardisia sieboldii",
+    "method": "sci",
+    "taxon_id": "t0040235",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "交力坪鐵色",
+    "raw_sci": "Drypetes karapinensis (Hayata) Pax",
+    "source": "forestry",
+    "normalized": "Drypetes karapinensis",
+    "method": "sci",
+    "taxon_id": "t0057294",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "風箱樹",
+    "raw_sci": "Cephalanthus naucleoides DC.",
+    "source": "forestry",
+    "normalized": "Cephalanthus naucleoides",
+    "method": "sci",
+    "taxon_id": "t0058749",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "樟樹",
+    "raw_sci": "Cinnamomum camphora (L.) J.Presl.",
+    "source": "forestry",
+    "normalized": "Cinnamomum camphora",
+    "method": "sci",
+    "taxon_id": "t0040594",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "流蘇樹",
+    "raw_sci": " Chionanthus retusus Lindl. & Paxton",
+    "source": "forestry",
+    "normalized": "Chionanthus retusus",
+    "method": "sci",
+    "taxon_id": "t0052975",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "黃槿",
+    "raw_sci": "Hibiscus tiliaceus L.",
+    "source": "forestry",
+    "normalized": "Hibiscus tiliaceus",
+    "method": "sci",
+    "taxon_id": "t0053938",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "天料木",
+    "raw_sci": " Homalium cochinchinensis (Lour.) Druce",
+    "source": "forestry",
+    "normalized": "Homalium cochinchinensis",
+    "method": "sci",
+    "taxon_id": "t0058021",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "竹柏",
+    "raw_sci": "Nageia nagi (Thunb.) O.Ktze. ",
+    "source": "forestry",
+    "normalized": "Nageia nagi",
+    "method": "sci",
+    "taxon_id": "t0027058",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "田代氏石斑木",
+    "raw_sci": "Rhaphiolepis indica (L.) Lindl. ex Ker var. tashiroi Hayata",
+    "source": "forestry",
+    "normalized": "Rhaphiolepis indica var. tashiroi",
+    "method": "sci",
+    "taxon_id": "t0086970",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "菲島福木",
+    "raw_sci": "Garcinia subelliptica Merr.",
+    "source": "forestry",
+    "normalized": "Garcinia subelliptica",
+    "method": "sci",
+    "taxon_id": "t0053764",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "金新木薑子",
+    "raw_sci": "Neolitsea sericea (Bl.) Koidz. var. aurata (Hayata) Hatus.",
+    "source": "forestry",
+    "normalized": "Neolitsea sericea var. aurata",
+    "method": "sci",
+    "taxon_id": "t0086908",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "瓊崖海棠",
+    "raw_sci": "Calophyllum inophyllum L.",
+    "source": "forestry",
+    "normalized": "Calophyllum inophyllum",
+    "method": "sci",
+    "taxon_id": "t0052787",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣山芙蓉",
+    "raw_sci": "Hibiscus taiwanensis S.Y.Hu",
+    "source": "forestry",
+    "normalized": "Hibiscus taiwanensis",
+    "method": "sci",
+    "taxon_id": "t0053937",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "圓葉冬青",
+    "raw_sci": "Ilex goshiensis Hayata",
+    "source": "forestry",
+    "normalized": "Ilex goshiensis",
+    "method": "sci",
+    "taxon_id": "t0054015",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "四照花",
+    "raw_sci": "Benthamidia japonica (Siebold & Zucc.) H.Hara var. chinensis (Osborn) H.Hara",
+    "source": "forestry",
+    "normalized": "Benthamidia japonica var. chinensis",
+    "method": "sci",
+    "taxon_id": "t0085095",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "羅氏鹽膚木",
+    "raw_sci": "Rhus javanica L. var. roxburghiana (DC.) Rehd. & Wilson",
+    "source": "forestry",
+    "normalized": "Rhus javanica var. roxburghiana",
+    "method": "sci",
+    "taxon_id": "t0086975",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣金絲桃",
+    "raw_sci": "Hypericum formosanum",
+    "source": "forestry",
+    "normalized": "Hypericum formosanum",
+    "method": "sci",
+    "taxon_id": "t0053985",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺灣二葉松",
+    "raw_sci": "Pinus taiwanensis Hayata",
+    "source": "forestry",
+    "normalized": "Pinus taiwanensis",
+    "method": "sci",
+    "taxon_id": "t0054839",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "楝樹",
+    "raw_sci": "Melia azedarach Linn.",
+    "source": "forestry",
+    "normalized": "Melia azedarach",
+    "method": "sci",
+    "taxon_id": "t0054428",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "栓皮櫟",
+    "raw_sci": "Quercus variabilis Blume",
+    "source": "forestry",
+    "normalized": "Quercus variabilis",
+    "method": "sci",
+    "taxon_id": "t0055025",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "月橘",
+    "raw_sci": "Murraya exotica L.",
+    "source": "forestry",
+    "normalized": "Murraya exotica",
+    "method": "sci",
+    "taxon_id": "t0058583",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "土肉桂",
+    "raw_sci": "Cinnamomum osmophloeum Kaneh.",
+    "source": "forestry",
+    "normalized": "Cinnamomum osmophloeum",
+    "method": "sci",
+    "taxon_id": "t0053008",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "青楓",
+    "raw_sci": " Acer serrulatum Hayata",
+    "source": "forestry",
+    "normalized": "Acer serrulatum",
+    "method": "sci",
+    "taxon_id": "t0033570",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "烏來杜鵑",
+    "raw_sci": " Rhododendron kanehirae E.H. Wilson",
+    "source": "forestry",
+    "normalized": "Rhododendron kanehirae",
+    "method": "sci",
+    "taxon_id": "t0055073",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "櫸",
+    "raw_sci": "Zelkova serrata (Thunb.) Makino",
+    "source": "forestry",
+    "normalized": "Zelkova serrata",
+    "method": "sci",
+    "taxon_id": "t0049380",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "厚皮香",
+    "raw_sci": "Ternstroemia gymnanthera (Wight & Arn.) Bedd.",
+    "source": "forestry",
+    "normalized": "Ternstroemia gymnanthera",
+    "method": "sci",
+    "taxon_id": "t0058359",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "豬腳楠",
+    "raw_sci": "Machilus thunbergii Siebold & Zucc.",
+    "source": "forestry",
+    "normalized": "Machilus thunbergii",
+    "method": "sci",
+    "taxon_id": "t0054368",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "大葉羅漢松",
+    "raw_sci": "Podocarpus macrophyllus (Thunb.) Sweet var. macrophyllus",
+    "source": "forestry",
+    "normalized": "Podocarpus macrophyllus var. macrophyllus",
+    "method": "sci",
+    "taxon_id": "t0059048",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "臺東漆",
+    "raw_sci": "Semecarpus gigantifolia Vidal",
+    "source": "forestry",
+    "normalized": "Semecarpus gigantifolia",
+    "method": "sci",
+    "taxon_id": "t0055305",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "倒卵葉楠",
+    "raw_sci": "Machilus obovatifolia (Hayata) Kanehira & Sasaki",
+    "source": "forestry",
+    "normalized": "Machilus obovatifolia",
+    "method": "sci",
+    "taxon_id": "t0074679",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "軟毛柿",
+    "raw_sci": "Diospyros eriantha Champ. ex Benth.",
+    "source": "forestry",
+    "normalized": "Diospyros eriantha",
+    "method": "sci",
+    "taxon_id": "t0053418",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "三星果藤",
+    "raw_sci": "Tristellateia australasiae A.Rich.",
+    "source": "forestry",
+    "normalized": "Tristellateia australasiae",
+    "method": "sci",
+    "taxon_id": "t0055678",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "草海桐",
+    "raw_sci": "Scaevola taccada (Gaertner) Roxb.",
+    "source": "forestry",
+    "normalized": "Scaevola taccada",
+    "method": "sci",
+    "taxon_id": "t0055240",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "灰背櫟",
+    "raw_sci": "Quercus hypophaea Hayata",
+    "source": "forestry",
+    "normalized": "Quercus hypophaea",
+    "method": "sci",
+    "taxon_id": "t0055015",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "厚葉石斑木",
+    "raw_sci": "Rhaphiolepis indica (L.) Lindl. ex Ker var. umbellata (Thunb.) H.Ohashi",
+    "source": "forestry",
+    "normalized": "Rhaphiolepis indica var. umbellata",
+    "method": "sci",
+    "taxon_id": "t0059175",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "冇骨消",
+    "raw_sci": "Sambucus chinensis Lindl.",
+    "source": "forestry",
+    "normalized": "Sambucus chinensis",
+    "method": "sci",
+    "taxon_id": "t0055215",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "無患子",
+    "raw_sci": "Sapindus mukorossii Gaertn.",
+    "source": "forestry",
+    "normalized": "Sapindus mukorossii",
+    "method": "sci",
+    "taxon_id": "t0055225",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "臺灣石楠",
+    "raw_sci": "Photinia lucida (Decne.) C.K.Schneid.",
+    "source": "forestry",
+    "normalized": "Photinia lucida",
+    "method": "sci",
+    "taxon_id": "t0054953",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "印度苦櫧",
+    "raw_sci": "Castanopsis indica (Rox.) A.DC. ",
+    "source": "forestry",
+    "normalized": "Castanopsis indica",
+    "method": "sci",
+    "taxon_id": "t0052890",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "紅淡比",
+    "raw_sci": " Cleyera japonica Thunb.",
+    "source": "forestry",
+    "normalized": "Cleyera japonica",
+    "method": "sci",
+    "taxon_id": "t0053069",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "大王椰子",
+    "raw_sci": "Roystonea regia (H. B. et K.) Cook.",
+    "source": "campus",
+    "normalized": "Roystonea regia",
+    "method": "sci",
+    "taxon_id": "t0055129",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "麵包樹",
+    "raw_sci": "Artocarpus incisa (Thunb.) L. f",
+    "source": "campus",
+    "normalized": "Artocarpus incisa",
+    "method": "sci",
+    "taxon_id": "t0104511",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "小葉欖仁",
+    "raw_sci": "Terminalia mantaly",
+    "source": "campus",
+    "normalized": "Terminalia mantaly",
+    "method": "sci",
+    "taxon_id": "t0055571",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "黃連木",
+    "raw_sci": "Pistacia chinensis Bunge",
+    "source": "campus",
+    "normalized": "Pistacia chinensis",
+    "method": "sci",
+    "taxon_id": "t0054856",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "福木",
+    "raw_sci": "Garcinia subelliptica Merr.",
+    "source": "campus",
+    "normalized": "Garcinia subelliptica",
+    "method": "sci",
+    "taxon_id": "t0053764",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "黑板樹",
+    "raw_sci": "Alstonia scholaris",
+    "source": "campus",
+    "normalized": "Alstonia scholaris",
+    "method": "sci",
+    "taxon_id": "t0060916",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "亞歷山大椰子",
+    "raw_sci": "Archontophoenix alexandrae",
+    "source": "campus",
+    "normalized": "Archontophoenix alexandrae",
+    "method": "sci",
+    "taxon_id": "t0061023",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "肯氏南洋杉",
+    "raw_sci": "Araucaria cunninghamii Sweet",
+    "source": "campus",
+    "normalized": "Araucaria cunninghamii",
+    "method": "sci",
+    "taxon_id": "t0052612",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "檸檬桉",
+    "raw_sci": "Eucalyptus citriodora Hook.",
+    "source": "campus",
+    "normalized": "Eucalyptus citriodora",
+    "method": "sci",
+    "taxon_id": "t0073459",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "印度紫檀",
+    "raw_sci": "Pterocarpus indicus",
+    "source": "campus",
+    "normalized": "Pterocarpus indicus",
+    "method": "sci",
+    "taxon_id": "t0054990",
+    "result": "resolved",
+    "note": "not-accepted"
+  },
+  {
+    "raw_name": "大葉山欖",
+    "raw_sci": "Palaquium formosanum Hay.",
+    "source": "campus",
+    "normalized": "Palaquium formosanum",
+    "method": "sci",
+    "taxon_id": "t0054676",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "豔紫荊",
+    "raw_sci": "Bauhinia ᵡ blakeana Dunn.",
+    "source": "campus",
+    "normalized": "Bauhinia × blakeana",
+    "method": "sci",
+    "taxon_id": "t0040354",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "印度橡膠樹",
+    "raw_sci": "Ficus elastica Roxb.",
+    "source": "campus",
+    "normalized": "Ficus elastica",
+    "method": "sci",
+    "taxon_id": "t0053690",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "染井吉野櫻",
+    "raw_sci": "Prunus ᵡ yedoensis",
+    "source": "campus",
+    "normalized": "Prunus × yedoensis",
+    "method": "sci",
+    "taxon_id": "t0075493",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "墨染櫻",
+    "raw_sci": "Prunus lannesiana var. speciosa cv. Shin-sumizome",
+    "source": "campus",
+    "normalized": "Prunus lannesiana var. speciosa",
+    "method": "sci",
+    "taxon_id": "cv:墨染櫻",
+    "result": "resolved",
+    "note": ""
+  },
+  {
+    "raw_name": "旅人蕉",
+    "raw_sci": "Ravenala madagascariensis",
+    "source": "campus",
+    "normalized": "Ravenala madagascariensis",
+    "method": "sci",
+    "taxon_id": "t0055049",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "洋玉蘭",
+    "raw_sci": "Magnolia grandiflora",
+    "source": "campus",
+    "normalized": "Magnolia grandiflora",
+    "method": "sci",
+    "taxon_id": "t0074696",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "欖仁樹",
+    "raw_sci": "Terminalia catappa Linn.",
+    "source": "campus",
+    "normalized": "Terminalia catappa",
+    "method": "sci",
+    "taxon_id": "t0055570",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "水黃皮",
+    "raw_sci": "Pongamia pinnata",
+    "source": "campus",
+    "normalized": "Pongamia pinnata",
+    "method": "sci",
+    "taxon_id": "t0058550",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "茄苳",
+    "raw_sci": "Bischofia javanica Bl.",
+    "source": "campus",
+    "normalized": "Bischofia javanica",
+    "method": "sci",
+    "taxon_id": "t0040381",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "榔榆",
+    "raw_sci": "Ulmus parvifolia Jacq.",
+    "source": "campus",
+    "normalized": "Ulmus parvifolia",
+    "method": "sci",
+    "taxon_id": "t0055703",
+    "result": "resolved",
+    "note": "accepted"
+  },
+  {
+    "raw_name": "落羽松",
+    "raw_sci": "Taxodium distichum (L.) Rich.",
+    "source": "campus",
+    "normalized": "Taxodium distichum",
+    "method": "sci",
+    "taxon_id": "t0055559",
+    "result": "resolved",
+    "note": "accepted"
+  }
+]

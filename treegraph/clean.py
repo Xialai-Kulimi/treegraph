@@ -26,7 +26,8 @@ class Candidate(TypedDict):
 
 @lru_cache(maxsize=4096)
 def normalize_zh(name: str) -> str:
-    value = TRADITIONAL.convert(name or "").replace("台", "臺")
+    # No OpenCC here: s2tw rewrites valid Traditional names (石栗 -> 石慄, 朴樹 -> 樸樹).
+    value = (name or "").replace("台", "臺")
     return "".join(c for c in value if not c.isspace() and not unicodedata.category(c).startswith("P"))
 
 

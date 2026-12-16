@@ -1,0 +1,7783 @@
+[
+  {
+    "taxon_id": "t0046305",
+    "accepted_name": "Ficus microcarpa",
+    "zh_label": "榕樹",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "正榕"
+    ],
+    "synonyms": [
+      "Ficus microcarpum",
+      "Ficus retusa",
+      "Ficus thonningii"
+    ],
+    "alien_type": "native",
+    "name_author": "L.f.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0040381",
+    "accepted_name": "Bischofia javanica",
+    "zh_label": "茄冬",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "茄苳",
+      "重陽木"
+    ],
+    "synonyms": [
+      "Bischofia javanica var. oblongifolia",
+      "Microelus roeperianus",
+      "Bischofia javanica var. toui",
+      "Stylodiscus trifoliatus",
+      "Bischofia trifoliata",
+      "Phyllanthus gymnanthus",
+      "Bischofia toui",
+      "Bischofia roeperiana",
+      "Bischofia oblongifolia",
+      "Bischofia leptopoda",
+      "Bischofia javanica var. lanceolata",
+      "Bischofia javanica var. genuina",
+      "Bischofia cummingiana",
+      "Andrachne trifoliata",
+      "Andrachne apetala"
+    ],
+    "alien_type": "native",
+    "name_author": "Blume",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Bischofia",
+    "genus_zh": "重陽木屬",
+    "family": "Phyllanthaceae",
+    "family_zh": "葉下珠科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0040594",
+    "accepted_name": "Camphora officinarum",
+    "zh_label": "樟樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "樟",
+      "芳樟",
+      "臭樟"
+    ],
+    "synonyms": [
+      "Cinnamomum camphora",
+      "Cinnamomum camphora var. camphora",
+      "Laurus camphora",
+      "Camphora camphora",
+      "Persea camphora",
+      "Cinnamomum camphora",
+      "Cinnamomum camphora",
+      "Cinnamomum camphora var. nominale subvar. hosyo",
+      "Cinnamomum camphora var. hosyo",
+      "Cinnamomum camphora var. glaucescens",
+      "Cinnamomum camphoroides",
+      "Cinnamomum camphora var. lanata",
+      "Camphora oldhamii",
+      "Camphora officinalis",
+      "Camphora officinarum var. glaucescens",
+      "Cinnamomum nominale var. lanatum",
+      "Cinnamomum camphora var. linaloolifera",
+      "Cinnamomum camphora var. glaucescens",
+      "Cinnamomum camphora var. glaucescens",
+      "Cinnamomum camphora fo. linaloolifera"
+    ],
+    "alien_type": "native",
+    "name_author": "Nees ex Wall.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Camphora",
+    "genus_zh": "樟屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0054279",
+    "accepted_name": "Liquidambar formosana",
+    "zh_label": "楓香",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "楓仔樹"
+    ],
+    "synonyms": [
+      "Liquidambar formosana var. monticola",
+      "Liquidambar tonkinensis",
+      "Liquidambar maximowiczii",
+      "Liquidambar acerifolia"
+    ],
+    "alien_type": "native",
+    "name_author": "Hance",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Liquidambar",
+    "genus_zh": "楓香屬",
+    "family": "Altingiaceae",
+    "family_zh": "蕈樹科",
+    "order": "Saxifragales",
+    "order_zh": "虎耳草目"
+  },
+  {
+    "taxon_id": "t0054151",
+    "accepted_name": "Koelreuteria henryi",
+    "zh_label": "臺灣欒樹",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "苦苓舅",
+      "臺灣欒樹"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Dümmer",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Koelreuteria",
+    "genus_zh": "欒樹屬",
+    "family": "Sapindaceae",
+    "family_zh": "無患子科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0100584",
+    "accepted_name": "Melaleuca cajuputi",
+    "zh_label": "白千層",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "Maton & Sm. ex R.Powell",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Melaleuca",
+    "genus_zh": "白千層屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0060916",
+    "accepted_name": "Alstonia scholaris",
+    "zh_label": "黑板樹",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "糖膠樹"
+    ],
+    "synonyms": [
+      "Echites scholaris"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(L.) R. Br.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Alstonia",
+    "genus_zh": "黑板樹屬",
+    "family": "Apocynaceae",
+    "family_zh": "夾竹桃科",
+    "order": "Gentianales",
+    "order_zh": "龍膽目"
+  },
+  {
+    "taxon_id": "t0055571",
+    "accepted_name": "Terminalia mantaly",
+    "zh_label": "小葉欖仁",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "細葉欖仁"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "H.Perrier",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Terminalia",
+    "genus_zh": "欖仁屬",
+    "family": "Combretaceae",
+    "family_zh": "使君子科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0054161",
+    "accepted_name": "Lagerstroemia speciosa",
+    "zh_label": "大花紫薇",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Lagerstroemia flos-reginae"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Pers.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Lagerstroemia",
+    "genus_zh": "紫薇屬",
+    "family": "Lythraceae",
+    "family_zh": "千屈菜科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0058550",
+    "accepted_name": "Pongamia pinnata",
+    "zh_label": "水黃皮",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Millettia pinnata",
+      "Galedupa pinnata",
+      "Derris indica",
+      "Pongamia mitis",
+      "Robinia mitis",
+      "Pterocarpus flavus",
+      "Pongamia xerocarpa",
+      "Pongamia glabra",
+      "Millettia novo-guineensis",
+      "Galedupa pungum",
+      "Galedupa indica",
+      "Cytisus pinnatus"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Pierre",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pongamia",
+    "genus_zh": "水黃皮屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0054428",
+    "accepted_name": "Melia azedarach",
+    "zh_label": "楝",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "苦楝",
+      "苦楝樹",
+      "苦苓",
+      "楝樹",
+      "森樹"
+    ],
+    "synonyms": [
+      "Melia azedarach var. umbraculifera"
+    ],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Melia",
+    "genus_zh": "楝屬",
+    "family": "Meliaceae",
+    "family_zh": "楝科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0053733",
+    "accepted_name": "Fraxinus griffithii",
+    "zh_label": "白雞油",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "光蠟樹",
+      "光臘樹",
+      "臺灣白蠟樹",
+      "山苦楝"
+    ],
+    "synonyms": [
+      "Fraxinus formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "C.B.Clarke",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Fraxinus",
+    "genus_zh": "梣屬",
+    "family": "Oleaceae",
+    "family_zh": "木犀科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0055129",
+    "accepted_name": "Roystonea regia",
+    "zh_label": "大王椰子",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "王棕"
+    ],
+    "synonyms": [
+      "Euterpe jenmanii",
+      "Euterpe ventricosa",
+      "Oenocarpus regius",
+      "Oreodoxa regia",
+      "Palma elata",
+      "Roystonea elata",
+      "Roystonea floridana",
+      "Roystonea jenmanii",
+      "Roystonea regia var. hondurensis",
+      "Roystonea ventricosa"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Kunth) O.F.Cook",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Roystonea",
+    "genus_zh": "大王椰子屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0040407",
+    "accepted_name": "Bombax ceiba",
+    "zh_label": "木棉",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "斑芝樹"
+    ],
+    "synonyms": [
+      "Bombax malabaricum",
+      "Bombax malabarica",
+      "Salmalia malabarica"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Bombax",
+    "genus_zh": "木棉屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0053692",
+    "accepted_name": "Ficus religiosa",
+    "zh_label": "菩提樹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054969",
+    "accepted_name": "Prunus campanulata",
+    "zh_label": "山櫻花",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "緋寒櫻",
+      "山櫻桃",
+      "臺灣緋櫻",
+      "緋櫻",
+      "鐘花櫻桃",
+      "鐘花櫻"
+    ],
+    "synonyms": [
+      "Cerasus campanulata",
+      "Prunus cerasoides var. campanulata",
+      "Prunus pendula",
+      "Prunus cerasoides",
+      "Cerasus cerasoides"
+    ],
+    "alien_type": "native",
+    "name_author": "Maxim.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Prunus",
+    "genus_zh": "梅屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054162",
+    "accepted_name": "Lagerstroemia indica",
+    "zh_label": "紫薇",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "小花紫薇",
+      "百日紅"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Lagerstroemia",
+    "genus_zh": "紫薇屬",
+    "family": "Lythraceae",
+    "family_zh": "千屈菜科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0058713",
+    "accepted_name": "Peltophorum pterocarpum",
+    "zh_label": "盾柱木",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "雙翅果"
+    ],
+    "synonyms": [
+      "Peltophorum inerme",
+      "Peltophorum ferrugineum"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(DC.) Backer ex K.Heyne",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Peltophorum",
+    "genus_zh": "盾柱木屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0055641",
+    "accepted_name": "Triadica sebifera",
+    "zh_label": "烏桕",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "烏臼",
+      "瓊仔"
+    ],
+    "synonyms": [
+      "Croton sebifer",
+      "Seborium sebiferum",
+      "Excoecaria sebifera",
+      "Stillingfleetia sebifera",
+      "Sapium sebiferum var. dabeshanense",
+      "Carumbium sebiferum",
+      "Sapium sebiferum var. multiracemosum",
+      "Sapium sebiferum var. pendulum",
+      "Stillingia sinensis",
+      "Stillingia sebifera",
+      "Sapium discolor var. wenhsienensis",
+      "Triadica sinensis",
+      "Triadica chinensis",
+      "Seborium chinense",
+      "Sapium sebiferum var. cordatum",
+      "Sapium pleiocarpum",
+      "Sapium chihsinianum",
+      "Croton sebiferum",
+      "Croton macrocarpus",
+      "Sapium sebiferum",
+      "Croton sebiferus"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(L.) Small",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Triadica",
+    "genus_zh": "烏桕屬",
+    "family": "Euphorbiaceae",
+    "family_zh": "大戟科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0073060",
+    "accepted_name": "Cassia fistula",
+    "zh_label": "阿勒勃",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "阿勃勒",
+      "波斯皂莢"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Cassia",
+    "genus_zh": "黃槐屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0074613",
+    "accepted_name": "Livistona chinensis",
+    "zh_label": "蒲葵",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "(Jacq.) R.Br. ex Mart.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Livistona",
+    "genus_zh": "蒲葵屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0054164",
+    "accepted_name": "Lagerstroemia subcostata",
+    "zh_label": "九芎",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "拘那花",
+      "小果紫薇",
+      "猴"
+    ],
+    "synonyms": [
+      "Lagerstroemia unguiculosa",
+      "Lagerstroemia subcosatata var. hirtella"
+    ],
+    "alien_type": "native",
+    "name_author": "Koehne",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Lagerstroemia",
+    "genus_zh": "紫薇屬",
+    "family": "Lythraceae",
+    "family_zh": "千屈菜科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0055703",
+    "accepted_name": "Ulmus parvifolia",
+    "zh_label": "榔榆",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "紅雞油"
+    ],
+    "synonyms": [
+      "Ulmus chinensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Jacq.",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Ulmus",
+    "genus_zh": "榆屬",
+    "family": "Ulmaceae",
+    "family_zh": "榆科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054396",
+    "accepted_name": "Mangifera indica",
+    "zh_label": "芒果",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "檬果"
+    ],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Mangifera",
+    "genus_zh": "芒果屬",
+    "family": "Anacardiaceae",
+    "family_zh": "漆樹科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0049380",
+    "accepted_name": "Zelkova serrata",
+    "zh_label": "櫸",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "雞油",
+      "櫸樹",
+      "櫸榆",
+      "臺灣榆"
+    ],
+    "synonyms": [
+      "Corchorus serratus",
+      "Corchorus serrata",
+      "Zelkova formosana",
+      "Zelkova tarokoensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Thunb.) Makino",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Zelkova",
+    "genus_zh": "櫸屬",
+    "family": "Ulmaceae",
+    "family_zh": "榆科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0053763",
+    "accepted_name": "Garcinia multiflora",
+    "zh_label": "恆春福木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山桔子",
+      "福木",
+      "木竹子"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Champ. ex Benth.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Garcinia",
+    "genus_zh": "福木屬",
+    "family": "Clusiaceae",
+    "family_zh": "藤黃科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0054856",
+    "accepted_name": "Pistacia chinensis",
+    "zh_label": "黃連木",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "爛心木"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Bunge",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pistacia",
+    "genus_zh": "黃連木屬",
+    "family": "Anacardiaceae",
+    "family_zh": "漆樹科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0046293",
+    "accepted_name": "Ficus benjamina",
+    "zh_label": "白榕",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "垂榕",
+      "白肉榕"
+    ],
+    "synonyms": [
+      "Ficus nitida",
+      "Ficus cuspidato-caudata",
+      "Urostigma benjaminum"
+    ],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0027059",
+    "accepted_name": "Podocarpus costalis",
+    "zh_label": "蘭嶼羅漢松",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Nageia costalis",
+      "Podocarpus costalis var. taiwanensis"
+    ],
+    "alien_type": "native",
+    "name_author": "C.Presl",
+    "redlist": "NCR",
+    "rank": "Species",
+    "genus": "Podocarpus",
+    "genus_zh": "羅漢松屬",
+    "family": "Podocarpaceae",
+    "family_zh": "羅漢松科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0054990",
+    "accepted_name": "Pterocarpus indica",
+    "zh_label": "印度紫檀",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "花梨木"
+    ],
+    "synonyms": [
+      "Pterocarpus indicus",
+      "Pterocarpus draco",
+      "Lingoum indicum",
+      "Lingoum echinatum",
+      "Pterocarpus zollingeri",
+      "Pterocarpus wallichii",
+      "Pterocarpus vidalianus",
+      "Pterocarpus pubescens",
+      "Pterocarpus papuanus",
+      "Pterocarpus pallidus",
+      "Pterocarpus obtusatus",
+      "Pterocarpus klemmei",
+      "Pterocarpus echinata",
+      "Pterocarpus carolinensis",
+      "Pterocarpus blancoi",
+      "Lingoum saxatile",
+      "Lingoum rubrum"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "Willd.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Pterocarpus",
+    "genus_zh": "紫檀屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0069518",
+    "accepted_name": "Tabebuia pentaphylla",
+    "zh_label": "洋紅風鈴木",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "巴拉圭風鈴木"
+    ],
+    "synonyms": [
+      "Bignonia pentaphylla"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Hemsl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Tabebuia",
+    "genus_zh": "黃鐘木屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0052988",
+    "accepted_name": "Ceiba speciosa",
+    "zh_label": "美人樹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "絲木棉",
+      "美麗異木棉",
+      "酒瓶木棉"
+    ],
+    "synonyms": [
+      "Chorisia speciosa"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(A.St.-Hil., A.Juss. & Cambess.) Ravenna",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Ceiba",
+    "genus_zh": "爪哇木棉屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0055570",
+    "accepted_name": "Terminalia catappa",
+    "zh_label": "欖仁",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "欖仁樹"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Terminalia",
+    "genus_zh": "欖仁屬",
+    "family": "Combretaceae",
+    "family_zh": "使君子科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0075267",
+    "accepted_name": "Phoenix roebelenii",
+    "zh_label": "羅比親王海棗",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "軟葉刺葵"
+    ],
+    "synonyms": [
+      "Phoenix humilis var. loureiri"
+    ],
+    "alien_type": "cultured",
+    "name_author": "Royle",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Phoenix",
+    "genus_zh": "海棗屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0053690",
+    "accepted_name": "Ficus elastica",
+    "zh_label": "印度橡膠樹",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "緬榕"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Roxb. ex Hornem.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0052991",
+    "accepted_name": "Chrysalidocarpus lutescens",
+    "zh_label": "黃椰子",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Dypsis lutescens"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "H.Wendl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Chrysalidocarpus",
+    "genus_zh": "散尾葵屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0103659",
+    "accepted_name": "Elaeocarpus sylvestris",
+    "zh_label": "杜英",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Adenodus sylvestris",
+      "Prunus elliptica",
+      "Elaeocarpus ellipticus"
+    ],
+    "alien_type": "native",
+    "name_author": "(Lour.) Poir.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Elaeocarpus",
+    "genus_zh": "杜英屬",
+    "family": "Elaeocarpaceae",
+    "family_zh": "杜英科",
+    "order": "Oxalidales",
+    "order_zh": "酢漿草目"
+  },
+  {
+    "taxon_id": "t0055413",
+    "accepted_name": "Spathodea campanulata",
+    "zh_label": "火焰木",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "火燄木"
+    ],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "P.Beauv.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Spathodea",
+    "genus_zh": "火焰木屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0069516",
+    "accepted_name": "Tabebuia impetiginosa",
+    "zh_label": "風鈴木",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Tecoma impetiginosa"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Mart. ex DC.) Standl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Tabebuia",
+    "genus_zh": "黃鐘木屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0033570",
+    "accepted_name": "Acer serrulatum",
+    "zh_label": "青楓",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣五裂槭",
+      "中原氏掌葉槭"
+    ],
+    "synonyms": [
+      "Acer oliverianum subsp. formosanum",
+      "Acer oliverianum var. nakaharai",
+      "Acer oliverianum var. microcarpum",
+      "Acer serrulatus"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Acer",
+    "genus_zh": "楓屬",
+    "family": "Sapindaceae",
+    "family_zh": "無患子科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0040354",
+    "accepted_name": "Bauhinia × blakeana",
+    "zh_label": "豔紫荊",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "香港櫻花",
+      "艷紫荊"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Dunn",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Bauhinia",
+    "genus_zh": "羊蹄甲屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0058249",
+    "accepted_name": "Senna siamea",
+    "zh_label": "鐵刀木",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Senna sumatrana",
+      "Cassia arayatensis",
+      "Cassia siamea",
+      "Chamaefistula gigantea",
+      "Cassia sumatrana",
+      "Cassia siamea var. puberula",
+      "Cassia gigantea",
+      "Cassia florida",
+      "Cassia arborea"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Lam.) H.S.Irwin & Barneby",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Senna",
+    "genus_zh": "黃槐屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0053309",
+    "accepted_name": "Delonix regia",
+    "zh_label": "鳳凰木",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Poinciana regia",
+      "Delonix regia var. genuina",
+      "Delonix regia var. flavida"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Bojer ex Hook.) Raf.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Delonix",
+    "genus_zh": "鳳凰木屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0054676",
+    "accepted_name": "Palaquium formosanum",
+    "zh_label": "大葉山欖",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣膠木"
+    ],
+    "synonyms": [
+      "Croixia formosana",
+      "Palaquium polyandrum",
+      "Palaquium paucivenosum",
+      "Palaquium hayatae"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Palaquium",
+    "genus_zh": "膠木屬",
+    "family": "Sapotaceae",
+    "family_zh": "山欖科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0054025",
+    "accepted_name": "Ilex rotunda",
+    "zh_label": "鐵冬青",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "救必應"
+    ],
+    "synonyms": [
+      "Ilex rotunda var. microcarpa"
+    ],
+    "alien_type": "native",
+    "name_author": "Thunb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ilex",
+    "genus_zh": "冬青屬",
+    "family": "Aquifoliaceae",
+    "family_zh": "冬青科",
+    "order": "Aquifoliales",
+    "order_zh": "冬青目"
+  },
+  {
+    "taxon_id": "t0060823",
+    "accepted_name": "Adansonia digitata",
+    "zh_label": "猢猻木",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "猴麵包樹"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Adansonia",
+    "genus_zh": "猴麵包樹屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0058482",
+    "accepted_name": "Macaranga tanarius",
+    "zh_label": "血桐",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "流血樹"
+    ],
+    "synonyms": [
+      "Macaranga tomentosa",
+      "Mappa tanarius",
+      "Macaranga tanarius var. tomentosa",
+      "Rottlera tanarius",
+      "Tanarius glaber",
+      "Rottlera tomentosa",
+      "Ricinus tanarius",
+      "Mappa tomentosa",
+      "Mappa moluccana",
+      "Macaranga vulcanica",
+      "Macaranga tanarius var. glabra",
+      "Macaranga tanarius var. genuina",
+      "Macaranga molliuscula",
+      "Croton lacciferus"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Müll. Arg.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Macaranga",
+    "genus_zh": "血桐屬",
+    "family": "Euphorbiaceae",
+    "family_zh": "大戟科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0055196",
+    "accepted_name": "Salix warburgii",
+    "zh_label": "水柳",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [],
+    "synonyms": [
+      "Pleiarina warburgii",
+      "Salix glandulosa var. warburgii"
+    ],
+    "alien_type": "native",
+    "name_author": "Seemen",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Salix",
+    "genus_zh": "柳屬",
+    "family": "Salicaceae",
+    "family_zh": "楊柳科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0087651",
+    "accepted_name": "Juniperus chinensis 'Kaizuka'",
+    "zh_label": "龍柏",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Juniperus chinensis fo. kaizuca",
+      "Juniperus chinensis var. kaizuka"
+    ],
+    "alien_type": "cultured",
+    "name_author": null,
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Juniperus",
+    "genus_zh": "刺柏屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0055491",
+    "accepted_name": "Swietenia mahagoni",
+    "zh_label": "桃花心木",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "小葉桃花心木"
+    ],
+    "synonyms": [
+      "Cedrela mahagoni",
+      "Swietenia mahogoni"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(L.) Jacq.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Swietenia",
+    "genus_zh": "桃花心木屬",
+    "family": "Meliaceae",
+    "family_zh": "楝科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0040466",
+    "accepted_name": "Broussonetia papyrifera",
+    "zh_label": "構樹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鹿仔樹"
+    ],
+    "synonyms": [
+      "Papyrius papyriferus",
+      "Morus papyrifera",
+      "Smithiodendron artocarpioideum"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) L'Hér. ex Vent.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Broussonetia",
+    "genus_zh": "構樹屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0055225",
+    "accepted_name": "Sapindus mukorossi",
+    "zh_label": "無患子",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "黃目子"
+    ],
+    "synonyms": [
+      "Sapindus saponaria",
+      "Sapindus mukorossii"
+    ],
+    "alien_type": "native",
+    "name_author": "Gaertn.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Sapindus",
+    "genus_zh": "無患子屬",
+    "family": "Sapindaceae",
+    "family_zh": "無患子科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0100565",
+    "accepted_name": "Magnolia compressa",
+    "zh_label": "烏心石",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Michelia compressa"
+    ],
+    "alien_type": "native",
+    "name_author": "Maxim.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Magnolia",
+    "genus_zh": "木蘭屬",
+    "family": "Magnoliaceae",
+    "family_zh": "木蘭科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0069515",
+    "accepted_name": "Handroanthus chrysanthus",
+    "zh_label": "黃花風鈴木",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "伊培樹",
+      "黃金風鈴木"
+    ],
+    "synonyms": [
+      "Bignonia chrysantha",
+      "Tabebuia chrysantha"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Jacq.) S.O.Grose",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Handroanthus",
+    "genus_zh": "風鈴木屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0058497",
+    "accepted_name": "Magnolia compressa var. lanyuensis",
+    "zh_label": "蘭嶼烏心石",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "鼠刺含笑",
+      "臺灣含笑"
+    ],
+    "synonyms": [
+      "Michelia compressa var. lanyuensis",
+      "Michelia parviflora",
+      "Michelia cumingii",
+      "Michelia compressa var. macrantha",
+      "Michelia iteophylla"
+    ],
+    "alien_type": "native",
+    "name_author": "(S.Y.Lu) Chien F.Chen",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Magnolia",
+    "genus_zh": "木蘭屬",
+    "family": "Magnoliaceae",
+    "family_zh": "木蘭科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0053601",
+    "accepted_name": "Erythrina variegata",
+    "zh_label": "刺桐",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "龍牙花",
+      "納塔爾刺桐",
+      "雞公樹",
+      "梯枯"
+    ],
+    "synonyms": [
+      "Corallodendron spathaceum",
+      "Corallodendron orientale",
+      "Erythrina orientalis",
+      "Erythrina variegata var. orientalis",
+      "Erythrina indica var. orientalis",
+      "Corallodendron divaricatum",
+      "Erythrina alba",
+      "Erythrina indica var. alba",
+      "Erythrina indica",
+      "Tetradapa javanorum",
+      "Gelala litorea",
+      "Gelala alba",
+      "Erythrina spathacea",
+      "Erythrina rostrata",
+      "Erythrina picta",
+      "Erythrina phlebocarpa",
+      "Erythrina parcellii",
+      "Erythrina parcelli",
+      "Erythrina mysorensis",
+      "Erythrina marmorata",
+      "Erythrina loureirii",
+      "Erythrina loureiri",
+      "Erythrina loueiri",
+      "Erythrina lobulata",
+      "Erythrina lithosperma",
+      "Erythrina indica var. fastigiata",
+      "Erythrina divaricata",
+      "Erythrina corallodendron var. orientalis",
+      "Erythrina carnea",
+      "Erythrina boninensis",
+      "Chirocalyx pictus",
+      "Chirocalyx indicus",
+      "Chirocalyx divaricatus",
+      "Chirocalyx candolleanus"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Erythrina",
+    "genus_zh": "刺桐屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0053395",
+    "accepted_name": "Dimocarpus longan",
+    "zh_label": "龍眼",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "桂圓",
+      "龍眼"
+    ],
+    "synonyms": [
+      "Euphoria longan",
+      "Euphoria longana"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "Lour.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Dimocarpus",
+    "genus_zh": "龍眼屬",
+    "family": "Sapindaceae",
+    "family_zh": "無患子科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0046317",
+    "accepted_name": "Ficus superba var. japonica",
+    "zh_label": "雀榕",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鳥榕",
+      "山榕",
+      "鳥屎榕",
+      "赤榕"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Miq.",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054499",
+    "accepted_name": "Morus alba",
+    "zh_label": "桑樹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "桑",
+      "家桑",
+      "黃桑",
+      "白桑"
+    ],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Morus",
+    "genus_zh": "桑屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0053606",
+    "accepted_name": "Eucalyptus robusta",
+    "zh_label": "大葉桉",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "有加利"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Sm.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Eucalyptus",
+    "genus_zh": "桉屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0054450",
+    "accepted_name": "Magnolia × alba",
+    "zh_label": "白玉蘭",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "白蘭花",
+      "玉蘭"
+    ],
+    "synonyms": [
+      "Michelia × alba"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(DC.) Figlar",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Magnolia",
+    "genus_zh": "木蘭屬",
+    "family": "Magnoliaceae",
+    "family_zh": "木蘭科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0073251",
+    "accepted_name": "Cinnamomum burmannii",
+    "zh_label": "陰香",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "(Nees & T.Nees) Blume",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Cinnamomum",
+    "genus_zh": "肉桂屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0075566",
+    "accepted_name": "Quercus glauca",
+    "zh_label": "青剛櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鐵椆",
+      "校欑",
+      "白校讚"
+    ],
+    "synonyms": [
+      "Cyclobalanopsis amamiana",
+      "Quercus lotungensis",
+      "Cyclobalanopsis vibrayana",
+      "Quercus longipes",
+      "Quercus bambusifolia",
+      "Cyclobalanopsis glauca"
+    ],
+    "alien_type": "native",
+    "name_author": "Thunb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Quercus",
+    "genus_zh": "櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0059102",
+    "accepted_name": "Prunus mume",
+    "zh_label": "梅",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "梅仔"
+    ],
+    "synonyms": [
+      "Armeniaca mume",
+      "Prunopsis mume",
+      "Prunus mume var. tonsa",
+      "Prunus mume var. formosana"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Siebold) Siebold & Zucc.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Prunus",
+    "genus_zh": "梅屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0055530",
+    "accepted_name": "Syzygium samarangense",
+    "zh_label": "蓮霧",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "蓮霧",
+      "爪哇蒲桃"
+    ],
+    "synonyms": [
+      "Myrtus samarangensis",
+      "Jambosa javanica",
+      "Jambosa samarangensis",
+      "Eugenia samarangensis",
+      "Myrtus javanica",
+      "Syzygium samarangense var. parviflorum",
+      "Eugenia javanica",
+      "Eugenia javanica var. roxburghiana",
+      "Eugenia javanica var. parviflora"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Blume) Merr. & L.M.Perry",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Syzygium",
+    "genus_zh": "赤楠屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0052937",
+    "accepted_name": "Cerbera manghas",
+    "zh_label": "海檬果",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山檨仔"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Cerbera",
+    "genus_zh": "海檬果屬",
+    "family": "Apocynaceae",
+    "family_zh": "夾竹桃科",
+    "order": "Gentianales",
+    "order_zh": "龍膽目"
+  },
+  {
+    "taxon_id": "t0053498",
+    "accepted_name": "Elaeocarpus serratus",
+    "zh_label": "錫蘭橄欖",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鋸葉杜英"
+    ],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Elaeocarpus",
+    "genus_zh": "杜英屬",
+    "family": "Elaeocarpaceae",
+    "family_zh": "杜英科",
+    "order": "Oxalidales",
+    "order_zh": "酢漿草目"
+  },
+  {
+    "taxon_id": "t0055490",
+    "accepted_name": "Swietenia macrophylla",
+    "zh_label": "大葉桃花心木",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "King",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Swietenia",
+    "genus_zh": "桃花心木屬",
+    "family": "Meliaceae",
+    "family_zh": "楝科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0075339",
+    "accepted_name": "Pittosporum tobira",
+    "zh_label": "海桐",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Pittosporum makinoi",
+      "Pittosporum tobira var. calvescens"
+    ],
+    "alien_type": "native",
+    "name_author": "(Thunb.) W.T. Aiton",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pittosporum",
+    "genus_zh": "海桐屬",
+    "family": "Pittosporaceae",
+    "family_zh": "海桐科",
+    "order": "Apiales",
+    "order_zh": "繖形目"
+  },
+  {
+    "taxon_id": "t0054366",
+    "accepted_name": "Machilus japonica var. kusanoi",
+    "zh_label": "大葉楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "楠仔"
+    ],
+    "synonyms": [
+      "Machilus kusanoi",
+      "Persea kusanoi"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) J.C.Liao",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Machilus",
+    "genus_zh": "楨楠屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0054888",
+    "accepted_name": "Plumeria rubra",
+    "zh_label": "雞蛋花",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "緬梔"
+    ],
+    "synonyms": [
+      "Plumeria acutifolia",
+      "Plumeria tricolor"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Plumeria",
+    "genus_zh": "緬梔屬",
+    "family": "Apocynaceae",
+    "family_zh": "夾竹桃科",
+    "order": "Gentianales",
+    "order_zh": "龍膽目"
+  },
+  {
+    "taxon_id": "t0040356",
+    "accepted_name": "Bauhinia variegata",
+    "zh_label": "羊蹄甲",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "白花羊紫荊",
+      "白花羊蹄甲"
+    ],
+    "synonyms": [
+      "Bauhinia alba",
+      "Bauhinia decora",
+      "Bauhinia variegata var. candida",
+      "Bauhinia chinensis",
+      "Phanera variegata",
+      "Bauhinia variegata var. chinensis"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Bauhinia",
+    "genus_zh": "羊蹄甲屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0052894",
+    "accepted_name": "Casuarina equisetifolia",
+    "zh_label": "木麻黃",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "木賊葉木麻黃"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Casuarina",
+    "genus_zh": "木麻黃屬",
+    "family": "Casuarinaceae",
+    "family_zh": "木麻黃科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0053392",
+    "accepted_name": "Dillenia indica",
+    "zh_label": "第倫桃",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Dillenia",
+    "genus_zh": "五椏果屬",
+    "family": "Dilleniaceae",
+    "family_zh": "第倫桃科",
+    "order": "Dilleniales",
+    "order_zh": "第倫桃目"
+  },
+  {
+    "taxon_id": "t0040224",
+    "accepted_name": "Araucaria columnaris",
+    "zh_label": "小葉南洋杉",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Cupressus columnaris"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(G.Forst.) Hook.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Araucaria",
+    "genus_zh": "南洋杉屬",
+    "family": "Araucariaceae",
+    "family_zh": "南洋杉科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0075302",
+    "accepted_name": "Pinus elliottii",
+    "zh_label": "濕地松",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "溼地松"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Engelm.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Pinus",
+    "genus_zh": "松屬",
+    "family": "Pinaceae",
+    "family_zh": "松科",
+    "order": "Pinales",
+    "order_zh": "松目"
+  },
+  {
+    "taxon_id": "t0074451",
+    "accepted_name": "Kigelia pinnata",
+    "zh_label": "臘腸樹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "蠟腸樹"
+    ],
+    "synonyms": [
+      "Crescentia pinnata"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Jacq.) DC.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Kigelia",
+    "genus_zh": "臘腸樹屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0074696",
+    "accepted_name": "Magnolia grandiflora",
+    "zh_label": "洋玉蘭",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "荷花玉蘭"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Magnolia",
+    "genus_zh": "木蘭屬",
+    "family": "Magnoliaceae",
+    "family_zh": "木蘭科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0058988",
+    "accepted_name": "Phoenix hanceana",
+    "zh_label": "臺灣海棗",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣海棗",
+      "桄榔"
+    ],
+    "synonyms": [
+      "Phoenix humilis var. hanceana",
+      "Phoenix pygmaea",
+      "Phoenix humilis",
+      "Phoenix hanceana var. philippinensis",
+      "Phoenix hanceana var. formosana",
+      "Phoenix formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "Schaedtler",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Phoenix",
+    "genus_zh": "海棗屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0040355",
+    "accepted_name": "Bauhinia purpurea",
+    "zh_label": "洋紫荊",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "羊蹄甲"
+    ],
+    "synonyms": [
+      "Caspareopsis purpurea",
+      "Phanera purpurea",
+      "Bauhinia violacea",
+      "Bauhinia triandra",
+      "Bauhinia rosea",
+      "Bauhinia purpurea var. violacea",
+      "Bauhinia purpurea var. corneri",
+      "Bauhinia platyphylla",
+      "Bauhinia coromandeliana",
+      "Bauhinia castrata"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Bauhinia",
+    "genus_zh": "羊蹄甲屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0053008",
+    "accepted_name": "Cinnamomum osmophloeum",
+    "zh_label": "土肉桂",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "假肉桂"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Kaneh.",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Cinnamomum",
+    "genus_zh": "肉桂屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0054842",
+    "accepted_name": "Pinus thunbergii",
+    "zh_label": "黑松",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "日本黑松"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Parl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Pinus",
+    "genus_zh": "松屬",
+    "family": "Pinaceae",
+    "family_zh": "松科",
+    "order": "Pinales",
+    "order_zh": "松目"
+  },
+  {
+    "taxon_id": "t0061023",
+    "accepted_name": "Archontophoenix alexandrae",
+    "zh_label": "亞力山大椰子",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "亞歷山大椰子"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "(F.Muell.) Wendl. & Drude",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Archontophoenix",
+    "genus_zh": null,
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0054753",
+    "accepted_name": "Persea americana",
+    "zh_label": "酪梨",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "樟梨"
+    ],
+    "synonyms": [
+      "Laurus persea",
+      "Persea americana var. americana",
+      "Persea americana var. drymifolia",
+      "Persea americana var. guatemalensis",
+      "Persea americana var. nubigena",
+      "Persea gratissima",
+      "Persea nubigena",
+      "Persea nubigena var. guatemalensis",
+      "Persea persea"
+    ],
+    "alien_type": "cultured",
+    "name_author": "Mill.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Persea",
+    "genus_zh": "鱷梨屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0027058",
+    "accepted_name": "Nageia nagi",
+    "zh_label": "竹柏",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山杉"
+    ],
+    "synonyms": [
+      "Myrica nagi",
+      "Nageia grandifolia",
+      "Podocarpus formosensis var. koshuensis",
+      "Podocarpus japonicus",
+      "Podocarpus koshunensis",
+      "Nageia cuspidata",
+      "Agathis veitchii",
+      "Nageia formosensis",
+      "Dammara veitchii",
+      "Nageia nagi var. formosensis",
+      "Decussocarpus nagi",
+      "Nageia nankoensis",
+      "Podocarpus nagi var. caesius",
+      "Nageia caesia",
+      "Nageia nagi var. koshuensis",
+      "Decussocarpus nagi var. formosensis",
+      "Podocarpus ovatus",
+      "Podocarpus nagi var. ovatus",
+      "Podocarpus formosensis",
+      "Podocarpus nagi",
+      "Podocarpus nankoensis",
+      "Podocarpus nagi var. koshunensis",
+      "Podocarpus nageia",
+      "Podocarpus grandifolius",
+      "Podocarpus cuspidatus",
+      "Podocarpus caesius",
+      "Nageia ovata",
+      "Podocarpus koshuensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Thunb.) Kuntze",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Nageia",
+    "genus_zh": "竹柏屬",
+    "family": "Podocarpaceae",
+    "family_zh": "羅漢松科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0052681",
+    "accepted_name": "Averrhoa carambola",
+    "zh_label": "楊桃",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "五斂子"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Averrhoa",
+    "genus_zh": "陽桃屬",
+    "family": "Oxalidaceae",
+    "family_zh": "酢漿草科",
+    "order": "Oxalidales",
+    "order_zh": "酢漿草目"
+  },
+  {
+    "taxon_id": "t0057495",
+    "accepted_name": "Washingtonia filifera",
+    "zh_label": "華盛頓椰子",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Brahea dulcis",
+      "Brahea filamentosa",
+      "Brahea filifera",
+      "Livistona filamentosa",
+      "Neowashingtonia filamentosa",
+      "Neowashingtonia filifera",
+      "Pritchardia filamentosa",
+      "Pritchardia filifera",
+      "Washingtonia filamentosa",
+      "Washingtonia filifera var. microsperma",
+      "Washingtonia filifera var. typica"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Linden ex André) H. Wendl. ex de Bary",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Washingtonia",
+    "genus_zh": "華盛頓棕櫚屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0055525",
+    "accepted_name": "Syzygium formosanum",
+    "zh_label": "臺灣赤楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣赤楠"
+    ],
+    "synonyms": [
+      "Eugenia formosana",
+      "Syzygium acutisepalum",
+      "Eugenia acutisepala"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Mori",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Syzygium",
+    "genus_zh": "赤楠屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0040238",
+    "accepted_name": "Areca catechu",
+    "zh_label": "檳榔",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "菁仔"
+    ],
+    "synonyms": [
+      "Sublimia areca",
+      "Areca nigra",
+      "Areca hortensis",
+      "Areca himalayana",
+      "Areca faufel",
+      "Areca cathechu"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Areca",
+    "genus_zh": "檳榔屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0121664",
+    "accepted_name": "Pittosporum pentandrum var. formosanum",
+    "zh_label": "臺灣海桐",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Pittosporum formosanum",
+      "Pittosporum pentandrum var. hainanense",
+      "Pittosporum formosanum var. hainanense"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Zhi Y.Zhang & Turland",
+    "redlist": null,
+    "rank": "Variety",
+    "genus": "Pittosporum",
+    "genus_zh": "海桐屬",
+    "family": "Pittosporaceae",
+    "family_zh": "海桐科",
+    "order": "Apiales",
+    "order_zh": "繖形目"
+  },
+  {
+    "taxon_id": "t0046316",
+    "accepted_name": "Ficus septica",
+    "zh_label": "稜果榕",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "大冇榕",
+      "常綠榕",
+      "大冇樹",
+      "大葉榕",
+      "蜊仔葉",
+      "豬母乳舅"
+    ],
+    "synonyms": [
+      "Ficus hauili",
+      "Ficus oldhamii",
+      "Ficus leucantatoma",
+      "Ficus kaukauensis",
+      "Ficus hauilii"
+    ],
+    "alien_type": "native",
+    "name_author": "Burm.f.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054660",
+    "accepted_name": "Osmanthus fragrans",
+    "zh_label": "木犀",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "桂花",
+      "巖桂"
+    ],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "Lour.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Osmanthus",
+    "genus_zh": "木犀屬",
+    "family": "Oleaceae",
+    "family_zh": "木犀科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0076030",
+    "accepted_name": "Sterculia foetida",
+    "zh_label": "掌葉蘋婆",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "裂葉蘋婆"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Sterculia",
+    "genus_zh": "蘋婆屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0054982",
+    "accepted_name": "Psidium guajava",
+    "zh_label": "番石榴",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "拔仔"
+    ],
+    "synonyms": [
+      "Psidium guajava var. minor",
+      "Psidium guajava var. cujavillum",
+      "Psidium pumilum var. guadalupense",
+      "Guajava pyrifera",
+      "Psidium pyriferum var. glabrum",
+      "Myrtus guajava",
+      "Myrtus guajava var. pyrifera",
+      "Guajava pumila",
+      "Syzygium ellipticum",
+      "Psidium vulgare",
+      "Psidium sapidissimum",
+      "Psidium pyriferum",
+      "Psidium pumilum",
+      "Psidium prostratum",
+      "Psidium pomiferum",
+      "Psidium intermedium",
+      "Psidium igatemyense",
+      "Psidium fragrans",
+      "Psidium cujavus",
+      "Psidium cujavillus",
+      "Psidium aromaticum",
+      "Psidium angustifolium"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Psidium",
+    "genus_zh": "番石榴屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0054406",
+    "accepted_name": "Hyophorbe lagenicaulis",
+    "zh_label": "酒瓶椰子",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Mascarena lagenicaulis"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.H.Bailey) H.E.Moore",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Hyophorbe",
+    "genus_zh": "酒瓶椰子屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0054283",
+    "accepted_name": "Litchi chinensis",
+    "zh_label": "荔枝",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "離枝"
+    ],
+    "synonyms": [
+      "Nephelium litchi",
+      "Dimocarpus litchi",
+      "Litchi litchi"
+    ],
+    "alien_type": "cultured",
+    "name_author": "Sonn.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Litchi",
+    "genus_zh": "荔枝屬",
+    "family": "Sapindaceae",
+    "family_zh": "無患子科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0069669",
+    "accepted_name": "Trema orientalis",
+    "zh_label": "山黃麻",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Trema orientale",
+      "Celtis orientalis"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Blume",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Trema",
+    "genus_zh": "山黃麻屬",
+    "family": "Cannabaceae",
+    "family_zh": "大麻科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0052612",
+    "accepted_name": "Araucaria cunninghamii",
+    "zh_label": "肯氏南洋杉",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Mudie",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Araucaria",
+    "genus_zh": "南洋杉屬",
+    "family": "Araucariaceae",
+    "family_zh": "南洋杉科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0086698",
+    "accepted_name": "Cleyera japonica var. morii",
+    "zh_label": "森氏紅淡比",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [],
+    "synonyms": [
+      "Eurya ochnacea var. morii",
+      "Sakakia morii"
+    ],
+    "alien_type": "native",
+    "name_author": "(Yamam.) Masam.",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Cleyera",
+    "genus_zh": "紅淡比屬",
+    "family": "Pentaphylacaceae",
+    "family_zh": "五列木科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0055606",
+    "accepted_name": "Platycladus orientalis",
+    "zh_label": "側柏",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "扁柏"
+    ],
+    "synonyms": [
+      "Thuja orientalis"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Franco",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Platycladus",
+    "genus_zh": null,
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0100833",
+    "accepted_name": "Phoenix dactylifera",
+    "zh_label": "海棗",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Phoenix",
+    "genus_zh": "海棗屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0040269",
+    "accepted_name": "Artocarpus treculianus",
+    "zh_label": "麵包樹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Artocarpus ovatifolius",
+      "Artocarpus ovatifolius var. dolichostachys"
+    ],
+    "alien_type": "native",
+    "name_author": "Elmer",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Artocarpus",
+    "genus_zh": "波羅蜜屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0055559",
+    "accepted_name": "Taxodium distichum",
+    "zh_label": "落羽松",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "美國水松"
+    ],
+    "synonyms": [
+      "Cupressus disticha"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Rich.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Taxodium",
+    "genus_zh": "落羽松屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0054369",
+    "accepted_name": "Machilus zuihoensis",
+    "zh_label": "香楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "瑞芳楠"
+    ],
+    "synonyms": [
+      "Persea zuihoensis",
+      "Machilus longisepala",
+      "Machilus longipaniculata"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Machilus",
+    "genus_zh": "楨楠屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0074343",
+    "accepted_name": "Hyophorbe verschaffeltii",
+    "zh_label": "棍棒椰子",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Mascarena verschaffeltii"
+    ],
+    "alien_type": "cultured",
+    "name_author": "H.Wendl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Hyophorbe",
+    "genus_zh": "酒瓶椰子屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0054221",
+    "accepted_name": "Leucaena leucocephala",
+    "zh_label": "銀合歡",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "灰金合歡",
+      "白合歡"
+    ],
+    "synonyms": [
+      "Mimosa leucocephala",
+      "Acacia leucocephala",
+      "Leucaena glauca"
+    ],
+    "alien_type": "invasive",
+    "name_author": "(Lam.) de Wit",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Leucaena",
+    "genus_zh": "銀合歡屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0086587",
+    "accepted_name": "Acer buergerianum subsp. formosanum",
+    "zh_label": "臺灣三角楓",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣三角楓"
+    ],
+    "synonyms": [
+      "Acer albopurpurascens var. formosanum",
+      "Acer buergerianum var. formosanum",
+      "Acer trifidum var. formosanum",
+      "Acer trifidum var. formosanum"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata ex Koidz.) A.E.Murray & Lauener",
+    "redlist": "NCR",
+    "rank": "Subspecies",
+    "genus": "Acer",
+    "genus_zh": "楓屬",
+    "family": "Sapindaceae",
+    "family_zh": "無患子科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0054523",
+    "accepted_name": "Myrica rubra",
+    "zh_label": "楊梅",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "樹梅"
+    ],
+    "synonyms": [
+      "Morella rubra",
+      "Myrica rubra var. acuminata"
+    ],
+    "alien_type": "native",
+    "name_author": "(Lour.) Siebold & Zucc.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Myrica",
+    "genus_zh": "楊梅屬",
+    "family": "Myricaceae",
+    "family_zh": "楊梅科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0058359",
+    "accepted_name": "Ternstroemia gymnanthera",
+    "zh_label": "厚皮香",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Cleyera gymnanthera",
+      "Hoferia japonica",
+      "Ternstroemia parvifolia",
+      "Ternstroemia pseudomicrophylla"
+    ],
+    "alien_type": "native",
+    "name_author": "(Wight & Arn.) Bedd.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ternstroemia",
+    "genus_zh": "厚皮香屬",
+    "family": "Pentaphylacaceae",
+    "family_zh": "五列木科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0053691",
+    "accepted_name": "Ficus lyrata",
+    "zh_label": "琴葉榕",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "提琴葉榕"
+    ],
+    "synonyms": [
+      "Ficus pandurata"
+    ],
+    "alien_type": "cultured",
+    "name_author": "Warb.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054368",
+    "accepted_name": "Machilus thunbergii",
+    "zh_label": "豬腳楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "紅楠"
+    ],
+    "synonyms": [
+      "Machilus thunbergii var. kwashotensis",
+      "Persea arisanensis",
+      "Machilus taiwanensis",
+      "Persea thunbergii",
+      "Machilus arisanensis",
+      "Machilus thunbergii var. trochodendroides",
+      "Machilus nanshoensis",
+      "Machilus macrophylla var. arisanensis",
+      "Machilus kwashotensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Siebold & Zucc.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Machilus",
+    "genus_zh": "楨楠屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0053292",
+    "accepted_name": "Dalbergia sissoo",
+    "zh_label": "印度黃檀",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "茶檀"
+    ],
+    "synonyms": [
+      "Amerimnon sissoo"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "Roxb. ex DC.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Dalbergia",
+    "genus_zh": "黃檀屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0040347",
+    "accepted_name": "Barringtonia racemosa",
+    "zh_label": "水茄冬",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "穗花棋盤腳",
+      "水茄苳",
+      "穗花棋盤腳樹",
+      "細葉棋盤腳樹",
+      "玉蕊"
+    ],
+    "synonyms": [
+      "Eugenia racemosa",
+      "Barringtonia rosata",
+      "Barringtonia ceramensis",
+      "Megadendron pallidum",
+      "Barringtonia terrestris",
+      "Barringtonia inclyta",
+      "Barringtonia apiculata",
+      "Barringtonia celebesensis",
+      "Barringtonia obtusangula",
+      "Barringtonia rumphiana",
+      "Stravadium rubrum",
+      "Stravadium racemosum",
+      "Stravadium obtusangulum",
+      "Stravadium album",
+      "Michelia timorensis",
+      "Michelia rosata",
+      "Michelia racemosa",
+      "Michelia ceylanica",
+      "Michelia apiculata",
+      "Menichea rosata",
+      "Megadendron ambiguum",
+      "Huttum racemosum",
+      "Butonica terrestris",
+      "Butonica rumphiana",
+      "Butonica rosata",
+      "Butonica racemosa",
+      "Butonica inclyta",
+      "Butonica ceylanica",
+      "Butonica caffra",
+      "Butonica apiculata",
+      "Butonica alba",
+      "Barringtonia timorensis",
+      "Barringtonia stravadium",
+      "Barringtonia salomonensis",
+      "Barringtonia rosaria",
+      "Barringtonia racemosa var. subcuneata",
+      "Barringtonia racemosa var. procera",
+      "Barringtonia racemosa var. minor",
+      "Barringtonia racemosa var. elongata",
+      "Barringtonia pallida",
+      "Barringtonia longiracemosa",
+      "Barringtonia lageniformis",
+      "Barringtonia excelsa",
+      "Barringtonia elongata",
+      "Barringtonia ceylanica",
+      "Barringtonia caffra"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Spreng.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Barringtonia",
+    "genus_zh": "棋盤腳樹屬",
+    "family": "Lecythidaceae",
+    "family_zh": "玉蕊科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0054325",
+    "accepted_name": "Pouteria campechiana",
+    "zh_label": "蛋黃果",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "仙桃"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "(Kunth) Baehni",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Pouteria",
+    "genus_zh": "桃欖屬",
+    "family": "Sapotaceae",
+    "family_zh": "山欖科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0046127",
+    "accepted_name": "Heptapleurum heptaphyllum",
+    "zh_label": "江某",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鵝掌柴",
+      "鴨麻爪",
+      "鴨腳木",
+      "鴨母樹",
+      "八葉五加"
+    ],
+    "synonyms": [
+      "Sciodaphyllum heptaphyllum",
+      "Aralia heptaphylla",
+      "Paratropia cantoniensis",
+      "Schefflera rubriflora",
+      "Schefflera octophylla",
+      "Schefflera heptaphylla",
+      "Schefflera choganhensis",
+      "Heptapleurum octophyllum",
+      "Aralia octophylla",
+      "Aralia octonata",
+      "Agalma octophyllum",
+      "Agalma lutchuense",
+      "Heptapleurum rubriflorum",
+      "Schefflera atrifoliata",
+      "Vitis heptaphylla"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Y.F.Deng",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Heptapleurum",
+    "genus_zh": null,
+    "family": "Araliaceae",
+    "family_zh": "五加科",
+    "order": "Apiales",
+    "order_zh": "繖形目"
+  },
+  {
+    "taxon_id": "t0123762",
+    "accepted_name": "Radermachera hainanensis",
+    "zh_label": "海南山菜豆",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "海南菜豆樹"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Merr.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Radermachera",
+    "genus_zh": "山菜豆屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0074407",
+    "accepted_name": "Jacaranda acutifolia",
+    "zh_label": "藍花楹",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "巴西紫葳"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Bonpl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Jacaranda",
+    "genus_zh": "藍花楹屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0054386",
+    "accepted_name": "Malpighia glabra",
+    "zh_label": "黃褥花",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "大果黃褥花",
+      "亮葉金虎尾"
+    ],
+    "synonyms": [
+      "Malpighia emarginata",
+      "Malpighia punicifolia"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Malpighia",
+    "genus_zh": "黃褥花屬",
+    "family": "Malpighiaceae",
+    "family_zh": "黃褥花科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0046322",
+    "accepted_name": "Ficus virgata",
+    "zh_label": "白肉榕",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "島榕"
+    ],
+    "synonyms": [
+      "Ficus virgata var. philippinensis",
+      "Ficus philippinensis fo. magnifica",
+      "Ficus philippinensis fo. setibracteata",
+      "Ficus trematocarpa",
+      "Ficus setibracteata",
+      "Ficus pinkiana",
+      "Ficus philippinensis",
+      "Ficus magnifica",
+      "Ficus inaequifolia",
+      "Ficus firmula",
+      "Ficus esmeralda",
+      "Ficus decaisneana"
+    ],
+    "alien_type": "native",
+    "name_author": "Reinw. ex Blume",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0053079",
+    "accepted_name": "Cocos nucifera",
+    "zh_label": "可可椰子",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "椰瓢"
+    ],
+    "synonyms": [
+      "Calappa nucifera",
+      "Palma cocos",
+      "Cocos nucifera var. synphyllica",
+      "Cocos nana",
+      "Cocos indica"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Cocos",
+    "genus_zh": "椰子屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0052637",
+    "accepted_name": "Artocarpus heterophyllus",
+    "zh_label": "波羅蜜",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "波羅蜜",
+      "波羅蜜樹",
+      "天波羅"
+    ],
+    "synonyms": [
+      "Artocarpus integrifolius"
+    ],
+    "alien_type": "cultured",
+    "name_author": "Lam.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Artocarpus",
+    "genus_zh": "波羅蜜屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0073268",
+    "accepted_name": "Citrus ponki",
+    "zh_label": "柑橘",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Yu. Tanaka",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Citrus",
+    "genus_zh": "柑橘屬",
+    "family": "Rutaceae",
+    "family_zh": "芸香科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0040521",
+    "accepted_name": "Butia capitata",
+    "zh_label": "凍子椰子",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Butia bonnetii",
+      "Butia capitata subsp. eucapitata",
+      "Butia capitata var. rubra",
+      "Butia leiospatha",
+      "Calappa capitata",
+      "Calappa leiospatha",
+      "Cocos capitata",
+      "Cocos leiospatha",
+      "Cocos leiospatha var. angustifolia",
+      "Syagrus capitata"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Mart.) Becc.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Butia",
+    "genus_zh": "凍子椰子屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0053585",
+    "accepted_name": "Eriobotrya japonica",
+    "zh_label": "枇杷",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Mespilus japonica"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Thunb.) Lindl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Eriobotrya",
+    "genus_zh": "枇杷屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0052616",
+    "accepted_name": "Ardisia squamulosa",
+    "zh_label": "春不老",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "春不老"
+    ],
+    "synonyms": [],
+    "alien_type": "naturalized",
+    "name_author": "C.Presl",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Ardisia",
+    "genus_zh": "紫金牛屬",
+    "family": "Primulaceae",
+    "family_zh": "報春花科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0069773",
+    "accepted_name": "Veitchia merrillii",
+    "zh_label": "馬尼拉椰子",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "(Becc.) H.E.Moore",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Veitchia",
+    "genus_zh": "馬尼拉椰子屬",
+    "family": "Arecaceae",
+    "family_zh": "棕櫚科",
+    "order": "Arecales",
+    "order_zh": "棕櫚目"
+  },
+  {
+    "taxon_id": "t0058404",
+    "accepted_name": "Toona sinensis",
+    "zh_label": "香椿",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Surenus serrulata",
+      "Toona glabra",
+      "Surenus sinensis",
+      "Toona sinensis var. hupehana",
+      "Mioptrila odorata",
+      "Surenus glabra",
+      "Toona serrulata",
+      "Toona sinensis var. schensiana",
+      "Toona serrata",
+      "Cedrela serrata",
+      "Cedrela sinensis",
+      "Toona sinensis var. grandis",
+      "Toona microcarpa var. grandifolia",
+      "Toona microcarpa var. denticulata",
+      "Cedrela sinensis var. schensiana",
+      "Cedrela sinensis var. lanceolata",
+      "Cedrela sinensis var. hupehana",
+      "Cedrela serrulata",
+      "Cedrela serrata var. puberula",
+      "Cedrela longifolia var. kumaona",
+      "Cedrela longiflora",
+      "Cedrela glabra",
+      "Cedrela chinensis",
+      "Ailanthus flavescens"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(A. Juss.) M. Roem.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Toona",
+    "genus_zh": "香椿屬",
+    "family": "Meliaceae",
+    "family_zh": "楝科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0053442",
+    "accepted_name": "Dracaena fragrans",
+    "zh_label": "巴西鐵樹",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "香龍血樹"
+    ],
+    "synonyms": [
+      "Aletris fragrans",
+      "Draco fragrans",
+      "Sansevieria fragrans",
+      "Pleomele fragrans",
+      "Pleomele smithii",
+      "Dracaena latifolia fo. rothiana",
+      "Dracaena fragrans fo. wacheana",
+      "Pleomele deremensis",
+      "Cordyline fragrans",
+      "Dracaena fragrans var. massangeana",
+      "Pleomele ugandensis",
+      "Dracaena fragrans var. victoria",
+      "Dracaena broomfieldii",
+      "Dracaena deremensis",
+      "Dracaena victoria",
+      "Dracaena ugandensis",
+      "Dracaena steudneri var. kilimandscharica",
+      "Dracaena smithii",
+      "Dracaena massangeana",
+      "Dracaena lindenii",
+      "Dracaena janssensii",
+      "Dracaena ensifolia var. greigii",
+      "Dracaena deremensis var. warneckei",
+      "Dracaena deisteliana",
+      "Dracaena butayei",
+      "Dracaena broomfieldii var. superba",
+      "Dracaena aureolus",
+      "Dracaena albanensis",
+      "Aloe fragrantissima"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Ker Gawl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Dracaena",
+    "genus_zh": "龍血樹屬",
+    "family": "Asparagaceae",
+    "family_zh": "天門冬科",
+    "order": "Asparagales",
+    "order_zh": "天門冬目"
+  },
+  {
+    "taxon_id": "t0033549",
+    "accepted_name": "Acacia confusa",
+    "zh_label": "相思樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "相思仔"
+    ],
+    "synonyms": [
+      "Racosperma confusum",
+      "Acacia confusa var. inamurae",
+      "Acacia confusa var. inamurai"
+    ],
+    "alien_type": "native",
+    "name_author": "Merr.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Acacia",
+    "genus_zh": "相思樹屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0059175",
+    "accepted_name": "Rhaphiolepis indica var. umbellata",
+    "zh_label": "厚葉石斑木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "革葉石斑木",
+      "繖花石斑木"
+    ],
+    "synonyms": [
+      "Rhaphiolepis umbellata",
+      "Rhaphiolepis indica var. integerrima",
+      "Rhaphiolepis umbellata fo. ovata",
+      "Rhaphiolepis ovata",
+      "Rhaphiolepis integerrima",
+      "Rhaphiolepis mertensii",
+      "Mespilus sieboldii",
+      "Laurus umbellata",
+      "Rhaphiolepis integerrima var. mertensii",
+      "Rhaphiolepis japonica var. intergerrima",
+      "Rhaphiolepis umbellata var. integerrima"
+    ],
+    "alien_type": "cultured",
+    "name_author": "H.Ohashi",
+    "redlist": "NNT",
+    "rank": "Variety",
+    "genus": "Rhaphiolepis",
+    "genus_zh": "石斑木屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0052784",
+    "accepted_name": "Calocedrus macrolepis var. formosana",
+    "zh_label": "臺灣肖楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣肖楠",
+      "黃肉仔",
+      "臺灣翠柏",
+      "肖楠"
+    ],
+    "synonyms": [
+      "Libocedrus formosana",
+      "Libocedrus macrolepis var. formosana",
+      "Heyderia formosana",
+      "Calocedrus formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "(Florin) W.C.Cheng & L.K.Fu",
+    "redlist": "NVU",
+    "rank": "Variety",
+    "genus": "Calocedrus",
+    "genus_zh": "肖楠屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0055527",
+    "accepted_name": "Syzygium jambos",
+    "zh_label": "蒲桃",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "香果"
+    ],
+    "synonyms": [
+      "Eugenia jambos",
+      "Jambosa malaccensis fo. cericarpa",
+      "Jambosa jambos",
+      "Syzygium monanthum",
+      "Eugenia jambos var. sylvatica",
+      "Syzygium jambos var. sylvaticum",
+      "Eugenia malaccensis fo. cericarpa",
+      "Syzygium jambos var. linearilimbum",
+      "Plinia jambos",
+      "Myrtus jambos",
+      "Syzygium merrillii",
+      "Jambosa vulgaris",
+      "Jambosa palembanica",
+      "Eugenia vulgaris",
+      "Eugenia monantha",
+      "Eugenia jambosa",
+      "Eugenia jamboides",
+      "Eugenia decora"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(L.) Alston",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Syzygium",
+    "genus_zh": "赤楠屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0031390",
+    "accepted_name": "Ostracion cubicum",
+    "zh_label": "粒突箱魨",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "木瓜",
+      "箱河魨",
+      "海牛港"
+    ],
+    "synonyms": [
+      "Ostracion cubicus",
+      "Ostracion argus",
+      "Ostracion tuberculatus"
+    ],
+    "alien_type": "native",
+    "name_author": "Linnaeus, 1758",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Ostracion",
+    "genus_zh": "箱魨屬",
+    "family": "Ostraciidae",
+    "family_zh": "箱魨科",
+    "order": "Tetraodontiformes",
+    "order_zh": "魨形目"
+  },
+  {
+    "taxon_id": "t0053033",
+    "accepted_name": "Citrus limon",
+    "zh_label": "檸檬",
+    "cultivar_of": null,
+    "sources": [
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Citrus medica var. limon"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(L.) Osbeck",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Citrus",
+    "genus_zh": "柑橘屬",
+    "family": "Rutaceae",
+    "family_zh": "芸香科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0052787",
+    "accepted_name": "Calophyllum inophyllum",
+    "zh_label": "瓊崖海棠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "胡桐",
+      "瓊崖海棠樹",
+      "紅厚殼"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Calophyllum",
+    "genus_zh": "胡桐屬",
+    "family": "Calophyllaceae",
+    "family_zh": "胡桐科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0053417",
+    "accepted_name": "Diospyros ferrea",
+    "zh_label": "象牙樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "象牙柿",
+      "烏皮石柃",
+      "烏皮石苓"
+    ],
+    "synonyms": [
+      "Diospyros egbert-walkeri",
+      "Ehretia ferrea",
+      "Diospyros sandwicensis var. ovalis",
+      "Diospyros sandwicensis var. frameata",
+      "Diospyros ferrea subsp. sandwicensis",
+      "Diospyros sandwicensis var. elliptica",
+      "Maba buxifolia",
+      "Diospyros sandwicensis var. toppingii",
+      "Diospyros sandwicensis var. kokeensis",
+      "Diospyros sandwicensis var. sclerophylla",
+      "Diospyros sandwicensis var. rotundata",
+      "Diospyros ferrea var. pubescens",
+      "Diospyros sandwicensis var. obtusa",
+      "Diospyros sandwicensis var. rugosa",
+      "Diospyros sandwicensis var. wiebkei",
+      "Diospyros sandwicensis var. wailauensis",
+      "Diospyros sandwicensis var. kauaiensis",
+      "Diospyros sandwicensis var. oahuensis",
+      "Diospyros sandwicensis var. miloliensis",
+      "Diospyros sandwicensis",
+      "Diospyros sandwicensis var. lanaiensis",
+      "Diospyros sandwicensis var. pubescens",
+      "Diospyros sandwicensis var. puberula",
+      "Diospyros ferrea var. toppingii",
+      "Diospyros ferrea var. kauaiensis",
+      "Diospyros ferrea var. degeneri"
+    ],
+    "alien_type": "native",
+    "name_author": "(Willd.) Bakh.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Diospyros",
+    "genus_zh": "柿樹屬",
+    "family": "Ebenaceae",
+    "family_zh": "柿樹科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0072986",
+    "accepted_name": "Callistemon viminalis",
+    "zh_label": "串錢柳",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "垂枝瓶刷子樹"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "(Soland.) Cheel.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Callistemon",
+    "genus_zh": "瓶刷子樹屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0054953",
+    "accepted_name": "Photinia lucida",
+    "zh_label": "臺灣石楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣石楠",
+      "蝦尾"
+    ],
+    "synonyms": [
+      "Pourthiaea lucida",
+      "Pourthiaea formosana",
+      "Photinia villosa var. formosana",
+      "Photinia taiwanensis",
+      "Pourthiaea benthamiana"
+    ],
+    "alien_type": "native",
+    "name_author": "(Decne.) C.K.Schneid.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Photinia",
+    "genus_zh": "石楠屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0073459",
+    "accepted_name": "Eucalyptus maculata var. citriodora",
+    "zh_label": "檸檬桉",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "檸檬香桉樹",
+      "油桉樹"
+    ],
+    "synonyms": [
+      "Corymbia citriodora",
+      "Eucalyptus citriodora"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(Hook.) F.M.Bailey",
+    "redlist": null,
+    "rank": "Variety",
+    "genus": "Eucalyptus",
+    "genus_zh": "桉屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0053867",
+    "accepted_name": "Grevillea robusta",
+    "zh_label": "銀樺",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "A.Cunn. ex R.Br.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Grevillea",
+    "genus_zh": "銀樺屬",
+    "family": "Proteaceae",
+    "family_zh": "山龍眼科",
+    "order": "Proteales",
+    "order_zh": "山龍眼目"
+  },
+  {
+    "taxon_id": "t0058583",
+    "accepted_name": "Murraya paniculata",
+    "zh_label": "月橘",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "千里香",
+      "九裡香",
+      "十里香"
+    ],
+    "synonyms": [
+      "Murraya exotica",
+      "Chalcas exotica",
+      "Murraya paniculata var. paniculata",
+      "Chalcas paniculata",
+      "Camunium exoticum",
+      "Murraya paniculata var. exotica",
+      "Murraya paniculata var. exotica",
+      "Murraya amoena",
+      "Murraya odorata",
+      "Murraya scandens"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Jack",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Murraya",
+    "genus_zh": "月橘屬",
+    "family": "Rutaceae",
+    "family_zh": "芸香科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0053069",
+    "accepted_name": "Cleyera japonica",
+    "zh_label": "紅淡比",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Thunb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Cleyera",
+    "genus_zh": "紅淡比屬",
+    "family": "Pentaphylacaceae",
+    "family_zh": "五列木科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0054840",
+    "accepted_name": "Pinus morrisonicola",
+    "zh_label": "臺灣五葉松",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣五葉松",
+      "玉山松",
+      "短毛松",
+      "山松柏"
+    ],
+    "synonyms": [
+      "Pinus parviflora var. morrisonicola",
+      "Pinus uyematsui",
+      "Pinus formosana",
+      "Pinus uyemaysui"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pinus",
+    "genus_zh": "松屬",
+    "family": "Pinaceae",
+    "family_zh": "松科",
+    "order": "Pinales",
+    "order_zh": "松目"
+  },
+  {
+    "taxon_id": "t0040235",
+    "accepted_name": "Ardisia sieboldii",
+    "zh_label": "樹杞",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "多枝紫金牛"
+    ],
+    "synonyms": [
+      "Bladhia sieboldii",
+      "Tinus sieboldii"
+    ],
+    "alien_type": "native",
+    "name_author": "Miq.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ardisia",
+    "genus_zh": "紫金牛屬",
+    "family": "Primulaceae",
+    "family_zh": "報春花科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0049291",
+    "accepted_name": "Viburnum odoratissimum",
+    "zh_label": "珊瑚樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Viburnum awabuki"
+    ],
+    "alien_type": "native",
+    "name_author": "Ker Gawl.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Viburnum",
+    "genus_zh": "莢迷屬",
+    "family": "Adoxaceae",
+    "family_zh": "五福花科",
+    "order": "Dipsacales",
+    "order_zh": "川續斷目"
+  },
+  {
+    "taxon_id": "t0033677",
+    "accepted_name": "Albizia lebbeck",
+    "zh_label": "大葉合歡",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "緬甸合歡"
+    ],
+    "synonyms": [
+      "Mimosa lebbeck",
+      "Feuilleea lebbeck",
+      "Albizia lebbek",
+      "Acacia lebbek",
+      "Acacia speciosa",
+      "Acacia lebbeck",
+      "Pithecellobium splitgerberianum",
+      "Mimosa sirissa",
+      "Mimosa lebbek",
+      "Inga leucoxylon",
+      "Inga borbonica",
+      "Albizia lebbeck var. rostrata",
+      "Albizia lebbeck var. pubescens",
+      "Albizia lebbeck var. leucoxylon",
+      "Albizia latifolia",
+      "Acacia macrophylla"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "(L.) Benth.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Albizia",
+    "genus_zh": "合歡屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0055049",
+    "accepted_name": "Ravenala madagascariensis",
+    "zh_label": "旅人蕉",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "旅人木"
+    ],
+    "synonyms": [
+      "Urania ravenala",
+      "Urania madagascariensis",
+      "Heliconia ravenala"
+    ],
+    "alien_type": "cultured",
+    "name_author": "Sonn.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Ravenala",
+    "genus_zh": "蕉屬",
+    "family": "Strelitziaceae",
+    "family_zh": "旅人蕉科",
+    "order": "Zingiberales",
+    "order_zh": "薑目"
+  },
+  {
+    "taxon_id": "t0040179",
+    "accepted_name": "Annona squamosa",
+    "zh_label": "番荔枝",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "釋迦"
+    ],
+    "synonyms": [
+      "Xylopicron glabrum",
+      "Guanabanus squamosus",
+      "Xylopia frutescens",
+      "Xylopia glabra",
+      "Annona forskahlii",
+      "Annona cinerea",
+      "Annona asiatica"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Annona",
+    "genus_zh": "番荔枝屬",
+    "family": "Annonaceae",
+    "family_zh": "番荔枝科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0053006",
+    "accepted_name": "Cinnamomum kotoense",
+    "zh_label": "蘭嶼肉桂",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Kaneh. & Sasaki",
+    "redlist": "NCR",
+    "rank": "Species",
+    "genus": "Cinnamomum",
+    "genus_zh": "肉桂屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0054839",
+    "accepted_name": "Pinus taiwanensis",
+    "zh_label": "臺灣二葉松",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣二葉松",
+      "黃山松",
+      "琉球松"
+    ],
+    "synonyms": [
+      "Pinus luchuensis subsp. taiwanensis",
+      "Pinus brevispica"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pinus",
+    "genus_zh": "松屬",
+    "family": "Pinaceae",
+    "family_zh": "松科",
+    "order": "Pinales",
+    "order_zh": "松目"
+  },
+  {
+    "taxon_id": "t0058749",
+    "accepted_name": "Cephalanthus tetrandrus",
+    "zh_label": "風箱樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "珠花樹"
+    ],
+    "synonyms": [
+      "Cephalanthus occidentalis var. angustifolius",
+      "Cephalanthus tetrandra",
+      "Nauclea tetrandra",
+      "Cephalanthus occidentalis",
+      "Cephalanthus naucleoides",
+      "Cephalanthus monas"
+    ],
+    "alien_type": "native",
+    "name_author": "(Roxb.) Ridsdale & Bakh.f.",
+    "redlist": "NCR",
+    "rank": "Species",
+    "genus": "Cephalanthus",
+    "genus_zh": "風箱樹屬",
+    "family": "Rubiaceae",
+    "family_zh": "茜草科",
+    "order": "Gentianales",
+    "order_zh": "龍膽目"
+  },
+  {
+    "taxon_id": "t0053938",
+    "accepted_name": "Hibiscus tiliaceus",
+    "zh_label": "黃槿",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "粿葉"
+    ],
+    "synonyms": [
+      "Pariti tiliaceum",
+      "Pariti grande"
+    ],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Hibiscus",
+    "genus_zh": "木槿屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0055027",
+    "accepted_name": "Radermachera sinica",
+    "zh_label": "山菜豆",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "菜豆樹"
+    ],
+    "synonyms": [
+      "Stereospermum sinicum",
+      "Radermachia sinica",
+      "Radermachera tonkinensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hance) Hemsl.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Radermachera",
+    "genus_zh": "山菜豆屬",
+    "family": "Bignoniaceae",
+    "family_zh": "紫葳科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0055305",
+    "accepted_name": "Semecarpus gigantifolia",
+    "zh_label": "臺東漆樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺東漆樹",
+      "臺東漆"
+    ],
+    "synonyms": [
+      "Semecarpus gigantifolius",
+      "Semecarpus vernicifera"
+    ],
+    "alien_type": "native",
+    "name_author": "S.Vidal",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Semecarpus",
+    "genus_zh": "大果漆樹",
+    "family": "Anacardiaceae",
+    "family_zh": "漆樹科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0053818",
+    "accepted_name": "Ginkgo biloba",
+    "zh_label": "銀杏",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Ginkgo biloba fo. aurea",
+      "Ginkgo biloba fo. microsperma",
+      "Ginkgo biloba fo. parvifolia",
+      "Ginkgo biloba fo. pendula",
+      "Ginkgo biloba var. epiphylla",
+      "Ginkgo biloba var. fastigiata",
+      "Ginkgo biloba var. laciniata",
+      "Ginkgo biloba var. variegata",
+      "Ginkgo macrophylla",
+      "Pterophyllus salisburiensis",
+      "Pterophyllus salisburiensis subsp. aurea",
+      "Salisburia adiantifolia",
+      "Salisburia adiantifolia var. laciniata",
+      "Salisburia adiantifolia var. pendula",
+      "Salisburia adiantifolia var. variegata",
+      "Salisburia biloba",
+      "Salisburia ginkgo",
+      "Salisburia macrophylla"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Ginkgo",
+    "genus_zh": "銀杏屬",
+    "family": "Ginkgoaceae",
+    "family_zh": "銀杏科",
+    "order": "Ginkgoales",
+    "order_zh": "銀杏目"
+  },
+  {
+    "taxon_id": "t0053153",
+    "accepted_name": "Crateva adansonii subsp. formosensis",
+    "zh_label": "魚木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣魚木",
+      "三腳鱉"
+    ],
+    "synonyms": [
+      "Crateva formosensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Jacobs",
+    "redlist": "NLC",
+    "rank": "Subspecies",
+    "genus": "Crateva",
+    "genus_zh": "魚木屬",
+    "family": "Capparaceae",
+    "family_zh": "山柑科",
+    "order": "Brassicales",
+    "order_zh": "十字花目"
+  },
+  {
+    "taxon_id": "t0074435",
+    "accepted_name": "Juniperus chinensis",
+    "zh_label": "圓柏",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Sabina chinensis",
+      "Juniperus thunbergii",
+      "Juniperus cernua",
+      "Juniperus japonica"
+    ],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Juniperus",
+    "genus_zh": "刺柏屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0040422",
+    "accepted_name": "Bougainvillea spectabilis",
+    "zh_label": "九重葛",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "南美紫茉莉",
+      "龜花"
+    ],
+    "synonyms": [
+      "Bougainvillea brasiliensis"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "Willd.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Bougainvillea",
+    "genus_zh": "葉子花屬",
+    "family": "Nyctaginaceae",
+    "family_zh": "紫茉莉科",
+    "order": "Caryophyllales",
+    "order_zh": "石竹目"
+  },
+  {
+    "taxon_id": "t0053418",
+    "accepted_name": "Diospyros eriantha",
+    "zh_label": "軟毛柿",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "烏材柿"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Champ. ex Benth.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Diospyros",
+    "genus_zh": "柿樹屬",
+    "family": "Ebenaceae",
+    "family_zh": "柿樹科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0102043",
+    "accepted_name": "Camphora kanahirae",
+    "zh_label": "牛樟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "樟牛",
+      "冇樟"
+    ],
+    "synonyms": [
+      "Cinnamomum kanehirae",
+      "Cinnamomum kanahirai",
+      "Cinnamomum micranthum fo. kanehirae",
+      "Cinnamomum kanehirai",
+      "Cinnamomum kanahirae",
+      "Cinnamomum micranthum fo. kanahirae"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) K.F.Chung & C.L.Hsieh",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Camphora",
+    "genus_zh": "樟屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0069841",
+    "accepted_name": "Zanthoxylum ailanthoides",
+    "zh_label": "食茱萸",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "紅刺楤"
+    ],
+    "synonyms": [
+      "Fagara emarginella",
+      "Fagara hemsleyana",
+      "Fagara ailanthoides",
+      "Zanthoxylum hemsleyanum",
+      "Zanthoxylum emarginellum"
+    ],
+    "alien_type": "native",
+    "name_author": "Siebold & Zucc.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Zanthoxylum",
+    "genus_zh": "花椒屬",
+    "family": "Rutaceae",
+    "family_zh": "芸香科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0055521",
+    "accepted_name": "Syzygium acuminatissimum",
+    "zh_label": "賽赤楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "taipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "肖蒲桃"
+    ],
+    "synonyms": [
+      "Myrtus acuminatissima",
+      "Acmena acuminatissima",
+      "Eugenia cumingiana",
+      "Eugenia cuspidato-obovata",
+      "Syzygium cuspidato-obovatum"
+    ],
+    "alien_type": "native",
+    "name_author": "(Blume) DC.",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Syzygium",
+    "genus_zh": "赤楠屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0074436",
+    "accepted_name": "Juniperus formosana",
+    "zh_label": "刺柏",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Juniperus",
+    "genus_zh": "刺柏屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0033675",
+    "accepted_name": "Albizia julibrissin",
+    "zh_label": "合歡",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "絨花樹"
+    ],
+    "synonyms": [
+      "Sericandra julibrissin",
+      "Albizia nemu",
+      "Feuilleea julibrissin",
+      "Mimosa julibrissin",
+      "Acacia julibrissin",
+      "Mimosa speciosa",
+      "Albizzia julibrissin"
+    ],
+    "alien_type": "native",
+    "name_author": "Durazz.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Albizia",
+    "genus_zh": "合歡屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0028443",
+    "accepted_name": "Uranoscopus affinis",
+    "zh_label": "細斑瞻星魚",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "紫鰧",
+      "寡鱗鰧",
+      "少鱗鰧",
+      "大頭丁",
+      "眼鏡魚",
+      "含笑",
+      "向天虎",
+      "寡鱗瞻星魚",
+      "土佐鰧",
+      "土佐瞻星魚"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Cuvier, 1829",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Uranoscopus",
+    "genus_zh": "鰧屬",
+    "family": "Uranoscopidae",
+    "family_zh": "鰧科",
+    "order": "Labriformes",
+    "order_zh": "隆頭魚目"
+  },
+  {
+    "taxon_id": "t0053082",
+    "accepted_name": "Coffea arabica",
+    "zh_label": "咖啡",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "咖啡樹",
+      "阿拉伯咖啡"
+    ],
+    "synonyms": [
+      "Coffea arabica var. mokka",
+      "Coffea arabica var. angustifolia",
+      "Coffea arabica var. rotundifolia",
+      "Coffea arabica var. murta",
+      "Coffea arabica var. erecta",
+      "Coffea arabica var. bourbon",
+      "Coffea arabica var. pendula",
+      "Coffea bourbonica",
+      "Coffea arabica var. bullata",
+      "Coffea arabica var. variegata",
+      "Coffea arabica var. purpurascens",
+      "Coffea arabica var. columnaris",
+      "Coffea arabica var. sundana",
+      "Coffea arabica var. amarella",
+      "Coffea arabica var. monosperma",
+      "Coffea arabica var. maragogype",
+      "Coffea arabica var. straminea",
+      "Coffea arabica var. typica",
+      "Coffea vulgaris",
+      "Coffea sundana",
+      "Coffea moka",
+      "Coffea laurifolia",
+      "Coffea corymbulosa",
+      "Coffea arabica var. pubescens",
+      "Coffea arabica var. polysperma",
+      "Coffea arabica var. myrtifolia",
+      "Coffea arabica var. longistipulata",
+      "Coffea arabica var. latifolia",
+      "Coffea arabica var. cultoides",
+      "Coffea arabica var. culta",
+      "Coffea arabica var. brevistipulata",
+      "Coffea arabica fo. abyssinica"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Coffea",
+    "genus_zh": "咖啡屬",
+    "family": "Rubiaceae",
+    "family_zh": "茜草科",
+    "order": "Gentianales",
+    "order_zh": "龍膽目"
+  },
+  {
+    "taxon_id": "t0053189",
+    "accepted_name": "Cryptocarya concinna",
+    "zh_label": "土楠",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "海南厚殼桂",
+      "南海厚殼桂",
+      "黃果厚殼桂",
+      "小西氏厚殼桂"
+    ],
+    "synonyms": [
+      "Cryptocarya microcarpa",
+      "Cryptocarya lenticellata",
+      "Cryptocarya konishii"
+    ],
+    "alien_type": "native",
+    "name_author": "Hance",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Cryptocarya",
+    "genus_zh": "厚殼桂屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0054862",
+    "accepted_name": "Planchonella obovata",
+    "zh_label": "樹青",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山欖",
+      "山欖樹青"
+    ],
+    "synonyms": [
+      "Sersalisia obovata",
+      "Planchonella clarkeana",
+      "Sapota obovata",
+      "Planchonella nodosa",
+      "Pouteria obovata",
+      "Planchonella lanceolata",
+      "Planchonella chrysophylla",
+      "Sideroxylon philippense",
+      "Pouteria glabra",
+      "Sideroxylon merrillii",
+      "Planchonella javensis",
+      "Planchonella kingiana var. andamanica",
+      "Planchonella glabra",
+      "Sideroxylon ferrugineum",
+      "Planchonella indica",
+      "Planchonella bancana",
+      "Sersalisia ferruginea",
+      "Sersalisia liukiuensis",
+      "Planchonella ferruginea",
+      "Planchonella attenuata",
+      "Pouteria obovata var. dubia",
+      "Planchonella kingiana",
+      "Sideroxylon obovatum",
+      "Sideroxylon undulatum",
+      "Sideroxylon timorense",
+      "Sideroxylon obovatum var. ceramense",
+      "Sideroxylon novoguineense",
+      "Sideroxylon nodosum",
+      "Sideroxylon liukiuense",
+      "Sideroxylon lanceolatum",
+      "Sideroxylon javense",
+      "Sideroxylon indicum",
+      "Sideroxylon glomeratum",
+      "Sideroxylon glabrum",
+      "Sideroxylon dubium",
+      "Sideroxylon coriaceum",
+      "Sideroxylon chrysophyllum",
+      "Sideroxylon brownii",
+      "Sideroxylon bancanum",
+      "Sideroxylon attenuatum",
+      "Sideroxylon argenteum",
+      "Sideroxylon apoense",
+      "Sideroxylon ahernianum",
+      "Planchonella polymorpha",
+      "Planchonella philippensis",
+      "Planchonella merrillii",
+      "Planchonella cochinchinensis",
+      "Planchonella argentea",
+      "Hormogyne cochinchinensis",
+      "Chrysophyllum obovatum",
+      "Chrysophyllum acuminatum",
+      "Achras obovata"
+    ],
+    "alien_type": "native",
+    "name_author": "(R.Br.) Pierre",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Planchonella",
+    "genus_zh": "山欖屬",
+    "family": "Sapotaceae",
+    "family_zh": "山欖科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0075333",
+    "accepted_name": "Pistacia terebinthus",
+    "zh_label": "巴西乳香",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Pistacia",
+    "genus_zh": "黃連木屬",
+    "family": "Anacardiaceae",
+    "family_zh": "漆樹科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0053766",
+    "accepted_name": "Gardenia jasminoides",
+    "zh_label": "山黃梔",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "梔子花",
+      "山梔"
+    ],
+    "synonyms": [
+      "Gardenia jasminoides fo. maruba",
+      "Gardenia augusta var. ovalifolia",
+      "Gardenia angustifolia var. kosyunensis",
+      "Gardenia radicans var. simpliciflora",
+      "Gardenia augusta var. grandiflora",
+      "Gardenia longisepala",
+      "Genipa radicans",
+      "Gardenia jasminoides fo. variegata",
+      "Gardenia florida var. fortuneana",
+      "Gardenia florida var. radicans",
+      "Gardenia radicans subsp. variegata",
+      "Gardenia jasminoides var. fortuneana",
+      "Gardenia jasminoides var. longisepala",
+      "Gardenia jasminoides var. ovalifolia",
+      "Gardenia florida var. maruba",
+      "Gardenia jasminoides fo. oblanceolata",
+      "Genipa grandiflora",
+      "Gardenia jasminoides fo. simpliciflora",
+      "Gardenia florida subsp. variegata",
+      "Gardenia jasminoides var. fortuniana",
+      "Gardenia jasminoides var. radicans",
+      "Gardenia florida var. grandiflora",
+      "Gardenia jasminoides var. plena",
+      "Genipa florida",
+      "Gardenia jasminoides var. grandiflora",
+      "Gardenia augusta",
+      "Gardenia florida",
+      "Warneria augusta",
+      "Varneria augusta",
+      "Gardenia schlechteri",
+      "Gardenia radicans",
+      "Gardenia pictorum",
+      "Gardenia maruba",
+      "Gardenia jasminoides fo. longicarpa",
+      "Gardenia jasminoides fo. kueishanensis",
+      "Gardenia jasminoides fo. aureovariegata",
+      "Gardenia jasminoides fo. albovariegata",
+      "Gardenia jasminoides fo. albomarginata",
+      "Gardenia grandiflora",
+      "Gardenia florida var. plena",
+      "Gardenia florida var. ovalifolia",
+      "Gardenia florida var. fortuniana",
+      "Gardenia florida fo. thunbergii",
+      "Gardenia florida fo. simpliciflora",
+      "Gardenia florida fo. oblanceolata",
+      "Gardenia augusta var. plena",
+      "Gardenia augusta var. longisepala",
+      "Gardenia augusta var. kosyunensis",
+      "Gardenia augusta fo. shanpinensis",
+      "Gardenia angustifolia"
+    ],
+    "alien_type": "native",
+    "name_author": "J.Ellis",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Gardenia",
+    "genus_zh": "黃梔屬",
+    "family": "Rubiaceae",
+    "family_zh": "茜草科",
+    "order": "Gentianales",
+    "order_zh": "龍膽目"
+  },
+  {
+    "taxon_id": "t0074824",
+    "accepted_name": "Mimusops elengi",
+    "zh_label": "牛油果",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Mimusops",
+    "genus_zh": "牛油果屬",
+    "family": "Sapotaceae",
+    "family_zh": "山欖科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0053912",
+    "accepted_name": "Heliotropium arboreum",
+    "zh_label": "白水木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry",
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "白水草"
+    ],
+    "synonyms": [
+      "Heliotropium foertherianum",
+      "Messerschmidia argentea",
+      "Tournefortia argentea",
+      "Argusia argentea"
+    ],
+    "alien_type": "native",
+    "name_author": "(Blanco) Mabb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Heliotropium",
+    "genus_zh": "天芹菜屬",
+    "family": "Heliotropiaceae",
+    "family_zh": "天芹菜科",
+    "order": "Boraginales",
+    "order_zh": "紫草目"
+  },
+  {
+    "taxon_id": "t0055551",
+    "accepted_name": "Tamarindus indica",
+    "zh_label": "羅望子",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "酸果樹"
+    ],
+    "synonyms": [
+      "Tamarindus occidentalis",
+      "Tamarindus officinalis",
+      "Tamarindus umbrosa"
+    ],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Tamarindus",
+    "genus_zh": "羅望子屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0053004",
+    "accepted_name": "Cinnamomum aromaticum",
+    "zh_label": "肉桂",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Nees",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Cinnamomum",
+    "genus_zh": "肉桂屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0053308",
+    "accepted_name": "Dehaasia incrassata",
+    "zh_label": "腰果楠",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Laurus incrassata",
+      "Dehaasia lanyuensis",
+      "Endiandra lanyuensis",
+      "Dehaasia triandra"
+    ],
+    "alien_type": "native",
+    "name_author": "(Jack) Nees",
+    "redlist": "NCR",
+    "rank": "Species",
+    "genus": "Dehaasia",
+    "genus_zh": "腰果楠屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0073923",
+    "accepted_name": "Euphorbia antiquorum",
+    "zh_label": "霸王鞭",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "L.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Euphorbia",
+    "genus_zh": "大戟屬",
+    "family": "Euphorbiaceae",
+    "family_zh": "大戟科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0033633",
+    "accepted_name": "Agave americana",
+    "zh_label": "龍舌蘭",
+    "cultivar_of": null,
+    "sources": [
+      "newtaipei"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "龍舌蘭"
+    ],
+    "synonyms": [
+      "Aloe americana",
+      "Agave gracilispina",
+      "Agave zonata",
+      "Agave virginica",
+      "Agave variegata",
+      "Agave theometel",
+      "Agave subzonata",
+      "Agave subtilis",
+      "Agave spectabilis",
+      "Agave rasconensis",
+      "Agave ramosa",
+      "Agave picta",
+      "Agave ornata",
+      "Agave milleri",
+      "Agave melliflua",
+      "Agave ingens",
+      "Agave fuerstenbergii",
+      "Agave felina",
+      "Agave cordillerensis",
+      "Agave complicata",
+      "Agave communis",
+      "Agave altissima"
+    ],
+    "alien_type": "naturalized",
+    "name_author": "L.",
+    "redlist": "NA",
+    "rank": "Species",
+    "genus": "Agave",
+    "genus_zh": "龍舌蘭屬",
+    "family": "Asparagaceae",
+    "family_zh": "天門冬科",
+    "order": "Asparagales",
+    "order_zh": "天門冬目"
+  },
+  {
+    "taxon_id": "t0054229",
+    "accepted_name": "Ligustrum liukiuense",
+    "zh_label": "琉球女貞",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "日本女貞",
+      "女貞木",
+      "冬青木",
+      "毛女貞"
+    ],
+    "synonyms": [
+      "Ligustrum japonicum var. pubescens",
+      "Ligustrum amamianum"
+    ],
+    "alien_type": "native",
+    "name_author": "Koidz.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ligustrum",
+    "genus_zh": "女貞屬",
+    "family": "Oleaceae",
+    "family_zh": "木犀科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0053421",
+    "accepted_name": "Diospyros kotoensis",
+    "zh_label": "蘭嶼柿",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "T.Yamaz.",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Diospyros",
+    "genus_zh": "柿樹屬",
+    "family": "Ebenaceae",
+    "family_zh": "柿樹科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0086525",
+    "accepted_name": "Magnolia compressa var. formosana",
+    "zh_label": "臺灣烏心石",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣烏心石",
+      "臺灣含笑",
+      "烏心石"
+    ],
+    "synonyms": [
+      "Michelia compressa var. formosana",
+      "Magnolia compressa var. latifolia",
+      "Magnolia compressa var. angustifolia",
+      "Michelia compressa fo. angustifolia",
+      "Michelia compressa fo. latifolia",
+      "Michelia formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "(Kaneh.) Chien F.Chen",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Magnolia",
+    "genus_zh": "木蘭屬",
+    "family": "Magnoliaceae",
+    "family_zh": "木蘭科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0054288",
+    "accepted_name": "Lithocarpus konishii",
+    "zh_label": "油葉石櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "小西氏石櫟",
+      "細葉杜仔",
+      "油葉杜仔",
+      "堅仔"
+    ],
+    "synonyms": [
+      "Quercus konishii",
+      "Quercus cornea var. konishii",
+      "Synaedrys konishii",
+      "Pasania konishii",
+      "Lithocarpus dahuensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Lithocarpus",
+    "genus_zh": "石櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0053487",
+    "accepted_name": "Elaeagnus oldhamii",
+    "zh_label": "椬梧",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "福建胡頹子"
+    ],
+    "synonyms": [
+      "Elaeagnus oldhamii var. nakai"
+    ],
+    "alien_type": "native",
+    "name_author": "Maxim.",
+    "redlist": "DD",
+    "rank": "Species",
+    "genus": "Elaeagnus",
+    "genus_zh": "胡頹子屬",
+    "family": "Elaeagnaceae",
+    "family_zh": "胡頹子科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0027063",
+    "accepted_name": "Podocarpus nakaii",
+    "zh_label": "桃實百日青",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "百日青",
+      "臺灣羅漢松",
+      "土杉"
+    ],
+    "synonyms": [
+      "Podocarpus macrophyllus var. nakaii"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Podocarpus",
+    "genus_zh": "羅漢松屬",
+    "family": "Podocarpaceae",
+    "family_zh": "羅漢松科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0027062",
+    "accepted_name": "Podocarpus macrophyllus var. maki",
+    "zh_label": "小葉羅漢松",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "圓柏"
+    ],
+    "synonyms": [
+      "Margbensonia maki",
+      "Podocarpus macrophyllus var. appressus",
+      "Nageia japonica",
+      "Myrica esquirolii",
+      "Nageia macrophylla var. maki",
+      "Podocarpus chinensis var. maki",
+      "Podocarpus chinensis var. wardii",
+      "Nageia appressa",
+      "Podocarpus chinensis var. chinensis",
+      "Margbensonia chinense",
+      "Podocarpus chinensis",
+      "Podocarpus maki",
+      "Podocarpus makoyi",
+      "Podocarpus appressus",
+      "Nageia chinensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Siebold & Zucc.",
+    "redlist": "NVU",
+    "rank": "Variety",
+    "genus": "Podocarpus",
+    "genus_zh": "羅漢松屬",
+    "family": "Podocarpaceae",
+    "family_zh": "羅漢松科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0053665",
+    "accepted_name": "Staphylea japonica",
+    "zh_label": "野鴉椿",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鳥腱花"
+    ],
+    "synonyms": [
+      "Euscaphis japonica",
+      "Sambucus japonica",
+      "Euscaphis fukienensis",
+      "Euscaphis japonica var. pubescens",
+      "Euscaphis staphyleoide",
+      "Euscaphis japonica var. jianningensis",
+      "Evodia chaffanjonii",
+      "Euscaphis tonkinensis",
+      "Euscaphis konishii",
+      "Euscaphis japonica var. ternata",
+      "Euscaphis chinensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Thunb.) Mabb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Staphylea",
+    "genus_zh": null,
+    "family": "Staphyleaceae",
+    "family_zh": "省沽油科",
+    "order": "Crossosomatales",
+    "order_zh": "流蘇子目"
+  },
+  {
+    "taxon_id": "t0069621",
+    "accepted_name": "Thespesia populnea",
+    "zh_label": "繖楊",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "截萼黃槿",
+      "恆春黃槿",
+      "桐棉"
+    ],
+    "synonyms": [
+      "Hibiscus populneus",
+      "Thespesia macrophylla"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Sol. ex Corrêa",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Thespesia",
+    "genus_zh": "繖楊屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0055014",
+    "accepted_name": "Quercus gilva",
+    "zh_label": "赤皮",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "赤柯",
+      "赤皮椆",
+      "石櫧"
+    ],
+    "synonyms": [
+      "Cyclobalanopsis hunanensis",
+      "Cyclobalanopsis gilva",
+      "Quercus hunanensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Blume",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Quercus",
+    "genus_zh": "櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0046119",
+    "accepted_name": "Melastoma septemnervium",
+    "zh_label": "野牡丹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Melastoma candidum"
+    ],
+    "alien_type": "native",
+    "name_author": "Lour.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Melastoma",
+    "genus_zh": "野牡丹屬",
+    "family": "Melastomataceae",
+    "family_zh": "野牡丹科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0055083",
+    "accepted_name": "Rhodomyrtus tomentosa",
+    "zh_label": "桃金孃",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "水刀蓮"
+    ],
+    "synonyms": [
+      "Myrtus tomentosa",
+      "Cynomyrtus tomentosa"
+    ],
+    "alien_type": "native",
+    "name_author": "(Aiton) Hassk.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Rhodomyrtus",
+    "genus_zh": "桃金孃屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0054317",
+    "accepted_name": "Lonicera japonica",
+    "zh_label": "忍冬",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "金銀花"
+    ],
+    "synonyms": [
+      "Lonicera japonica var. chinensis",
+      "Nintooa japonica",
+      "Lonicera japonica var. aureo-reticulata",
+      "Lonicera affinis var. sempervillosa",
+      "Lonicera shintenensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Thunb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Lonicera",
+    "genus_zh": "忍冬屬",
+    "family": "Caprifoliaceae",
+    "family_zh": "忍冬科",
+    "order": "Dipsacales",
+    "order_zh": "川續斷目"
+  },
+  {
+    "taxon_id": "t0026462",
+    "accepted_name": "Sphaeropteris lepifera",
+    "zh_label": "筆筒樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "蛇木"
+    ],
+    "synonyms": [
+      "Alsophila lepifera",
+      "Cyathea pustulosa",
+      "Cyathea lepifera",
+      "Alsophila pustulosa"
+    ],
+    "alien_type": "native",
+    "name_author": "(J.Sm. ex Hook.) R.M.Tryon",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Sphaeropteris",
+    "genus_zh": "筆筒樹屬",
+    "family": "Cyatheaceae",
+    "family_zh": "桫欏科",
+    "order": "Cyatheales",
+    "order_zh": "桫欏目"
+  },
+  {
+    "taxon_id": "t0055018",
+    "accepted_name": "Quercus pachyloma",
+    "zh_label": "捲鬥櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "金斗椆",
+      "紅校讚",
+      "毛果青剛",
+      "金斗櫟"
+    ],
+    "synonyms": [
+      "Quercus pachyloma var. mubianensis",
+      "Cyclobalanopsis pachyloma var. tomentosicupula",
+      "Quercus tomentosicupula",
+      "Quercus picta",
+      "Cyclobalanopsis pachyloma var. mubianensis",
+      "Cyclobalanopsis pachyloma"
+    ],
+    "alien_type": "native",
+    "name_author": "Seemen",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Quercus",
+    "genus_zh": "櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0058734",
+    "accepted_name": "Castanopsis carlesii",
+    "zh_label": "長尾尖葉櫧",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "卡氏櫧",
+      "長尾柯",
+      "長尾栲",
+      "米櫧"
+    ],
+    "synonyms": [
+      "Castanopsis cuspidata var. carlesii",
+      "Castanopsis carlesii var. carlesii",
+      "Shiia longicaudata",
+      "Castanopsis cuspidata var. carlesii fo. carlesii",
+      "Castanopsis longicaudata",
+      "Shiia carlesii",
+      "Lithocarpus longicaudata",
+      "Quercus longicaudata",
+      "Quercus cuspidata",
+      "Quercus carlesii",
+      "Castanopsis junghuhnii",
+      "Pasania longicaudata",
+      "Synaedrys carlesii",
+      "Lithocarpus longicaudatus"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hemsl.) Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Castanopsis",
+    "genus_zh": "栲屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0049331",
+    "accepted_name": "Vitex rotundifolia",
+    "zh_label": "海埔姜",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "蔓荊",
+      "白埔姜",
+      "蔓荊子",
+      "山埔姜"
+    ],
+    "synonyms": [
+      "Vitex trifolia var. simplicifolia",
+      "Vitex ovata"
+    ],
+    "alien_type": "native",
+    "name_author": "L.f.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Vitex",
+    "genus_zh": "牡荊屬",
+    "family": "Lamiaceae",
+    "family_zh": "唇形科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0052725",
+    "accepted_name": "Berchemia lineata",
+    "zh_label": "小葉黃鱔藤",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "勾兒茶"
+    ],
+    "synonyms": [
+      "Rhamnus lineata"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) DC.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Berchemia",
+    "genus_zh": "黃鱔藤屬",
+    "family": "Rhamnaceae",
+    "family_zh": "鼠李科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0054009",
+    "accepted_name": "Ilex asprella",
+    "zh_label": "燈稱花",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "梅葉冬青",
+      "烏雞骨",
+      "燈秤花",
+      "萬點全"
+    ],
+    "synonyms": [
+      "Ilex asprella var. gracilipos",
+      "Prinos asprellus",
+      "Ilex merrillii",
+      "Ilex gracilipes",
+      "Ilex axyphylla"
+    ],
+    "alien_type": "native",
+    "name_author": "Champ. ex Benth.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ilex",
+    "genus_zh": "冬青屬",
+    "family": "Aquifoliaceae",
+    "family_zh": "冬青科",
+    "order": "Aquifoliales",
+    "order_zh": "冬青目"
+  },
+  {
+    "taxon_id": "t0053426",
+    "accepted_name": "Diospyros vaccinioides",
+    "zh_label": "楓港柿",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "小果柿"
+    ],
+    "synonyms": [
+      "Diospyros fengchangensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Lindl.",
+    "redlist": "DD",
+    "rank": "Species",
+    "genus": "Diospyros",
+    "genus_zh": "柿樹屬",
+    "family": "Ebenaceae",
+    "family_zh": "柿樹科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0060878",
+    "accepted_name": "Aglaia formosana",
+    "zh_label": "紅柴",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣樹蘭",
+      "臺灣米仔蘭"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "(Hayata) Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Aglaia",
+    "genus_zh": "樹蘭屬",
+    "family": "Meliaceae",
+    "family_zh": "楝科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0086903",
+    "accepted_name": "Myristica ceylanica var. cagayanensis",
+    "zh_label": "蘭嶼肉荳蔻",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "蘭嶼肉豆蔻",
+      "卵果肉豆蔻"
+    ],
+    "synonyms": [
+      "Myristica cagayanensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Merr.) J. Sinclair 1968",
+    "redlist": "NVU",
+    "rank": "Variety",
+    "genus": "Myristica",
+    "genus_zh": "肉豆蔻屬",
+    "family": "Myristicaceae",
+    "family_zh": "肉豆蔻科",
+    "order": "Magnoliales",
+    "order_zh": "木蘭目"
+  },
+  {
+    "taxon_id": "t0054643",
+    "accepted_name": "Ormosia hengchuniana",
+    "zh_label": "恆春紅豆樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "恆春紅豆",
+      "凹葉紅豆"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "T.C.Huang, S.F.Huang & K.C.Yang",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Ormosia",
+    "genus_zh": "紅豆樹屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0053200",
+    "accepted_name": "Cunninghamia konishii",
+    "zh_label": "巒大杉",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "香杉",
+      "烏杉"
+    ],
+    "synonyms": [
+      "Cunninghamia lanceolata var. konishii",
+      "Cunninghamia kawakamii"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Cunninghamia",
+    "genus_zh": "杉木屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0058459",
+    "accepted_name": "Lithocarpus harlandii",
+    "zh_label": "大武石櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "加拉段柯",
+      "港石櫟",
+      "短尾葉石櫟",
+      "嶺南柯",
+      "東南石櫟",
+      "加拉段石櫟",
+      "大武柯",
+      "大武猴慄",
+      "港柯"
+    ],
+    "synonyms": [
+      "Lithocarpus chiaratuangensis",
+      "Pasania harlandii",
+      "Pasania chiaratuangensis",
+      "Synaedrys harlandii",
+      "Quercus harlandii",
+      "Lithocarpus kawakamii var. chiaratuangensis",
+      "Lithocarpus harlandii var. integrifolia"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hance ex Walp.) Rehder",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Lithocarpus",
+    "genus_zh": "石櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0052914",
+    "accepted_name": "Celtis sinensis",
+    "zh_label": "樸樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "沙樸",
+      "朴子樹"
+    ],
+    "synonyms": [
+      "Celtis sinensis var. sinensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Pers.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Celtis",
+    "genus_zh": "朴屬",
+    "family": "Cannabaceae",
+    "family_zh": "大麻科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0057252",
+    "accepted_name": "Diospyros blancoi",
+    "zh_label": "毛柿",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣黑檀"
+    ],
+    "synonyms": [
+      "Diospyros philippensis",
+      "Diospyros utilis",
+      "Diospyros discolor",
+      "Cavanillea philippensis"
+    ],
+    "alien_type": "native",
+    "name_author": "A.DC.",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Diospyros",
+    "genus_zh": "柿樹屬",
+    "family": "Ebenaceae",
+    "family_zh": "柿樹科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0052910",
+    "accepted_name": "Celtis formosana",
+    "zh_label": "石樸",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣樸樹"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Celtis",
+    "genus_zh": "朴屬",
+    "family": "Cannabaceae",
+    "family_zh": "大麻科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0046311",
+    "accepted_name": "Ficus pumila",
+    "zh_label": "薜荔",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Ficus repens"
+    ],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ficus",
+    "genus_zh": "榕屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0059139",
+    "accepted_name": "Pyracantha koidzumii",
+    "zh_label": "臺灣火刺木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺東火刺木",
+      "臺灣火刺木",
+      "狀元紅"
+    ],
+    "synonyms": [
+      "Pyracantha koidzumii var. taitoensis",
+      "Pyracantha formosana",
+      "Cotoneaster taitoensis",
+      "Cotoneaster koidzumii",
+      "Cotoneaster formosanus",
+      "Cotoneaster formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Rehder",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Pyracantha",
+    "genus_zh": "火刺木屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0055050",
+    "accepted_name": "Reevesia formosana",
+    "zh_label": "臺灣梭羅樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣梭羅樹",
+      "臺灣梭羅木"
+    ],
+    "synonyms": [
+      "Reevesia taiwanensis",
+      "Reevesia formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "Sprague",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Reevesia",
+    "genus_zh": "梭羅樹屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0049330",
+    "accepted_name": "Vitex negundo",
+    "zh_label": "黃荊",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "埔姜仔",
+      "埔荊茶"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Vitex",
+    "genus_zh": "牡荊屬",
+    "family": "Lamiaceae",
+    "family_zh": "唇形科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0058460",
+    "accepted_name": "Lithocarpus corneus",
+    "zh_label": "後大埔石櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "煙鬥石櫟",
+      "後大埔石櫟",
+      "朱仔",
+      "煙鬥柯"
+    ],
+    "synonyms": [
+      "Pasania cornea",
+      "Synaedrys cornea",
+      "Quercus cornea",
+      "Quercus kodaihoensis",
+      "Pasania kodaihoensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Lour.) Rehder",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Lithocarpus",
+    "genus_zh": "石櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0055522",
+    "accepted_name": "Syzygium buxifolium",
+    "zh_label": "小葉赤楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "橢圓葉赤楠",
+      "山烏珠"
+    ],
+    "synonyms": [
+      "Syzygium somae",
+      "Syllysium buxifolium",
+      "Eugenia microphylla",
+      "Syzygium somai",
+      "Syzygium buxifolium var. verticillatum",
+      "Eugenia somai",
+      "Eugenia somae",
+      "Eugenia sinensis",
+      "Eugenia pyxophylla"
+    ],
+    "alien_type": "native",
+    "name_author": "Hook. & Arn.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Syzygium",
+    "genus_zh": "赤楠屬",
+    "family": "Myrtaceae",
+    "family_zh": "桃金孃科",
+    "order": "Myrtales",
+    "order_zh": "桃金孃目"
+  },
+  {
+    "taxon_id": "t0055358",
+    "accepted_name": "Sloanea formosana",
+    "zh_label": "猴歡喜",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "H.L.Li",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Sloanea",
+    "genus_zh": "猴歡喜屬",
+    "family": "Elaeocarpaceae",
+    "family_zh": "杜英科",
+    "order": "Oxalidales",
+    "order_zh": "酢漿草目"
+  },
+  {
+    "taxon_id": "t0072975",
+    "accepted_name": "Callicarpa formosana",
+    "zh_label": "杜虹花",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Rolfe",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Callicarpa",
+    "genus_zh": "紫珠屬",
+    "family": "Lamiaceae",
+    "family_zh": "唇形科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0053652",
+    "accepted_name": "Eurya chinensis",
+    "zh_label": "米碎柃木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "中國柃木"
+    ],
+    "synonyms": [
+      "Eurya parvifolia",
+      "Eurya japonica var. parvifolia"
+    ],
+    "alien_type": "native",
+    "name_author": "R.Br.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Eurya",
+    "genus_zh": "柃木屬",
+    "family": "Pentaphylacaceae",
+    "family_zh": "五列木科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0103248",
+    "accepted_name": "Elaeocarpus decipiens",
+    "zh_label": "杜英",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Elaeocarpus kwangtungensis"
+    ],
+    "alien_type": "native",
+    "name_author": "F.B.Forbes & Hemsl.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Elaeocarpus",
+    "genus_zh": "杜英屬",
+    "family": "Elaeocarpaceae",
+    "family_zh": "杜英科",
+    "order": "Oxalidales",
+    "order_zh": "酢漿草目"
+  },
+  {
+    "taxon_id": "t0058175",
+    "accepted_name": "Liodendron formosanum",
+    "zh_label": "臺灣假黃楊",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣假黃楊",
+      "臺灣核果木"
+    ],
+    "synonyms": [
+      "Drypetes formosana",
+      "Putranjiva formosanum",
+      "Putranjiva formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "(Kaneh. & Sasaki ex Shimada) H.Keng",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Liodendron",
+    "genus_zh": "假黃楊屬",
+    "family": "Putranjivaceae",
+    "family_zh": "非洲核果木科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0075281",
+    "accepted_name": "Pieris taiwanensis",
+    "zh_label": "臺灣馬醉木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣馬醉木"
+    ],
+    "synonyms": [
+      "Pieris japonica subsp. taiwanensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pieris",
+    "genus_zh": "馬醉木屬",
+    "family": "Ericaceae",
+    "family_zh": "杜鵑花科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0053479",
+    "accepted_name": "Ehretia resinosa",
+    "zh_label": "恆春厚殼樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣厚殼樹"
+    ],
+    "synonyms": [
+      "Ehretia formosana",
+      "Ehretia navesii"
+    ],
+    "alien_type": "native",
+    "name_author": "Hance",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ehretia",
+    "genus_zh": "厚殼樹屬",
+    "family": "Ehretiaceae",
+    "family_zh": "厚殼樹科",
+    "order": "Boraginales",
+    "order_zh": "紫草目"
+  },
+  {
+    "taxon_id": "t0055079",
+    "accepted_name": "Rhododendron oldhamii",
+    "zh_label": "金毛杜鵑",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [],
+    "synonyms": [
+      "Azalea oldhamii",
+      "Rhododendron ovatosepalum",
+      "Rhododendron oldhamii var. glandulosum"
+    ],
+    "alien_type": "native",
+    "name_author": "Maxim.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Rhododendron",
+    "genus_zh": "杜鵑花屬",
+    "family": "Ericaceae",
+    "family_zh": "杜鵑花科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0040346",
+    "accepted_name": "Barringtonia asiatica",
+    "zh_label": "棋盤腳樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "濱玉蕊"
+    ],
+    "synonyms": [
+      "Mammea asiatica",
+      "Barringtonia levequii",
+      "Mitraria commersonia",
+      "Michelia asiatica",
+      "Huttum speciosum",
+      "Butonica speciosa",
+      "Barringtonia speciosa",
+      "Barringtonia senequei",
+      "Barringtonia littorea",
+      "Barringtonia butonica",
+      "Agasta splendida",
+      "Agasta indica",
+      "Agasta asiatica"
+    ],
+    "alien_type": "native",
+    "name_author": "(L.) Kurz",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Barringtonia",
+    "genus_zh": "棋盤腳樹屬",
+    "family": "Lecythidaceae",
+    "family_zh": "玉蕊科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0074609",
+    "accepted_name": "Litsea cubeba",
+    "zh_label": "山胡椒",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "馬告",
+      "山雞椒"
+    ],
+    "synonyms": [
+      "Laurus cubeba"
+    ],
+    "alien_type": "native",
+    "name_author": "(Lour.) Pers.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Litsea",
+    "genus_zh": "木薑子屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0058735",
+    "accepted_name": "Castanopsis formosana",
+    "zh_label": "臺灣苦櫧",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣苦櫧",
+      "臺灣錐慄",
+      "臺灣櫧",
+      "海南栲樹",
+      "校力",
+      "臺灣椎慄"
+    ],
+    "synonyms": [
+      "Castanopsis tribuloides var. formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "(Skan) Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Castanopsis",
+    "genus_zh": "栲屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0040583",
+    "accepted_name": "Camellia japonica",
+    "zh_label": "日本山茶",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣山茶花"
+    ],
+    "synonyms": [
+      "Camellia japonica var. hozanensis",
+      "Thea hozanensis"
+    ],
+    "alien_type": "native",
+    "name_author": "L.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Camellia",
+    "genus_zh": "山茶屬",
+    "family": "Theaceae",
+    "family_zh": "茶科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0054113",
+    "accepted_name": "Jasminum nervosum",
+    "zh_label": "山素英",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山秀英"
+    ],
+    "synonyms": [
+      "Jasminum nervosum var. elegans",
+      "Jasminum elegans",
+      "Jasminum nervosum var. villosum",
+      "Jasminum undulatum var. elegans",
+      "Jasminum trineuron",
+      "Jasminum laurifolium var. villosum",
+      "Jasminum hemsleyi",
+      "Jasminum cinnamomifolium var. axillare",
+      "Jasminum anastomosans"
+    ],
+    "alien_type": "native",
+    "name_author": "Lour.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Jasminum",
+    "genus_zh": "素英屬",
+    "family": "Oleaceae",
+    "family_zh": "木犀科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0054642",
+    "accepted_name": "Ormosia formosana",
+    "zh_label": "臺灣紅豆樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣紅豆樹",
+      "臺灣紅豆",
+      "青猴公"
+    ],
+    "synonyms": [
+      "Fedorovia formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "Kaneh.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Ormosia",
+    "genus_zh": "紅豆樹屬",
+    "family": "Fabaceae",
+    "family_zh": "豆科",
+    "order": "Fabales",
+    "order_zh": "豆目"
+  },
+  {
+    "taxon_id": "t0052751",
+    "accepted_name": "Bretschneidera sinensis",
+    "zh_label": "鐘萼木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Bretschneidera yunshanensis"
+    ],
+    "alien_type": "native",
+    "name_author": "Hemsl.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Bretschneidera",
+    "genus_zh": "鐘萼木屬",
+    "family": "Akaniaceae",
+    "family_zh": "疊珠樹科",
+    "order": "Brassicales",
+    "order_zh": "十字花目"
+  },
+  {
+    "taxon_id": "t0057295",
+    "accepted_name": "Drypetes littoralis",
+    "zh_label": "鐵色",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "鐵色樹",
+      "濱環蕊木"
+    ],
+    "synonyms": [
+      "Drypetes mindorensis",
+      "Drypetes yamadae",
+      "Drypetes falcata",
+      "Drypetes yamadai",
+      "Drypetes falcata var. yamadae",
+      "Cyclostemon yamadai",
+      "Cyclostemon yamadae",
+      "Cyclostemon mindorensis",
+      "Cyclostemon littoralis"
+    ],
+    "alien_type": "native",
+    "name_author": "(C.B. Rob.) Merr.",
+    "redlist": "NVU",
+    "rank": "Species",
+    "genus": "Drypetes",
+    "genus_zh": "鐵色屬",
+    "family": "Putranjivaceae",
+    "family_zh": "非洲核果木科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0055549",
+    "accepted_name": "Taiwania cryptomerioides",
+    "zh_label": "臺灣杉",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣杉",
+      "臺灣爺",
+      "亞杉"
+    ],
+    "synonyms": [
+      "Taiwania yunnanensis",
+      "Taiwania flousiana"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Taiwania",
+    "genus_zh": "臺灣杉屬",
+    "family": "Cupressaceae",
+    "family_zh": "柏科",
+    "order": "Cupressales",
+    "order_zh": "柏目"
+  },
+  {
+    "taxon_id": "t0040199",
+    "accepted_name": "Antidesma montanum",
+    "zh_label": "枯裡珍",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山地五月茶",
+      "五蕊山巴豆"
+    ],
+    "synonyms": [
+      "Antidesma pentandrum var. barbatum",
+      "Antidesma leptocladum",
+      "Antidesma pubescens",
+      "Antidesma rostratum",
+      "Antidesma teysmannianum",
+      "Antidesma simile",
+      "Antidesma salicinum var. latius",
+      "Antidesma salicifolium",
+      "Antidesma rotundisepalum",
+      "Antidesma rostratum var. lobbianum",
+      "Antidesma rostratum var. genuinum",
+      "Antidesma refractum",
+      "Antidesma ramosii",
+      "Antidesma pubescens var. moritzii",
+      "Antidesma pubescens var. menasu",
+      "Antidesma pseudopentandrum",
+      "Antidesma pseudomontanum",
+      "Antidesma phanerophlebium",
+      "Antidesma pentandrum var. angustifolium",
+      "Antidesma paxii",
+      "Antidesma palembanicum",
+      "Antidesma palawanense",
+      "Antidesma oblongifolium",
+      "Antidesma obliquinervium",
+      "Antidesma nitidum",
+      "Antidesma montanum var. microcarpum",
+      "Antidesma mindanaense",
+      "Antidesma menasu var. linearifolium",
+      "Antidesma macrophyllum",
+      "Antidesma leptocladum var. schmutzii",
+      "Antidesma leptocladum var. glabrum",
+      "Antidesma leptocladum var. genuinum",
+      "Antidesma kuroiwae",
+      "Antidesma kotoense",
+      "Antidesma kerrii",
+      "Antidesma heterophyllum",
+      "Antidesma henryi",
+      "Antidesma erythrocarpum",
+      "Antidesma diversifolium",
+      "Antidesma discolor",
+      "Antidesma calvescens",
+      "Antidesma bicolor",
+      "Antidesma barbatum",
+      "Antidesma aruanum",
+      "Antidesma apiculatum",
+      "Antidesma alexiterium",
+      "Antidesma agusanense",
+      "Antidesma acuminatum",
+      "Antidesma pentandrum var. ramosii",
+      "Antidesma moritzii",
+      "Antidesma leptocladum var. nitidum",
+      "Antidesma pentandrum var. pseudopentandrum",
+      "Antidesma pentandrum var. genuinum",
+      "Antidesma mucronatum",
+      "Antidesma angustifolium",
+      "Antidesma lobbianum",
+      "Antidesma rostratum var. barbatum",
+      "Antidesma pentandrum var. lobbianum",
+      "Antidesma pentandrum fo. kuroiwae",
+      "Antidesma montanum var. montanum"
+    ],
+    "alien_type": "native",
+    "name_author": "Blume",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Antidesma",
+    "genus_zh": "五月茶屬",
+    "family": "Phyllanthaceae",
+    "family_zh": "葉下珠科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0054861",
+    "accepted_name": "Pittosporum pentandrum",
+    "zh_label": "七里香",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "臺灣海桐"
+    ],
+    "synonyms": [
+      "Aquilaria pentandra",
+      "Aquilaria pentandrum"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Blanco) Merr.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Pittosporum",
+    "genus_zh": "海桐屬",
+    "family": "Pittosporaceae",
+    "family_zh": "海桐科",
+    "order": "Apiales",
+    "order_zh": "繖形目"
+  },
+  {
+    "taxon_id": "t0059078",
+    "accepted_name": "Polyspora axillaris",
+    "zh_label": "大頭茶",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Camellia axillaris",
+      "Gordonia axillaris",
+      "Gordonia axillaris var. nantoensis",
+      "Gordonia axillaris var. tagawae"
+    ],
+    "alien_type": "native",
+    "name_author": "(Roxb. ex Ker Gawl.) Sweet",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Polyspora",
+    "genus_zh": "大頭茶屬",
+    "family": "Theaceae",
+    "family_zh": "茶科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0053495",
+    "accepted_name": "Elaeocarpus japonicus",
+    "zh_label": "薯豆",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Elaeocarpus yentangensis",
+      "Elaeocarpus japonicus var. euplebius",
+      "Elaeocarpus kobanmochi"
+    ],
+    "alien_type": "native",
+    "name_author": "Siebold & Zucc.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Elaeocarpus",
+    "genus_zh": "杜英屬",
+    "family": "Elaeocarpaceae",
+    "family_zh": "杜英科",
+    "order": "Oxalidales",
+    "order_zh": "酢漿草目"
+  },
+  {
+    "taxon_id": "t0057294",
+    "accepted_name": "Drypetes karapinensis",
+    "zh_label": "交力坪鐵色",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "核果木"
+    ],
+    "synonyms": [
+      "Drypetes lancifolia",
+      "Drypetes indica",
+      "Drypetes hieranensis",
+      "Drypetes griffithii",
+      "Cyclostemon karapinensis",
+      "Drypetes nienkui",
+      "Drypetes longipes",
+      "Cyclostemon lancifolius",
+      "Cyclostemon indicus",
+      "Cyclostemon hieranensis",
+      "Cyclostemon griffithii"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Pax & K. Hoffm.",
+    "redlist": "DD",
+    "rank": "Species",
+    "genus": "Drypetes",
+    "genus_zh": "鐵色屬",
+    "family": "Putranjivaceae",
+    "family_zh": "非洲核果木科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0052975",
+    "accepted_name": "Chionanthus retusus",
+    "zh_label": "流蘇樹",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "四月雪",
+      "鐵樹",
+      "茶葉樹"
+    ],
+    "synonyms": [
+      "Chionanthus retusus var. serrulatus",
+      "Chionanthus retusus var. mairei",
+      "Chionanthus serrulatus"
+    ],
+    "alien_type": "native",
+    "name_author": "Lindl. & Paxton",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Chionanthus",
+    "genus_zh": "流蘇樹屬",
+    "family": "Oleaceae",
+    "family_zh": "木犀科",
+    "order": "Lamiales",
+    "order_zh": "唇形目"
+  },
+  {
+    "taxon_id": "t0058021",
+    "accepted_name": "Homalium cochinchinensis",
+    "zh_label": "天料木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Homalium cochinchinense",
+      "Astranthus cochinchinensis",
+      "Homalium cochinchinensis var. pseudopaniculatum",
+      "Homalium fagifolium",
+      "Homalium fagifolium var. pseudopaniculatum"
+    ],
+    "alien_type": "native",
+    "name_author": "(Lour.) Druce",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Homalium",
+    "genus_zh": "天料木屬",
+    "family": "Salicaceae",
+    "family_zh": "楊柳科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0086970",
+    "accepted_name": "Rhaphiolepis indica var. tashiroi",
+    "zh_label": "田代氏石斑木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "石斑木",
+      "尖梅花",
+      "假厚皮香",
+      "臺灣白杏花"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Hayata ex Matsum. & Hayata",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Rhaphiolepis",
+    "genus_zh": "石斑木屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0053764",
+    "accepted_name": "Garcinia subelliptica",
+    "zh_label": "菲島福木",
+    "cultivar_of": null,
+    "sources": [
+      "campus",
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "福木",
+      "福樹"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Merr.",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Garcinia",
+    "genus_zh": "福木屬",
+    "family": "Clusiaceae",
+    "family_zh": "藤黃科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0086908",
+    "accepted_name": "Neolitsea sericea var. aurata",
+    "zh_label": "金新木薑子",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Neolitsea aurata",
+      "Laurus aurata"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Hatus.",
+    "redlist": "NEN",
+    "rank": "Variety",
+    "genus": "Neolitsea",
+    "genus_zh": "新木薑子屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0053937",
+    "accepted_name": "Hibiscus taiwanensis",
+    "zh_label": "山芙蓉",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣山芙蓉",
+      "狗頭芙蓉"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "S.Y.Hu",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Hibiscus",
+    "genus_zh": "木槿屬",
+    "family": "Malvaceae",
+    "family_zh": "錦葵科",
+    "order": "Malvales",
+    "order_zh": "錦葵目"
+  },
+  {
+    "taxon_id": "t0054015",
+    "accepted_name": "Ilex goshiensis",
+    "zh_label": "圓葉冬青",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "五指山冬青",
+      "海島冬青"
+    ],
+    "synonyms": [],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Ilex",
+    "genus_zh": "冬青屬",
+    "family": "Aquifoliaceae",
+    "family_zh": "冬青科",
+    "order": "Aquifoliales",
+    "order_zh": "冬青目"
+  },
+  {
+    "taxon_id": "t0085095",
+    "accepted_name": "Cornus kousa subsp. chinensis",
+    "zh_label": "四照花",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "狹葉四照花"
+    ],
+    "synonyms": [
+      "Cornus kousa var. chinensis",
+      "Benthamidia japonica var. chinensis",
+      "Dendrobenthamia japonica var. chinensis"
+    ],
+    "alien_type": "native",
+    "name_author": "(Osborn) Q.Y.Xiang",
+    "redlist": "DD",
+    "rank": "Subspecies",
+    "genus": "Cornus",
+    "genus_zh": "山茱萸屬",
+    "family": "Cornaceae",
+    "family_zh": "山茱萸科",
+    "order": "Cornales",
+    "order_zh": "山茱萸目"
+  },
+  {
+    "taxon_id": "t0086975",
+    "accepted_name": "Rhus javanica var. roxburghiana",
+    "zh_label": "羅氏鹽膚木",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "山鹽青",
+      "鹽埔",
+      "臺灣鹽麩子",
+      "埔鹽"
+    ],
+    "synonyms": [
+      "Rhus chinensis var. roxburghii",
+      "Rhus semialata var. roxburghii",
+      "Rhus chinensis var. roxburghiana",
+      "Rhus javanica var. roxburghii",
+      "Rhus semialata var. roxburghiana",
+      "Rhus roxburghii"
+    ],
+    "alien_type": "native",
+    "name_author": "(DC.) Rehder & E.H.Wilson",
+    "redlist": "NLC",
+    "rank": "Variety",
+    "genus": "Rhus",
+    "genus_zh": "漆樹屬",
+    "family": "Anacardiaceae",
+    "family_zh": "漆樹科",
+    "order": "Sapindales",
+    "order_zh": "無患子目"
+  },
+  {
+    "taxon_id": "t0053985",
+    "accepted_name": "Hypericum formosanum",
+    "zh_label": "臺灣金絲桃",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "臺灣金絲桃"
+    ],
+    "synonyms": [
+      "Takasagoya formosana"
+    ],
+    "alien_type": "native",
+    "name_author": "Maxim.",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Hypericum",
+    "genus_zh": "金絲桃屬",
+    "family": "Hypericaceae",
+    "family_zh": "金絲桃科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0055025",
+    "accepted_name": "Quercus variabilis",
+    "zh_label": "栓皮櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "校力"
+    ],
+    "synonyms": [
+      "Quercus variabilis var. zhongtiaoensis",
+      "Quercus variabilis var. pyramidalis",
+      "Pasania variabilis",
+      "Quercus serrata var. chinensis",
+      "Quercus moulei",
+      "Quercus chinensis",
+      "Quercus bungeana"
+    ],
+    "alien_type": "native",
+    "name_author": "Blume",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Quercus",
+    "genus_zh": "櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0055073",
+    "accepted_name": "Rhododendron kanehirae",
+    "zh_label": "烏來杜鵑",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "金平杜鵑"
+    ],
+    "synonyms": [
+      "Rhododendron kanehirai"
+    ],
+    "alien_type": "native",
+    "name_author": "E.H.Wilson",
+    "redlist": "EW",
+    "rank": "Species",
+    "genus": "Rhododendron",
+    "genus_zh": "杜鵑花屬",
+    "family": "Ericaceae",
+    "family_zh": "杜鵑花科",
+    "order": "Ericales",
+    "order_zh": "杜鵑花目"
+  },
+  {
+    "taxon_id": "t0059048",
+    "accepted_name": "Podocarpus macrophyllus var. macrophyllus",
+    "zh_label": "大葉羅漢松",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "大理羅漢松"
+    ],
+    "synonyms": [
+      "Podocarpus macrophyllus var. piliramulus",
+      "Podocarpus macrophyllus var. rubra",
+      "Podocarpus macrophyllus var. angustifolius"
+    ],
+    "alien_type": "native",
+    "name_author": "(Thunb.) Sweet",
+    "redlist": "NEN",
+    "rank": "Variety",
+    "genus": "Podocarpus",
+    "genus_zh": "羅漢松屬",
+    "family": "Podocarpaceae",
+    "family_zh": "羅漢松科",
+    "order": "Araucariales",
+    "order_zh": "南洋杉目"
+  },
+  {
+    "taxon_id": "t0074679",
+    "accepted_name": "Machilus obovatifolia",
+    "zh_label": "恆春楨楠",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "恆春楨楠",
+      "倒卵葉楠"
+    ],
+    "synonyms": [
+      "Persea obovatifolia",
+      "Cinnamomum obovatifolium",
+      "Machilus suffrutescens"
+    ],
+    "alien_type": "native",
+    "name_author": "(Hayata) Kaneh. & Sasaki",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Machilus",
+    "genus_zh": "楨楠屬",
+    "family": "Lauraceae",
+    "family_zh": "樟科",
+    "order": "Laurales",
+    "order_zh": "樟目"
+  },
+  {
+    "taxon_id": "t0055678",
+    "accepted_name": "Tristellateia australasiae",
+    "zh_label": "三星果藤",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Tristellateia australis"
+    ],
+    "alien_type": "native",
+    "name_author": "A.Rich.",
+    "redlist": "NEN",
+    "rank": "Species",
+    "genus": "Tristellateia",
+    "genus_zh": "三星果藤屬",
+    "family": "Malpighiaceae",
+    "family_zh": "黃褥花科",
+    "order": "Malpighiales",
+    "order_zh": "黃褥花目"
+  },
+  {
+    "taxon_id": "t0055240",
+    "accepted_name": "Scaevola taccada",
+    "zh_label": "草海桐",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "水草"
+    ],
+    "synonyms": [
+      "Lobelia taccada"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Gaertn.) Roxb.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Scaevola",
+    "genus_zh": "草海桐屬",
+    "family": "Goodeniaceae",
+    "family_zh": "草海桐科",
+    "order": "Asterales",
+    "order_zh": "菊目"
+  },
+  {
+    "taxon_id": "t0055015",
+    "accepted_name": "Quercus hypophaea",
+    "zh_label": "灰背櫟",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": true,
+    "alt_labels": [
+      "絨毛青岡"
+    ],
+    "synonyms": [
+      "Cyclobalanopsis hypophaea",
+      "Lithocarpus hypophaeus",
+      "Pasania hypophaea",
+      "Cyclobalanus hypophaea"
+    ],
+    "alien_type": "native",
+    "name_author": "Hayata",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Quercus",
+    "genus_zh": "櫟屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0055215",
+    "accepted_name": "Sambucus chinensis",
+    "zh_label": "冇骨消",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "蒴翟",
+      "接骨草"
+    ],
+    "synonyms": [
+      "Sambucus hookeri",
+      "Sambucus formosana",
+      "Ebulus formosana",
+      "Sambucus formosana var. arborescens"
+    ],
+    "alien_type": "native",
+    "name_author": "Lindl.",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Sambucus",
+    "genus_zh": "接骨木屬",
+    "family": "Adoxaceae",
+    "family_zh": "五福花科",
+    "order": "Dipsacales",
+    "order_zh": "川續斷目"
+  },
+  {
+    "taxon_id": "t0052890",
+    "accepted_name": "Castanopsis indica",
+    "zh_label": "印度苦櫧",
+    "cultivar_of": null,
+    "sources": [
+      "forestry"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "漸尖葉櫧",
+      "恆春椎慄",
+      "枹櫟",
+      "印度栲"
+    ],
+    "synonyms": [
+      "Castanea indica",
+      "Quercus serrata var. roxburghii",
+      "Quercus acutissima var. roxburghii",
+      "Quercus indica",
+      "Quercus serrata",
+      "Quercus roxburghii",
+      "Quercus prinodes",
+      "Quercus dubia",
+      "Castanopsis subacuminata",
+      "Castanopsis macrostachya"
+    ],
+    "alien_type": "native",
+    "name_author": "(Roxb. ex Lindl.) A.DC.",
+    "redlist": "NNT",
+    "rank": "Species",
+    "genus": "Castanopsis",
+    "genus_zh": "栲屬",
+    "family": "Fagaceae",
+    "family_zh": "殼斗科",
+    "order": "Fagales",
+    "order_zh": "殼斗目"
+  },
+  {
+    "taxon_id": "t0104511",
+    "accepted_name": "Artocarpus altilis",
+    "zh_label": "太平洋麵包樹",
+    "cultivar_of": null,
+    "sources": [
+      "campus"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "麵包樹"
+    ],
+    "synonyms": [
+      "Artocarpus incisus",
+      "Radermachia incisa",
+      "Sitodium altile",
+      "Artocarpus communis",
+      "Saccus communis",
+      "Sitodium incisum",
+      "Artocarpus incisifolius"
+    ],
+    "alien_type": "cultured",
+    "name_author": "(Parkinson) Fosberg",
+    "redlist": "NLC",
+    "rank": "Species",
+    "genus": "Artocarpus",
+    "genus_zh": "波羅蜜屬",
+    "family": "Moraceae",
+    "family_zh": "桑科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0075493",
+    "accepted_name": "Prunus yedoensis",
+    "zh_label": "日本櫻花",
+    "cultivar_of": null,
+    "sources": [
+      "campus"
+    ],
+    "is_endemic": false,
+    "alt_labels": [
+      "染井吉野櫻"
+    ],
+    "synonyms": [],
+    "alien_type": "cultured",
+    "name_author": "Matsum.",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Prunus",
+    "genus_zh": "梅屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "t0133636",
+    "accepted_name": "Prunus speciosa",
+    "zh_label": "Prunus speciosa",
+    "cultivar_of": null,
+    "sources": [],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [
+      "Cerasus speciosa",
+      "Prunus lannesiana var. speciosa"
+    ],
+    "alien_type": null,
+    "name_author": "(Koidz.) Ingram",
+    "redlist": null,
+    "rank": "Species",
+    "genus": "Prunus",
+    "genus_zh": "梅屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  },
+  {
+    "taxon_id": "cv:墨染櫻",
+    "accepted_name": "Prunus lannesiana var. speciosa cv. Shin-sumizome",
+    "zh_label": "墨染櫻",
+    "cultivar_of": "t0133636",
+    "sources": [
+      "campus"
+    ],
+    "is_endemic": false,
+    "alt_labels": [],
+    "synonyms": [],
+    "alien_type": null,
+    "name_author": "(Koidz.) Ingram",
+    "redlist": null,
+    "rank": "Cultivar",
+    "genus": "Prunus",
+    "genus_zh": "梅屬",
+    "family": "Rosaceae",
+    "family_zh": "薔薇科",
+    "order": "Rosales",
+    "order_zh": "薔薇目"
+  }
+]

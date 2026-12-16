@@ -39,3 +39,9 @@ def test_eda_keys(raw):
     assert stats["missing_rates"]["newtaipei"]["tree_13"] == 1
     assert sum(r["count"] for r in stats["top_species"]) == 20
     assert all("affected_rows" in s for s in stats["cleaning_steps"])
+
+
+def test_normalize_zh_keeps_traditional_characters():
+    from treegraph.clean import normalize_zh
+    assert normalize_zh("石栗") == "石栗"
+    assert normalize_zh("朴樹") == "朴樹"

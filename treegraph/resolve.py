@@ -61,7 +61,19 @@ def _match(get, zh, sci, cultivar):
                 if hit["taxon_status"] == "accepted":
                     return hit, "sci"
 
-    hits = [h for h in _rows(get, "taxon", common_name=zh) if h["taxon_status"] == "accepted"]
+    hits = []
+    for variant in _zh_variants(zh):
+        hits = [h for h in _rows(get, "taxon", common_name=variant) if h["taxon_status"] == "accepted"]
+        if hits:
+            break
+    if not hits:
+        for variant in _zh_variants(zh):
+            wiki_sci = _wiki_scientific_name(get, variant)
+            if wiki_sci:
+                for status in ("accepted", "not-accepted"):
+                    for hit in _rows(get, "nameMatch", name=normalize_sci(wiki_sci)):
+                        if hit["taicol_name_status"] == status and hit.get("taxon_id"):
+                            return {**hit, "via_wiki": variant, "wiki_sci": wiki_sci}, "wiki"
     infra = bool(INFRA.search(sci) or re.search("變種|亞種|變型", zh))
 
     def priority(hit):
@@ -72,6 +84,39 @@ def _match(get, zh, sci, cultivar):
         return label_priority, preferred
 
     return max(hits, key=priority, default=None), "zh"
+
+
+def _zh_variants(zh):
+    """Lookup spellings for a Chinese name: as given, 台 form (TaiCOL often uses 台),
+    the part before a parenthesis, and each name listed inside it (新北 writes 台灣海棗(刺葵))."""
+    out = [zh, zh.replace("臺", "台")]
+    m = re.match(r"^([^(（]+)[(（]([^)）]+)[)）]", zh)
+    if m:
+        out += [m.group(1), m.group(1).replace("臺", "台")]
+        out += [x for x in re.split("[、,，及]", m.group(2)) if x]
+    out += [v[:-1] for v in list(out) if v.endswith("樹") and len(v) > 2]
+    return list(dict.fromkeys(v for v in out if v))
+
+
+WIKI_API = "https://zh.wikipedia.org/w/api.php"
+WIKIDATA_API = "https://www.wikidata.org/w/api.php"
+
+
+def _wiki_scientific_name(get, zh):
+    """zh Wikipedia page for a common name -> its Wikidata item -> taxon name (P225)."""
+    try:
+        page = get(WIKI_API, {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item",
+                              "redirects": 1, "format": "json", "titles": zh})
+        pages = page.get("query", {}).get("pages", {})
+        qid = next((p.get("pageprops", {}).get("wikibase_item") for p in pages.values()
+                    if p.get("pageprops", {}).get("wikibase_item")), None)
+        if not qid:
+            return None
+        ent = get(WIKIDATA_API, {"action": "wbgetentities", "ids": qid, "props": "claims", "format": "json"})
+        claims = ent["entities"][qid].get("claims", {}).get("P225", [])
+        return claims[0]["mainsnak"]["datavalue"]["value"] if claims else None
+    except (KeyError, IndexError, StopIteration, ValueError):
+        return None
 
 
 def _parent_record(get, hit, zh):
@@ -125,7 +170,9 @@ def resolve_all(candidates: list[Candidate] | None = None, *, get=http.json, art
             entry = dict(raw_name=c["zh"], raw_sci=raw_sci or None, source=source,
                          normalized=sci if method == "sci" else zh, method=method, taxon_id=tid,
                          result="resolved" if tid else "unresolved",
-                         note=(hit.get("taicol_name_status") or "") if hit else "No accepted taxon found")
+                         note=((f"zh Wikipedia {hit['via_wiki']} -> Wikidata P225 {hit['wiki_sci']} -> TaiCOL "
+                                if method == "wiki" else "") + (hit.get("taicol_name_status") or "")) if hit
+                         else "No accepted taxon found")
             merges.append(entry)
             if not tid:
                 unresolved.append(entry)

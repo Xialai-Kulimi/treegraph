@@ -794,6 +794,18 @@
       ]
     },
     {
+      "iri": "https://treegraph.kulimi.tw/ontology#hasLeafArrangement",
+      "label": "has leaf arrangement",
+      "label_zh": "具有葉序",
+      "comment": "Identifies the arrangement of leaves along a stem.",
+      "domain": "tg:Species",
+      "range": "tg:LeafArrangement",
+      "source": "LLM 抽取",
+      "characteristics": [
+        "subproperty of tg:hasTrait"
+      ]
+    },
+    {
       "iri": "https://treegraph.kulimi.tw/ontology#hasLeafHabit",
       "label": "has leaf habit",
       "label_zh": "具有葉性",
@@ -1413,7 +1425,7 @@
   ],
   "counts": {
     "classes": 59,
-    "object_properties": 25,
+    "object_properties": 26,
     "data_properties": 14,
     "rules": 9,
     "alignments": 25

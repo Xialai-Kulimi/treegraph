@@ -43,7 +43,8 @@ def test_unresolved_fallback(tmp_path):
         calls.append(params)
         return {"data": []}
     assert resolve_all([candidate("未知", "Unknown plant")], get=get, artifacts=tmp_path) == []
-    assert calls == [{"name": "Unknown plant"}, {"common_name": "未知"}]
+    assert calls[:2] == [{"name": "Unknown plant"}, {"common_name": "未知"}]
+    assert any(c.get("titles") == "未知" for c in calls)  # Wikipedia fallback was tried
     assert json.loads((tmp_path / "unresolved.json").read_bytes())[0]["source"] == "campus"
 
 
@@ -78,3 +79,10 @@ def test_common_name_rank_across_pages(taicol, tmp_path):
                          get=get, artifacts=tmp_path)
     assert [r["taxon_id"] for r in result] == ["t0054151", "t0054990"]
     assert offsets == [0, 1, 0, 1]
+
+
+def test_zh_variants_cover_parentheses_and_tai():
+    from treegraph.resolve import _zh_variants
+    v = _zh_variants("臺灣海棗(刺葵)")
+    assert "臺灣海棗" in v and "台灣海棗" in v and "刺葵" in v
+    assert "台灣櫸" in _zh_variants("臺灣櫸")

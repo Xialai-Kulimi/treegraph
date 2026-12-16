@@ -597,3 +597,56 @@ tg:Occurrence a owl:Class ;
     rdfs:label "Occurrence"@en, "出現紀錄"@zh-Hant ;
     rdfs:comment "Evidence of an organism occurring at a place."@en ;
     tg:rationale "保留特定地點的出現紀錄，以區分觀察、樹木個體與分類群。"@zh-Hant .
+
+tg:hasLeafArrangement a owl:ObjectProperty ;
+    rdfs:subPropertyOf tg:hasTrait ; rdfs:domain tg:Species ; rdfs:range tg:LeafArrangement ;
+    rdfs:label "has leaf arrangement"@en, "具有葉序"@zh-Hant ;
+    rdfs:comment "Identifies the arrangement of leaves along a stem."@en ; dct:source "LLM 抽取" .
+
+tg:Simple a tg:LeafType ; rdfs:label "Simple leaf"@en, "單葉"@zh-Hant .
+tg:Compound a tg:LeafType ; rdfs:label "Compound leaf"@en, "複葉"@zh-Hant .
+tg:Alternate a tg:LeafArrangement ; rdfs:label "Alternate"@en, "互生"@zh-Hant .
+tg:Opposite a tg:LeafArrangement ; rdfs:label "Opposite"@en, "對生"@zh-Hant .
+tg:Whorled a tg:LeafArrangement ; rdfs:label "Whorled"@en, "輪生"@zh-Hant .
+tg:White a tg:FlowerColor ; rdfs:label "White"@en, "白色"@zh-Hant .
+tg:Yellow a tg:FlowerColor ; rdfs:label "Yellow"@en, "黃色"@zh-Hant .
+tg:Red a tg:FlowerColor ; rdfs:label "Red"@en, "紅色"@zh-Hant .
+tg:Pink a tg:FlowerColor ; rdfs:label "Pink"@en, "粉紅色"@zh-Hant .
+tg:Purple a tg:FlowerColor ; rdfs:label "Purple"@en, "紫色"@zh-Hant .
+tg:Green a tg:FlowerColor ; rdfs:label "Green"@en, "綠色"@zh-Hant .
+tg:Orange a tg:FlowerColor ; rdfs:label "Orange"@en, "橙色"@zh-Hant .
+tg:Blue a tg:FlowerColor ; rdfs:label "Blue"@en, "藍色"@zh-Hant .
+tg:Drupe a tg:FruitType ; rdfs:label "Drupe"@en, "核果"@zh-Hant .
+tg:Berry a tg:FruitType ; rdfs:label "Berry"@en, "漿果"@zh-Hant .
+tg:Pod a tg:FruitType ; rdfs:label "Legume"@en, "莢果"@zh-Hant .
+tg:Capsule a tg:FruitType ; rdfs:label "Capsule"@en, "蒴果"@zh-Hant .
+tg:Samara a tg:FruitType ; rdfs:label "Samara"@en, "翅果"@zh-Hant .
+tg:Nut a tg:FruitType ; rdfs:label "Nut"@en, "堅果"@zh-Hant .
+tg:Pome a tg:FruitType ; rdfs:label "Pome"@en, "梨果"@zh-Hant .
+tg:Syconium a tg:FruitType ; rdfs:label "Syconium"@en, "隱花果"@zh-Hant .
+tg:Ornamental a tg:Use ; rdfs:label "Ornamental"@en, "觀賞"@zh-Hant .
+tg:Timber a tg:Use ; rdfs:label "Timber"@en, "木材"@zh-Hant .
+tg:Medicinal a tg:Use ; rdfs:label "Medicinal"@en, "藥用"@zh-Hant .
+tg:Food a tg:Use ; rdfs:label "Food"@en, "食用"@zh-Hant .
+tg:Hedge a tg:Use ; rdfs:label "Hedge"@en, "綠籬"@zh-Hant .
+tg:Shade a tg:Use ; rdfs:label "Shade"@en, "遮蔭"@zh-Hant .
+tg:Month1 a tg:Month ; rdf:value 1 ; rdfs:label "Month 1"@en, "1 月"@zh-Hant .
+tg:Month2 a tg:Month ; rdf:value 2 ; rdfs:label "Month 2"@en, "2 月"@zh-Hant .
+tg:Month3 a tg:Month ; rdf:value 3 ; rdfs:label "Month 3"@en, "3 月"@zh-Hant .
+tg:Month4 a tg:Month ; rdf:value 4 ; rdfs:label "Month 4"@en, "4 月"@zh-Hant .
+tg:Month5 a tg:Month ; rdf:value 5 ; rdfs:label "Month 5"@en, "5 月"@zh-Hant .
+tg:Month6 a tg:Month ; rdf:value 6 ; rdfs:label "Month 6"@en, "6 月"@zh-Hant .
+tg:Month7 a tg:Month ; rdf:value 7 ; rdfs:label "Month 7"@en, "7 月"@zh-Hant .
+tg:Month8 a tg:Month ; rdf:value 8 ; rdfs:label "Month 8"@en, "8 月"@zh-Hant .
+tg:Month9 a tg:Month ; rdf:value 9 ; rdfs:label "Month 9"@en, "9 月"@zh-Hant .
+tg:Month10 a tg:Month ; rdf:value 10 ; rdfs:label "Month 10"@en, "10 月"@zh-Hant .
+tg:Month11 a tg:Month ; rdf:value 11 ; rdfs:label "Month 11"@en, "11 月"@zh-Hant .
+tg:Month12 a tg:Month ; rdf:value 12 ; rdfs:label "Month 12"@en, "12 月"@zh-Hant .
+
+tg:SmallTree a tg:GrowthForm ; rdfs:label "Small tree"@en, "小喬木"@zh-Hant .
+tg:Vine a tg:GrowthForm ; rdfs:label "Vine"@en, "藤本"@zh-Hant .
+
+# These existing class IRIs also serve as the controlled leaf-habit values.
+tg:Evergreen a tg:LeafHabit .
+tg:Deciduous a tg:LeafHabit .
+tg:SemiDeciduous a tg:LeafHabit .
