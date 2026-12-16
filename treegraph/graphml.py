@@ -375,9 +375,9 @@ def insights(result, species_path=None) -> list[dict]:
     out.append(dict(
         title_zh="行道樹主流是一個跨科的群體",
         text_zh=f"社群 {street['id']} 的 {p['n']} 種裡有 {p['street']} 種出現在行道樹清冊，跨 {len(street['families'])} 個科，"
-                f"但只有 {p['native']} 種是原生（{p['native'] / p['n']:.0%}）。{names}都在這一群：它們被分在一起，是因為種在同樣的行政區，不是因為親緣相近。",
+                f"但只有 {p['native']} 種是原生（{p['native'] / p['n']:.0%}）。{names}都在這一群：這個分群主要反映它們共同出現的行政區，而非親緣相近。",
         text=f"Community {street['id']}: {p['street']} of its {p['n']} species are street trees, spanning {len(street['families'])} families, "
-             f"but only {p['native']} ({p['native'] / p['n']:.0%}) are native. They group by the districts they share, not by lineage."))
+             f"but only {p['native']} ({p['native'] / p['n']:.0%}) are native. The grouping mainly reflects the districts they share rather than lineage."))
     native = max(comms, key=lambda c: prof[c["id"]]["forestry"] / c["size"])
     p = prof[native["id"]]
     out.append(dict(
@@ -397,9 +397,9 @@ def insights(result, species_path=None) -> list[dict]:
     out.append(dict(
         title_zh="不給分類資訊，同科的樹不會聚在一起",
         text_zh=f"拿掉分類階層的邊後，社群的科別純度只有 {fp['without_taxonomy']:.1%}；加回分類邊才升到 {fp['with_taxonomy']:.1%}。"
-                "城市選樹看的是功能、花期與地點，而不是親緣。",
+                "分群主要反映功能、花期與地點等共同特徵，而非親緣。",
         text=f"Family purity is {fp['without_taxonomy']:.1%} without taxonomy edges and {fp['with_taxonomy']:.1%} with them: "
-             "planting follows function, season and place, not lineage."))
+             "the clusters mainly reflect shared function, season and place rather than lineage."))
     lp = result["link_prediction"]
     out.append(dict(
         title_zh="圖嵌入可以補資料缺口",

@@ -14304,8 +14304,8 @@
   "insights": [
     {
       "title_zh": "行道樹主流是一個跨科的群體",
-      "text_zh": "社群 1 的 67 種裡有 66 種出現在行道樹清冊，跨 27 個科，但只有 24 種是原生（36%）。茄冬、木棉、樟樹、榕樹、大王椰子都在這一群：它們被分在一起，是因為種在同樣的行政區，不是因為親緣相近。",
-      "text": "Community 1: 66 of its 67 species are street trees, spanning 27 families, but only 24 (36%) are native. They group by the districts they share, not by lineage."
+      "text_zh": "社群 1 的 67 種裡有 66 種出現在行道樹清冊，跨 27 個科，但只有 24 種是原生（36%）。茄冬、木棉、樟樹、榕樹、大王椰子都在這一群：這個分群主要反映它們共同出現的行政區，而非親緣相近。",
+      "text": "Community 1: 66 of its 67 species are street trees, spanning 27 families, but only 24 (36%) are native. The grouping mainly reflects the districts they share rather than lineage."
     },
     {
       "title_zh": "推薦的原生樹種自成一群，和街上的樹分開",
@@ -14319,8 +14319,8 @@
     },
     {
       "title_zh": "不給分類資訊，同科的樹不會聚在一起",
-      "text_zh": "拿掉分類階層的邊後，社群的科別純度只有 11.2%；加回分類邊才升到 26.2%。城市選樹看的是功能、花期與地點，而不是親緣。",
-      "text": "Family purity is 11.2% without taxonomy edges and 26.2% with them: planting follows function, season and place, not lineage."
+      "text_zh": "拿掉分類階層的邊後，社群的科別純度只有 11.2%；加回分類邊才升到 26.2%。分群主要反映功能、花期與地點等共同特徵，而非親緣。",
+      "text": "Family purity is 11.2% without taxonomy edges and 26.2% with them: the clusters mainly reflect shared function, season and place rather than lineage."
     },
     {
       "title_zh": "圖嵌入可以補資料缺口",
