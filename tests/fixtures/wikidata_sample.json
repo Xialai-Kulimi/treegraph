@@ -1,0 +1,386 @@
+{
+  "head" : {
+    "vars" : [ "item", "name", "useLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "纤维"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "纤维"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "食物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "食物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "木材"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "食物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "食物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "纤维"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "纤维"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "木材"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "药用植物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "藥用植物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "药用植物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "藥用植物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "染料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "染料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "建筑材料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "建筑材料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "蔬菜"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "建築材料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "饲料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "建築材料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "蔬菜"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "飼料"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q714180"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "祭祀"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Ficus microcarpa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh",
+        "type" : "literal",
+        "value" : "染料植物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8248272"
+      },
+      "useLabel" : {
+        "xml:lang" : "zh-hant",
+        "type" : "literal",
+        "value" : "染料植物"
+      },
+      "name" : {
+        "type" : "literal",
+        "value" : "Bischofia javanica"
+      }
+    } ]
+  }
+}

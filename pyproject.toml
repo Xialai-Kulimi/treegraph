@@ -1,0 +1,15 @@
+[project]
+name = "treegraph"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "pandas", "httpx", "rdflib", "owlrl", "pyshacl", "networkx", "python-louvain",
+  "numpy", "scikit-learn", "fastapi", "uvicorn", "beautifulsoup4", "lxml", "opencc-python-reimplemented",
+  "gensim",
+]
+[project.optional-dependencies]
+embed = ["sentence-transformers"]
+[dependency-groups]
+dev = ["pytest"]
+[tool.uv]
+package = false
