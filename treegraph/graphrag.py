@@ -80,6 +80,8 @@ SPARQL_SYSTEM = ("You write one SPARQL 1.1 SELECT query for an RDF knowledge gra
                  "when a name links to several species, use VALUES ?sp { <iri1> <iri2> } and let the other patterns decide. "
                  "Any ?district must be typed: ?district a tg:District. Genus and family: ?sp tg:parentTaxon+ ?g . ?g a tg:Genus . "
                  "?sp tg:parentTaxon+ ?f . ?f a tg:Family. Origin status: ?sp tg:hasOriginStatus ?o . ?o rdfs:label ?oName. "
+                 "When the question is about species, also SELECT their tg:scientificName. When it names two places, "
+                 "add a column saying which place each row belongs to (BIND(\"台科大\" AS ?where) inside each UNION branch). "
                  "Apply these rules directly; do not deliberate over conventions. For list questions return DISTINCT "
                  "name columns only (no counts unless asked).")
 
