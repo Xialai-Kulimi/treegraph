@@ -8,10 +8,15 @@ class LLMUnavailable(RuntimeError):
     """The model endpoint could not serve the request."""
 
 
-def chat(messages: list[dict], *, json_schema: dict | None = None, timeout: float = 120) -> str:
+def chat(messages: list[dict], *, json_schema: dict | None = None, timeout: float = 120,
+         thinking: bool = True, max_tokens: int | None = None) -> str:
     base = os.getenv("TREEGRAPH_LLM_BASE", "https://promus.kulimi.tw/v1").rstrip("/")
     body = dict(model=os.getenv("TREEGRAPH_LLM_MODEL", "qwen3.8-flash-next-zh-hant"),
                 messages=messages, stream=False, seed=42)
+    if not thinking:
+        body["chat_template_kwargs"] = {"enable_thinking": False}
+    if max_tokens:
+        body["max_tokens"] = max_tokens
     if json_schema is not None:
         body["response_format"] = {"type": "json_schema", "json_schema": {"name": "out", "schema": json_schema}}
     try:

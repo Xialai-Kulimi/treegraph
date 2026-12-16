@@ -78,7 +78,7 @@ export default function GraphMl() {
                       <select className="field" value={currentId} onChange={(e) => setPick(e.target.value)} aria-label="Species for similarity" style={{ width: '100%', marginBottom: 12 }}>
                         {similarKeys.map((k) => <option key={k} value={k}>{names.get(k) ?? k}</option>)}
                       </select>
-                      {current.slice(0, 10).map(([tid, score]) => (
+                      {current.slice(0, 10).map((e) => Array.isArray(e) ? { tid: e[0], score: e[1] } : { tid: e.taxon_id, score: e.score }).map(({ tid, score }) => (
                         <HBar key={tid} label={<Link to={`/species/${encodeURIComponent(tid)}`}>{names.get(tid) ?? tid}</Link>} value={score} max={1} display={score.toFixed(3)} />
                       ))}
                     </>

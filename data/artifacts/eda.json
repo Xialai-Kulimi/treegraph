@@ -530,9 +530,9 @@
   "cleaning_steps": [
     {
       "step": "normalize_zh",
-      "before_example": "馬拉巴栗",
-      "after_example": "馬拉巴慄",
-      "affected_rows": 520
+      "before_example": "榕樹(錐形榕、矮榕、層次榕)",
+      "after_example": "榕樹錐形榕矮榕層次榕",
+      "affected_rows": 200
     },
     {
       "step": "normalize_sci",
@@ -540,5 +540,10 @@
       "after_example": "Ligustrum liukiuense",
       "affected_rows": 148
     }
-  ]
+  ],
+  "coverage": {
+    "wiki_text": 94.44,
+    "flowering_months": 52.22,
+    "wikidata_qid": 94.81
+  }
 }

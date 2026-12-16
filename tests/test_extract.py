@@ -17,7 +17,7 @@ def test_extracts_only_grounded_typed_facts(monkeypatch):
         ("hasFruitType", "Drupe", "forestry", ""),
     ]
 
-    def chat(messages, *, json_schema):
+    def chat(messages, *, json_schema, **kwargs):
         prompt = str(messages)
         for values in extract.allowed_values().values():
             assert all(str(v) in prompt for v in values)

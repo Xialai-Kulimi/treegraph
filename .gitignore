@@ -7,3 +7,7 @@ node_modules/
 web/dist/
 .superpowers/
 *.pyc
+data/artifacts/kg.ttl
+data/artifacts/kg.trig
+data/artifacts/rag_index.npz
+data/logs/

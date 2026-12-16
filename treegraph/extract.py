@@ -1,3 +1,4 @@
+import os
 """Extract and independently validate source-grounded trait claims."""
 import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -44,7 +45,11 @@ def allowed_values():
 
 def _texts(species):
     sources = {"wiki": species.get("wiki_text"), "forestry": (species.get("forestry") or {}).get("announcement")}
-    return {k: v for k, v in sources.items() if v and v.strip()}
+    # The morphology description sits near the top of a Wikipedia article; cap length so one call stays fast.
+    return {k: v.strip()[:MAX_SOURCE_CHARS] for k, v in sources.items() if v and v.strip()}
+
+
+MAX_SOURCE_CHARS = 3000
 
 
 def extract_traits(species: dict) -> ExtractionResult:
@@ -63,7 +68,8 @@ def extract_traits(species: dict) -> ExtractionResult:
               + json.dumps(allowed, ensure_ascii=False))
     messages = [{"role": "system", "content": prompt},
                 {"role": "user", "content": json.dumps(sources, ensure_ascii=False)}]
-    facts = json.loads(chat(messages, json_schema=schema))["facts"]
+    facts = json.loads(chat(messages, json_schema=schema, timeout=float(os.getenv("TREEGRAPH_EXTRACT_TIMEOUT", "600")),
+                            thinking=False, max_tokens=4000))["facts"]
     if not isinstance(facts, list):
         raise ValueError("Expected a facts array")
     for fact in facts:

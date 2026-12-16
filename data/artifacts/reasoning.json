@@ -1,0 +1,932 @@
+{
+  "new_triples": 127475,
+  "examples": [
+    {
+      "rule_id": "Transitivity",
+      "premises": [
+        "北宜路 隸屬地點 新店區",
+        "新店區 隸屬地點 新北市"
+      ],
+      "conclusion": "北宜路 隸屬地點 新北市",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "Transitivity",
+      "premises": [
+        "185號綠地 隸屬地點 北投區",
+        "北投區 隸屬地點 臺北市",
+        "臺北市 隸屬地點 臺灣"
+      ],
+      "conclusion": "185號綠地 隸屬地點 臺灣",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "Transitivity",
+      "premises": [
+        "八里大道 隸屬地點 八里區",
+        "八里區 隸屬地點 新北市"
+      ],
+      "conclusion": "八里大道 隸屬地點 新北市",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "OccurrenceChain",
+      "premises": [
+        "BT0614021096 樹種 榕樹",
+        "BT0614021096 所在地 文林路",
+        "文林路 隸屬地點 士林區"
+      ],
+      "conclusion": "榕樹 分布於 士林區",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "OccurrenceChain",
+      "premises": [
+        "BT0614021096 樹種 榕樹",
+        "BT0614021096 所在地 文林路",
+        "文林路 隸屬地點 士林區",
+        "士林區 隸屬地點 臺北市"
+      ],
+      "conclusion": "榕樹 分布於 臺北市",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "OccurrenceChain",
+      "premises": [
+        "BT0614021096 樹種 榕樹",
+        "BT0614021096 所在地 文林路",
+        "文林路 隸屬地點 士林區",
+        "士林區 隸屬地點 臺北市",
+        "臺北市 隸屬地點 臺灣"
+      ],
+      "conclusion": "榕樹 分布於 臺灣",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "InverseLocation",
+      "premises": [
+        "BT0614021096 所在地 文林路"
+      ],
+      "conclusion": "文林路 包含樹木 BT0614021096",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "InverseLocation",
+      "premises": [
+        "BT0614021097 所在地 文林路"
+      ],
+      "conclusion": "文林路 包含樹木 BT0614021097",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "InverseLocation",
+      "premises": [
+        "BT0614021098 所在地 文林路"
+      ],
+      "conclusion": "文林路 包含樹木 BT0614021098",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "EndemicIsNative",
+      "premises": [
+        "臺灣欒樹 具有原生性 特有",
+        "特有屬於原生"
+      ],
+      "conclusion": "臺灣欒樹 具有原生性 原生",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "EndemicIsNative",
+      "premises": [
+        "青楓 具有原生性 特有",
+        "特有屬於原生"
+      ],
+      "conclusion": "青楓 具有原生性 原生",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "EndemicIsNative",
+      "premises": [
+        "水柳 具有原生性 特有",
+        "特有屬於原生"
+      ],
+      "conclusion": "水柳 具有原生性 原生",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "DisjointStatuses",
+      "kind": "illustrative",
+      "premises": [
+        "示例物種甲的來源甲記為原生，來源乙記為歸化",
+        "原生與歸化互斥"
+      ],
+      "conclusion": "示例物種甲的狀態不相容"
+    },
+    {
+      "rule_id": "DisjointStatuses",
+      "kind": "illustrative",
+      "premises": [
+        "示例物種乙的來源甲記為栽培，來源乙記為原生",
+        "栽培與原生互斥"
+      ],
+      "conclusion": "示例物種乙的狀態不相容"
+    },
+    {
+      "rule_id": "DisjointStatuses",
+      "kind": "illustrative",
+      "premises": [
+        "示例物種丙的來源甲記為常綠，來源乙記為落葉",
+        "常綠與落葉互斥"
+      ],
+      "conclusion": "示例物種丙的狀態不相容"
+    },
+    {
+      "rule_id": "Cardinality",
+      "premises": [
+        "榕樹 正名 Ficus microcarpa",
+        "葉性有 0 筆"
+      ],
+      "conclusion": "榕樹 符合物種基數限制",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "Cardinality",
+      "premises": [
+        "茄冬 正名 Bischofia javanica",
+        "葉性有 0 筆"
+      ],
+      "conclusion": "茄冬 符合物種基數限制",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "Cardinality",
+      "premises": [
+        "樟樹 正名 Camphora officinarum",
+        "葉性有 0 筆"
+      ],
+      "conclusion": "樟樹 符合物種基數限制",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "OutdatedName",
+      "premises": [
+        "校園學名 Pterocarpus indicus；TaiCOL 正名 Pterocarpus indica"
+      ],
+      "conclusion": "印度紫檀 · 過時學名",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "OutdatedName",
+      "premises": [
+        "校園學名 Eucalyptus citriodora Hook.；TaiCOL 正名 Eucalyptus maculata var. citriodora"
+      ],
+      "conclusion": "檸檬桉 · 過時學名",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "OutdatedName",
+      "premises": [
+        "校園學名 Artocarpus incisa (Thunb.) L. f；TaiCOL 正名 Artocarpus altilis"
+      ],
+      "conclusion": "太平洋麵包樹 · 過時學名",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "NameInconsistency",
+      "premises": [
+        "t0046305：taicol/taipei「榕樹」；newtaipei「榕樹(錐形榕、矮榕、層次榕)」；newtaipei「榕樹錐形榕矮榕層次榕」"
+      ],
+      "conclusion": "榕樹 · 命名不一致",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "NameInconsistency",
+      "premises": [
+        "t0040381：forestry/taicol「茄冬」；campus/newtaipei/taipei「茄苳」"
+      ],
+      "conclusion": "茄冬 · 命名不一致",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "NameInconsistency",
+      "premises": [
+        "t0054428：taicol「楝」；forestry「楝樹」；newtaipei/taipei「苦楝」"
+      ],
+      "conclusion": "楝 · 命名不一致",
+      "kind": "observed"
+    },
+    {
+      "rule_id": "SourceConflict",
+      "kind": "illustrative",
+      "premises": [
+        "來源甲將示例物種甲記為原生",
+        "來源乙記為歸化",
+        "原生與歸化互斥"
+      ],
+      "conclusion": "示例物種甲有來源矛盾"
+    },
+    {
+      "rule_id": "SourceConflict",
+      "kind": "illustrative",
+      "premises": [
+        "來源甲將示例物種乙記為栽培",
+        "來源乙記為原生",
+        "栽培與原生互斥"
+      ],
+      "conclusion": "示例物種乙有來源矛盾"
+    },
+    {
+      "rule_id": "SourceConflict",
+      "kind": "illustrative",
+      "premises": [
+        "來源甲將示例物種丙記為常綠",
+        "來源乙記為落葉",
+        "常綠與落葉互斥"
+      ],
+      "conclusion": "示例物種丙有來源矛盾"
+    }
+  ],
+  "shacl": {
+    "conforms": true,
+    "violation_count": 0,
+    "violations": []
+  },
+  "issues": [
+    {
+      "type": "OutdatedName",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054990",
+      "detail": "校園學名 Pterocarpus indicus；TaiCOL 正名 Pterocarpus indica",
+      "sources": [
+        "campus",
+        "taicol"
+      ]
+    },
+    {
+      "type": "OutdatedName",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0073459",
+      "detail": "校園學名 Eucalyptus citriodora Hook.；TaiCOL 正名 Eucalyptus maculata var. citriodora",
+      "sources": [
+        "campus",
+        "taicol"
+      ]
+    },
+    {
+      "type": "OutdatedName",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0104511",
+      "detail": "校園學名 Artocarpus incisa (Thunb.) L. f；TaiCOL 正名 Artocarpus altilis",
+      "sources": [
+        "campus",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0046305",
+      "detail": "t0046305：taicol/taipei「榕樹」；newtaipei「榕樹(錐形榕、矮榕、層次榕)」；newtaipei「榕樹錐形榕矮榕層次榕」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0040381",
+      "detail": "t0040381：forestry/taicol「茄冬」；campus/newtaipei/taipei「茄苳」",
+      "sources": [
+        "campus",
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054428",
+      "detail": "t0054428：taicol「楝」；forestry「楝樹」；newtaipei/taipei「苦楝」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053733",
+      "detail": "t0053733：forestry/newtaipei/taipei「光蠟樹」；taicol「白雞油」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055641",
+      "detail": "t0055641：taicol/taipei「烏桕」；newtaipei「烏臼」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0073060",
+      "detail": "t0073060：newtaipei/taipei「阿勃勒」；taicol「阿勒勃」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054396",
+      "detail": "t0054396：newtaipei/taipei「檬果」；newtaipei/taicol/taipei「芒果」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0049380",
+      "detail": "t0049380：forestry/taicol/taipei「櫸」；newtaipei/taipei「臺灣櫸」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053763",
+      "detail": "t0053763：forestry/taicol「恆春福木」；newtaipei/taipei「福木」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0046293",
+      "detail": "t0046293：newtaipei/taipei「垂榕」；taicol「白榕」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0027061",
+      "detail": "t0027061：taicol「大葉羅漢松」；newtaipei/taipei「羅漢松」；TaiCOL 中文名「大葉羅漢松」對應 t0059048",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055570",
+      "detail": "t0055570：newtaipei/taicol/taipei「欖仁」；campus/forestry/taipei「欖仁樹」",
+      "sources": [
+        "campus",
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055523",
+      "detail": "t0055523：taicol「堇寶蓮」；taipei「肯氏蒲桃」",
+      "sources": [
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0040354",
+      "detail": "t0040354：newtaipei「艷紫荊」；campus/newtaipei/taicol/taipei「豔紫荊」",
+      "sources": [
+        "campus",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055559",
+      "detail": "t0055559：taipei「落羽杉」；campus/newtaipei/taicol/taipei「落羽松」",
+      "sources": [
+        "campus",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0069515",
+      "detail": "t0069515：newtaipei/taicol/taipei「黃花風鈴木」；taipei「黃金風鈴木」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053601",
+      "detail": "t0053601：newtaipei/taicol/taipei「刺桐」；newtaipei「莿桐」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053395",
+      "detail": "t0053395：newtaipei/taicol/taipei「龍眼」；taipei「龍眼樹」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054450",
+      "detail": "t0054450：newtaipei/taipei「玉蘭」；taicol/taipei「白玉蘭」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0059102",
+      "detail": "t0059102：taicol/taipei「梅」；newtaipei「梅樹」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054888",
+      "detail": "t0054888：newtaipei/taipei「緬梔」；newtaipei/taicol「雞蛋花」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0024574",
+      "detail": "t0024574：taicol「緬梔屬」；taipei「緬梔花」",
+      "sources": [
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0073262",
+      "detail": "t0073262：taicol「柚」；newtaipei/taipei「柚子」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0075302",
+      "detail": "t0075302：taipei「溼地松」；taicol「濕地松」",
+      "sources": [
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0074451",
+      "detail": "t0074451：newtaipei/taicol「臘腸樹」；taipei「蠟腸樹」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0058988",
+      "detail": "t0058988：newtaipei「台灣海棗(刺葵)」；forestry/taicol/taipei「臺灣海棗」；newtaipei「臺灣海棗刺葵」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0061023",
+      "detail": "t0061023：taicol/taipei「亞力山大椰子」；campus/taipei「亞歷山大椰子」",
+      "sources": [
+        "campus",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054660",
+      "detail": "t0054660：taicol「木犀」；newtaipei/taipei「桂花」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054982",
+      "detail": "t0054982：taicol/taipei「番石榴」；newtaipei/taipei「芭樂」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0052612",
+      "detail": "t0052612：newtaipei「南洋杉」；campus/newtaipei/taicol/taipei「肯氏南洋杉」",
+      "sources": [
+        "campus",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055606",
+      "detail": "t0055606：newtaipei/taicol/taipei「側柏」；newtaipei/taipei「扁柏」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0052910",
+      "detail": "t0052910：taicol/taipei「石朴」；forestry「臺灣朴樹」",
+      "sources": [
+        "forestry",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0075493",
+      "detail": "t0075493：taipei「吉野櫻」；taicol「日本櫻花」；campus「染井吉野櫻」",
+      "sources": [
+        "campus",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054368",
+      "detail": "t0054368：taipei「紅楠」；forestry/taicol「豬腳楠」",
+      "sources": [
+        "forestry",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0040347",
+      "detail": "t0040347：taicol「水茄冬」；forestry/newtaipei/taipei「穗花棋盤腳」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0046127",
+      "detail": "t0046127：forestry/taicol「江某」；newtaipei「鴨腳木」；taipei「鵝掌柴」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0123762",
+      "detail": "t0123762：taicol「海南山菜豆」；newtaipei/taipei「海南菜豆樹」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0046322",
+      "detail": "t0046322：taipei「島榕」；taicol「白肉榕」",
+      "sources": [
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053442",
+      "detail": "t0053442：taicol「巴西鐵樹」；taipei「香龍血樹」",
+      "sources": [
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0031390",
+      "detail": "t0031390：newtaipei/taipei「木瓜」；taicol「粒突箱魨」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053417",
+      "detail": "t0053417：taipei「象牙柿」；forestry/taicol「象牙樹」",
+      "sources": [
+        "forestry",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0058814",
+      "detail": "t0058814：newtaipei/taipei「金桔」；taicol「長壽金柑」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0040179",
+      "detail": "t0040179：taicol「番荔枝」；newtaipei/taipei「釋迦」",
+      "sources": [
+        "newtaipei",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055305",
+      "detail": "t0055305：forestry/taipei「臺東漆」；taicol「臺東漆樹」",
+      "sources": [
+        "forestry",
+        "taicol",
+        "taipei"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0028443",
+      "detail": "t0028443：newtaipei「含笑」；taicol「細斑瞻星魚」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0023810",
+      "detail": "t0023810：newtaipei「尤加利樹」；taicol「桉屬」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054862",
+      "detail": "t0054862：newtaipei「山欖」；taicol「樹青」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0055194",
+      "detail": "t0055194：taicol「垂柳」；newtaipei「柳樹(垂柳)」；newtaipei「柳樹垂柳」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053766",
+      "detail": "t0053766：forestry/taicol「山黃梔」；newtaipei「梔子花」",
+      "sources": [
+        "forestry",
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0002637",
+      "detail": "t0002637：taicol「楓屬」；newtaipei「楓樹」；newtaipei「槭樹」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0075945",
+      "detail": "t0075945：taicol「槐樹」；newtaipei「槐樹(及黃槐)」；newtaipei「槐樹及黃槐」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0073028",
+      "detail": "t0073028：newtaipei「橄欖樹(錫蘭)」；newtaipei「橄欖樹錫蘭」；taicol「青橄欖」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053928",
+      "detail": "t0053928：taicol「巴西橡膠樹」；newtaipei「橡膠樹」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0028947",
+      "detail": "t0028947：newtaipei「紅花(洋紅)風鈴木」；newtaipei「紅花洋紅風鈴木」；taicol「點帶石斑魚」",
+      "sources": [
+        "newtaipei",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054229",
+      "detail": "t0054229：forestry「日本女貞」；taicol「琉球女貞」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0086525",
+      "detail": "t0086525：forestry「烏心石」；taicol「臺灣烏心石」；TaiCOL 中文名「烏心石」對應 t0100565",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054288",
+      "detail": "t0054288：forestry「小西氏石櫟」；taicol「油葉石櫟」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0060878",
+      "detail": "t0060878：taicol「紅柴」；forestry「臺灣樹蘭」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0086903",
+      "detail": "t0086903：taicol「蘭嶼肉荳蔻」；forestry「蘭嶼肉豆蔻」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0059139",
+      "detail": "t0059139：forestry「臺東火刺木」；taicol「臺灣火刺木」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0040583",
+      "detail": "t0040583：taicol「日本山茶」；forestry「臺灣山茶花」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0054861",
+      "detail": "t0054861：taicol「七里香」；forestry「臺灣海桐」；TaiCOL 中文名「臺灣海桐」對應 t0121664",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053764",
+      "detail": "t0053764：campus「福木」；forestry/taicol「菲島福木」",
+      "sources": [
+        "campus",
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0053937",
+      "detail": "t0053937：taicol「山芙蓉」；forestry「臺灣山芙蓉」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0074679",
+      "detail": "t0074679：forestry「倒卵葉楠」；taicol「恆春楨楠」",
+      "sources": [
+        "forestry",
+        "taicol"
+      ]
+    },
+    {
+      "type": "NameInconsistency",
+      "entity": "https://treegraph.kulimi.tw/id/species/t0104511",
+      "detail": "t0104511：taicol「太平洋麵包樹」；campus「麵包樹」；TaiCOL 中文名「麵包樹」對應 t0040269",
+      "sources": [
+        "campus",
+        "taicol"
+      ]
+    }
+  ]
+}

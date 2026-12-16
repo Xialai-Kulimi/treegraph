@@ -574,20 +574,20 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "羅漢松",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0027061",
+    "result": "resolved",
+    "note": "zh Wikipedia 羅漢松 -> Wikidata P225 Podocarpus macrophyllus -> TaiCOL accepted"
   },
   {
     "raw_name": "羅漢松",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "羅漢松",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0027061",
+    "result": "resolved",
+    "note": "zh Wikipedia 羅漢松 -> Wikidata P225 Podocarpus macrophyllus -> TaiCOL accepted"
   },
   {
     "raw_name": "黃脈刺桐",
@@ -674,10 +674,10 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "肯氏蒲桃",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0055523",
+    "result": "resolved",
+    "note": "zh Wikipedia 肯氏蒲桃 -> Wikidata P225 Syzygium cumini -> TaiCOL accepted"
   },
   {
     "raw_name": "黃椰子",
@@ -934,10 +934,10 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "落羽杉",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0055559",
+    "result": "resolved",
+    "note": "zh Wikipedia 落羽杉 -> Wikidata P225 Taxodium distichum -> TaiCOL accepted"
   },
   {
     "raw_name": "龍柏",
@@ -1013,21 +1013,21 @@
     "raw_name": "馬拉巴栗",
     "raw_sci": null,
     "source": "taipei",
-    "normalized": "馬拉巴慄",
+    "normalized": "馬拉巴栗",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0054670",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "馬拉巴栗",
     "raw_sci": null,
     "source": "newtaipei",
-    "normalized": "馬拉巴慄",
+    "normalized": "馬拉巴栗",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0054670",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "烏心石",
@@ -1283,21 +1283,21 @@
     "raw_name": "朴樹",
     "raw_sci": null,
     "source": "taipei",
-    "normalized": "樸樹",
+    "normalized": "朴樹",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0052914",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "朴樹",
     "raw_sci": null,
     "source": "newtaipei",
-    "normalized": "樸樹",
+    "normalized": "朴樹",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0052914",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "大葉桃花心木",
@@ -1444,30 +1444,30 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "緬梔花",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0024574",
+    "result": "resolved",
+    "note": "zh Wikipedia 緬梔花 -> Wikidata P225 Plumeria -> TaiCOL accepted"
   },
   {
     "raw_name": "柚子",
     "raw_sci": null,
     "source": "taipei",
     "normalized": "柚子",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0073262",
+    "result": "resolved",
+    "note": "zh Wikipedia 柚子 -> Wikidata P225 Citrus maxima -> TaiCOL accepted"
   },
   {
     "raw_name": "柚子",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "柚子",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0073262",
+    "result": "resolved",
+    "note": "zh Wikipedia 柚子 -> Wikidata P225 Citrus maxima -> TaiCOL accepted"
   },
   {
     "raw_name": "溼地松",
@@ -1664,20 +1664,20 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "臺灣櫸",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0049380",
+    "result": "resolved",
+    "note": "zh Wikipedia 臺灣櫸 -> Wikidata P225 Zelkova serrata -> TaiCOL accepted"
   },
   {
     "raw_name": "臺灣櫸",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "臺灣櫸",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0049380",
+    "result": "resolved",
+    "note": "zh Wikipedia 臺灣櫸 -> Wikidata P225 Zelkova serrata -> TaiCOL accepted"
   },
   {
     "raw_name": "檳榔",
@@ -1973,11 +1973,11 @@
     "raw_name": "石朴",
     "raw_sci": null,
     "source": "taipei",
-    "normalized": "石樸",
+    "normalized": "石朴",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0052910",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "槭葉翅子木",
@@ -2034,10 +2034,10 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "吉野櫻",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0075493",
+    "result": "resolved",
+    "note": "zh Wikipedia 吉野櫻 -> Wikidata P225 Prunus × yedoensis -> TaiCOL accepted"
   },
   {
     "raw_name": "厚皮香",
@@ -2263,21 +2263,21 @@
     "raw_name": "石栗",
     "raw_sci": null,
     "source": "taipei",
-    "normalized": "石慄",
+    "normalized": "石栗",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0033686",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "石栗",
     "raw_sci": null,
     "source": "newtaipei",
-    "normalized": "石慄",
+    "normalized": "石栗",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0033686",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "凍子椰子",
@@ -2385,9 +2385,9 @@
     "source": "taipei",
     "normalized": "龍眼樹",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0053395",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "臺灣肖楠",
@@ -2504,20 +2504,20 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "金桔",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0058814",
+    "result": "resolved",
+    "note": "zh Wikipedia 金桔 -> Wikidata P225 Citrus japonica -> TaiCOL accepted"
   },
   {
     "raw_name": "金桔",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "金桔",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0058814",
+    "result": "resolved",
+    "note": "zh Wikipedia 金桔 -> Wikidata P225 Citrus japonica -> TaiCOL accepted"
   },
   {
     "raw_name": "臺灣石楠",
@@ -2954,30 +2954,30 @@
     "raw_sci": null,
     "source": "taipei",
     "normalized": "亞歷山大椰子",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0061023",
+    "result": "resolved",
+    "note": "zh Wikipedia 亞歷山大椰子 -> Wikidata P225 Archontophoenix alexandrae -> TaiCOL accepted"
   },
   {
     "raw_name": "芭樂",
     "raw_sci": null,
     "source": "taipei",
     "normalized": "芭樂",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0054982",
+    "result": "resolved",
+    "note": "zh Wikipedia 芭樂 -> Wikidata P225 Psidium guajava -> TaiCOL accepted"
   },
   {
     "raw_name": "芭樂",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "芭樂",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0054982",
+    "result": "resolved",
+    "note": "zh Wikipedia 芭樂 -> Wikidata P225 Psidium guajava -> TaiCOL accepted"
   },
   {
     "raw_name": "(台灣)海桐",
@@ -3014,10 +3014,10 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "南洋杉",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0052612",
+    "result": "resolved",
+    "note": "zh Wikipedia 南洋杉 -> Wikidata P225 Araucaria cunninghamii -> TaiCOL accepted"
   },
   {
     "raw_name": "印度橡膠",
@@ -3035,9 +3035,9 @@
     "source": "newtaipei",
     "normalized": "臺灣海棗刺葵",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0058988",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "台灣肖楠",
@@ -3104,10 +3104,10 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "尤加利樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0023810",
+    "result": "resolved",
+    "note": "zh Wikipedia 尤加利樹 -> Wikidata P225 Eucalyptus -> TaiCOL accepted"
   },
   {
     "raw_name": "山欖",
@@ -3145,19 +3145,19 @@
     "source": "newtaipei",
     "normalized": "柳樹垂柳",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0055194",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "梅樹",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "梅樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0059102",
+    "result": "resolved",
+    "note": "zh Wikipedia 梅樹 -> Wikidata P225 Prunus mume -> TaiCOL accepted"
   },
   {
     "raw_name": "梔子花",
@@ -3174,10 +3174,10 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "楓樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0002637",
+    "result": "resolved",
+    "note": "zh Wikipedia 楓樹 -> Wikidata P225 Acer -> TaiCOL accepted"
   },
   {
     "raw_name": "榆",
@@ -3195,9 +3195,9 @@
     "source": "newtaipei",
     "normalized": "榕樹錐形榕矮榕層次榕",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0046305",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "槐樹(及黃槐)",
@@ -3205,19 +3205,19 @@
     "source": "newtaipei",
     "normalized": "槐樹及黃槐",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0075945",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "槭樹",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "槭樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0002637",
+    "result": "resolved",
+    "note": "zh Wikipedia 槭樹 -> Wikidata P225 Acer -> TaiCOL accepted"
   },
   {
     "raw_name": "橄欖樹(錫蘭)",
@@ -3225,19 +3225,19 @@
     "source": "newtaipei",
     "normalized": "橄欖樹錫蘭",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0073028",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "橡膠樹",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "橡膠樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0053928",
+    "result": "resolved",
+    "note": "zh Wikipedia 橡膠樹 -> Wikidata P225 Hevea brasiliensis -> TaiCOL accepted"
   },
   {
     "raw_name": "檀香柏",
@@ -3335,9 +3335,9 @@
     "source": "newtaipei",
     "normalized": "紅花洋紅風鈴木",
     "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "taxon_id": "t0028947",
+    "result": "resolved",
+    "note": ""
   },
   {
     "raw_name": "羅望子",
@@ -3404,10 +3404,10 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "莿桐",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
+    "method": "wiki",
+    "taxon_id": "t0053601",
+    "result": "resolved",
+    "note": "zh Wikipedia 莿桐 -> Wikidata P225 Erythrina variegata -> TaiCOL accepted"
   },
   {
     "raw_name": "象牙木",

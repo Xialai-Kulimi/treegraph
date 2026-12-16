@@ -1,25 +1,5 @@
 [
   {
-    "raw_name": "羅漢松",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "羅漢松",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "羅漢松",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "羅漢松",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "黃脈刺桐",
     "raw_sci": null,
     "source": "taipei",
@@ -50,16 +30,6 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "肯氏蒲桃",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "肯氏蒲桃",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "流蘇",
     "raw_sci": null,
     "source": "taipei",
@@ -80,56 +50,6 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "落羽杉",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "落羽杉",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "馬拉巴栗",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "馬拉巴慄",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "馬拉巴栗",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "馬拉巴慄",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "朴樹",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "樸樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "朴樹",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "樸樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "櫻花",
     "raw_sci": null,
     "source": "taipei",
@@ -144,36 +64,6 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "櫻花",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "緬梔花",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "緬梔花",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "柚子",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "柚子",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "柚子",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "柚子",
     "method": "zh",
     "taxon_id": null,
     "result": "unresolved",
@@ -190,50 +80,10 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "臺灣櫸",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "臺灣櫸",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "臺灣櫸",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "臺灣櫸",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "石朴",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "石樸",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "槭葉翅子木",
     "raw_sci": null,
     "source": "taipei",
     "normalized": "槭葉翅子木",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "吉野櫻",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "吉野櫻",
     "method": "zh",
     "taxon_id": null,
     "result": "unresolved",
@@ -250,26 +100,6 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "石栗",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "石慄",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "石栗",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "石慄",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "野梨",
     "raw_sci": null,
     "source": "taipei",
@@ -280,36 +110,6 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "龍眼樹",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "龍眼樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "金桔",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "金桔",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "金桔",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "金桔",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "八重櫻",
     "raw_sci": null,
     "source": "taipei",
@@ -324,36 +124,6 @@
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "八重櫻",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "亞歷山大椰子",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "亞歷山大椰子",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "芭樂",
-    "raw_sci": null,
-    "source": "taipei",
-    "normalized": "芭樂",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "芭樂",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "芭樂",
     "method": "zh",
     "taxon_id": null,
     "result": "unresolved",
@@ -370,30 +140,10 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "南洋杉",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "南洋杉",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "印度橡膠",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "印度橡膠",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "台灣海棗(刺葵)",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "臺灣海棗刺葵",
     "method": "zh",
     "taxon_id": null,
     "result": "unresolved",
@@ -410,16 +160,6 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "尤加利樹",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "尤加利樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "松樹",
     "raw_sci": null,
     "source": "newtaipei",
@@ -430,90 +170,10 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "柳樹(垂柳)",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "柳樹垂柳",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "梅樹",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "梅樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "楓樹",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "楓樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "榆",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "榆",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "榕樹(錐形榕、矮榕、層次榕)",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "榕樹錐形榕矮榕層次榕",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "槐樹(及黃槐)",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "槐樹及黃槐",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "槭樹",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "槭樹",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "橄欖樹(錫蘭)",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "橄欖樹錫蘭",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "橡膠樹",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "橡膠樹",
     "method": "zh",
     "taxon_id": null,
     "result": "unresolved",
@@ -580,30 +240,10 @@
     "note": "No accepted taxon found"
   },
   {
-    "raw_name": "紅花(洋紅)風鈴木",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "紅花洋紅風鈴木",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
     "raw_name": "荷花木蘭",
     "raw_sci": null,
     "source": "newtaipei",
     "normalized": "荷花木蘭",
-    "method": "zh",
-    "taxon_id": null,
-    "result": "unresolved",
-    "note": "No accepted taxon found"
-  },
-  {
-    "raw_name": "莿桐",
-    "raw_sci": null,
-    "source": "newtaipei",
-    "normalized": "莿桐",
     "method": "zh",
     "taxon_id": null,
     "result": "unresolved",
