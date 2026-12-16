@@ -77,11 +77,13 @@ def test_mutating_and_slow_queries_rejected(kg):
     ok = graphrag.run_sparql("SELECT ?s WHERE { ?s a tg:StreetTree }", graph=kg, limit=3)
     assert ok["status"] == "ok" and len(ok["rows"]) == 3
 
-    class Slow:
-        def query(self, prepared):
-            time.sleep(1)
-            return []
-    slow = graphrag.run_sparql("SELECT * WHERE { ?a ?b ?c }", graph=Slow(), timeout=0.1)
+    def slow_query(*args, **kwargs):
+        time.sleep(1)
+        return [], []
+    import pytest
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr(graphrag.oxstore, "query", slow_query)
+        slow = graphrag.run_sparql("SELECT * WHERE { ?a ?b ?c }", graph=kg, timeout=0.1)
     assert slow["status"] == "error" and "timeout" in slow["error"]
 
 

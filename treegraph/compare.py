@@ -39,7 +39,7 @@ HUMAN_FIELDS = ("winner", "reason", "ontology_role")
 TAIPEI = node("City", "臺北市")
 DAAN = node("District", "臺北市", "大安區")
 FICUS = node("species", "t0046305")
-ZH = 'FILTER(lang(?name) = "zh-Hant")'
+ZH = 'FILTER(langMatches(lang(?name), "zh-Hant"))'
 
 
 def _rows(ds, query):

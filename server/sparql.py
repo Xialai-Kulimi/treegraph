@@ -11,7 +11,8 @@ from rdflib.plugins.sparql import prepareQuery
 from rdflib.plugins.sparql.algebra import traverse
 from rdflib.plugins.sparql.parserutils import CompValue
 
-from treegraph.graphrag import NAMESPACES
+from treegraph import oxstore
+from treegraph.graphrag import NAMESPACES, PREFIXES
 
 
 def _local_only(term, graph):
@@ -40,13 +41,11 @@ def execute(graph, query, timeout, limit):
             if prepared.algebra.name not in {"SelectQuery", "AskQuery"}:
                 raise ValueError("Only SELECT and ASK are allowed")
             traverse(prepared.algebra, visitPre=partial(_local_only, graph=graph))
-            result = graph.query(prepared)
-            if result.type == "ASK":
-                names, rows = ["ask"], [{"ask": bool(result.askAnswer)}]
+            names, found = oxstore.query(graph, query, PREFIXES, limit + 1)
+            if names == ["ask"]:
+                rows = [{"ask": found[0]["ask"].toPython()}]
             else:
-                names = [str(v) for v in result.vars]
-                rows = [{k: str(row[k]) if row[k] is not None else None for k in names}
-                        for row in islice(result, limit + 1)]
+                rows = [{k: str(row[k]) if row[k] is not None else None for k in names} for row in found]
             future.set_result(dict(vars=names, rows=rows[:limit], truncated=len(rows) > limit,
                                    elapsed_ms=round((time.monotonic() - started) * 1000)))
         except Exception as exc:

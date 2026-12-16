@@ -26,7 +26,9 @@ _STATE: dict = {}
 
 def load_kg(path=None) -> Dataset:
     ds = Dataset(default_union=True)
-    ds.parse(path or ARTIFACTS / "kg.trig", format="trig")
+    path = path or ARTIFACTS / "kg.trig"
+    ds.parse(path, format="trig")
+    ds._tg_path = path  # lets oxstore bulk-load the same file instead of re-serializing
     return ds
 
 

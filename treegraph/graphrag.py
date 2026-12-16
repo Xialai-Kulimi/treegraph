@@ -9,7 +9,7 @@ from rdflib import BNode, Literal, URIRef
 from rdflib.namespace import OWL, RDF, RDFS, SKOS, XSD
 from rdflib.plugins.sparql import prepareQuery
 
-from . import llm
+from . import llm, oxstore
 from .build import node
 from .linking import get_kg, label_of, link_entities
 from .ontology import ID, TG
@@ -48,7 +48,7 @@ def _examples() -> str:
 SELECT ?species ?name (COUNT(?tree) AS ?trees) WHERE {{
   ?tree a tg:StreetTree ; tg:ofSpecies ?species ; tg:locatedIn ?road .
   ?road tg:partOf <{daan}> .
-  ?species rdfs:label ?name . FILTER(lang(?name) = "zh-Hant")
+  ?species rdfs:label ?name . FILTER(langMatches(lang(?name), "zh-Hant"))
 }} GROUP BY ?species ?name ORDER BY DESC(?trees) LIMIT 20
 
 Example 2 — 榕樹（<{ficus}>）分布在哪些行政區、各有幾棵行道樹？
@@ -61,13 +61,13 @@ SELECT ?district ?name (COUNT(?tree) AS ?trees) WHERE {{
 Example 3 — 桑科有哪些樹在 3 月開花？
 SELECT DISTINCT ?species ?name WHERE {{
   ?species tg:parentTaxon+ <{moraceae}> ; tg:floweringIn tg:Month3 ; rdfs:label ?name .
-  FILTER(lang(?name) = "zh-Hant")
+  FILTER(langMatches(lang(?name), "zh-Hant"))
 }}"""
 
 
 SPARQL_SYSTEM = ("You write one SPARQL 1.1 SELECT query for an RDF knowledge graph of Taiwanese trees. "
                  "Use only the listed classes, properties and the given entity IRIs. Months are tg:Month1 … "
-                 "tg:Month12. Chinese labels use the language tag zh-Hant. Return only the query in a ```sparql "
+                 "tg:Month12. Chinese labels use the language tag zh-Hant; filter them with langMatches(lang(?x), \"zh-Hant\"), never lang(?x) = \"zh-Hant\". Return only the query in a ```sparql "
                  "block, without PREFIX lines (they are added automatically).")
 
 
@@ -94,16 +94,7 @@ def run_sparql(query: str, *, timeout=TIMEOUT, limit=MAX_ROWS, graph=None) -> di
 
     def work():
         try:
-            result = g.query(prepared)
-            if kind == "AskQuery":
-                box.update(vars=["ask"], rows=[{"ask": Literal(bool(result.askAnswer))}])
-                return
-            names = [str(v) for v in result.vars]
-            rows = []
-            for row in result:
-                rows.append({n: row[n] for n in names})
-                if len(rows) >= limit:
-                    break
+            names, rows = oxstore.query(g, query, PREFIXES, limit)
             box.update(vars=names, rows=rows)
         except Exception as exc:
             box["error"] = f"{type(exc).__name__}: {exc}"
