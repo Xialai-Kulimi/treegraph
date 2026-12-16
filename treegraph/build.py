@@ -253,6 +253,8 @@ def _inventory(g, merges, raw, stats, rows_for_scenes=()):
                  [(TG.individualCount, Literal(count))])
 
     campus = place("Campus", ("ntust",), "國立臺灣科技大學", district("臺北市", "大安區"))
+    for alias in ("臺科大", "台科大", "臺灣科技大學", "台灣科技大學", "NTUST"):
+        g.add((campus, SKOS.altLabel, Literal(alias, lang="zh-Hant")))
     sites = {}
     for row in load_campus_plants(raw):
         taxon = campus_ids.get((normalize_zh(row["title"]), row["scientific_name"]))

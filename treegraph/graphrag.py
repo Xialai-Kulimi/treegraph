@@ -1,5 +1,6 @@
 """GraphRAG: entity linking → LLM-written SPARQL → (fallback) 2-hop expansion → grounded answer."""
 import json
+import os
 import re
 import threading
 from collections import defaultdict
@@ -15,7 +16,7 @@ from .linking import get_kg, label_of, link_entities
 from .ontology import ID, TG
 from .paths import ARTIFACTS
 
-TIMEOUT, MAX_ROWS, MAX_TRIPLES = 5.0, 500, 200
+TIMEOUT, MAX_ROWS, MAX_TRIPLES = float(os.getenv("TREEGRAPH_SPARQL_TIMEOUT", "10")), 500, 200
 NAMESPACES = dict(tg=TG, id=ID, rdf=RDF, rdfs=RDFS, skos=SKOS, xsd=XSD, owl=OWL)
 PREFIXES = "\n".join(f"PREFIX {k}: <{v}>" for k, v in NAMESPACES.items())
 INDIVIDUALS = (TG.StreetTree, TG.StreetTreeGroup, TG.CampusTree)
@@ -72,14 +73,40 @@ SPARQL_SYSTEM = ("You write one SPARQL 1.1 SELECT query for an RDF knowledge gra
                  "ORDER BY with LIMIT 10, never LIMIT 1, so the answer can compare the leaders. "
                  "Seasons: spring = tg:Month3 tg:Month4 tg:Month5; summer = Month6–8; autumn = Month9–11; "
                  "winter = Month12, Month1, Month2. 'Same family' means sharing the tg:Family reached by tg:parentTaxon+. "
-                 "Apply these rules directly; do not deliberate over conventions.")
+                 "Campus trees: ?tree a tg:CampusTree ; tg:locatedIn ?zone . ?zone tg:partOf <campus IRI>. "
+                 "Street trees: ?tree a tg:StreetTree ; tg:locatedIn ?road . ?road tg:partOf <district IRI>. "
+                 "Same family: ?sp tg:parentTaxon+ ?fam . ?fam a tg:Family . <given species> tg:parentTaxon+ ?fam. "
+                 "Never invent IRIs; use only the linked entity IRIs. Match species by IRI, never by comparing labels: "
+                 "when a name links to several species, use VALUES ?sp { <iri1> <iri2> } and let the other patterns decide. "
+                 "Any ?district must be typed: ?district a tg:District. Genus and family: ?sp tg:parentTaxon+ ?g . ?g a tg:Genus . "
+                 "?sp tg:parentTaxon+ ?f . ?f a tg:Family. Origin status: ?sp tg:hasOriginStatus ?o . ?o rdfs:label ?oName. "
+                 "Apply these rules directly; do not deliberate over conventions. For list questions return DISTINCT "
+                 "name columns only (no counts unless asked).")
+
+
+REASONING_FORMAT = """
+
+Think in exactly this format, each step once, then stop thinking:
+1. Entities: the linked IRIs this question needs.
+2. Pattern: which example or rule above matches (one line).
+3. Query: write the query once.
+4. Check: one line — every IRI is from the linked entities, every variable in SELECT is bound.
+Example of the thinking:
+1. Entities: 樟樹 <…/species/t0054151>, 大安區 <…/District/臺北市/大安區>.
+2. Pattern: street trees in a district — rule "Street trees".
+3. Query: SELECT (COUNT(?t) AS ?n) WHERE { ?t a tg:StreetTree ; tg:ofSpecies <…t0054151> ; tg:locatedIn ?r . ?r tg:partOf <…大安區> }
+4. Check: IRIs linked, ?n bound. Done."""
 
 
 def generate_sparql(question: str, entities: list[dict]) -> str:
     linked = "\n".join(f"- {e['matched_text']} → <{e['iri']}> ({e['type']}, {e['label']})" for e in entities)
     prompt = (f"{PREFIXES}\n\n{ontology_text()}\n\n{_examples()}\n\nLinked entities:\n{linked}\n\n"
               f"Question: {question}")
-    text = llm.chat([{"role": "system", "content": SPARQL_SYSTEM}, {"role": "user", "content": prompt}])
+    # The examples carry the patterns; with thinking on, the model rewrote the same query a dozen times.
+    thinking = os.getenv("TREEGRAPH_SPARQL_THINKING", "0") == "1"
+    system = SPARQL_SYSTEM + (REASONING_FORMAT if thinking else "")
+    text = llm.chat([{"role": "system", "content": system}, {"role": "user", "content": prompt}],
+                    thinking=thinking)
     block = re.search(r"```(?:sparql)?\s*(.*?)```", text, re.S | re.I)
     return (block.group(1) if block else text).strip()
 
