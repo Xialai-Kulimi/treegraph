@@ -1,0 +1,599 @@
+@prefix tg: <https://treegraph.kulimi.tw/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix dsw: <http://purl.org/dsw/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix schema: <https://schema.org/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://treegraph.kulimi.tw/ontology> a owl:Ontology ;
+    rdfs:label "Taiwan Tree Graph"@en, "臺灣景觀樹與行道樹知識圖譜"@zh-Hant .
+
+tg:rationale a owl:AnnotationProperty ;
+    rdfs:label "Design rationale"@en, "設計理由"@zh-Hant ;
+    rdfs:comment "Explains why the class is represented in this ontology."@en .
+
+tg:Taxon a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Taxon"@en, "分類群"@zh-Hant ;
+    rdfs:comment "A named unit of biological classification."@en ;
+    tg:rationale "用節點保存分類異動、異名及來源。"@zh-Hant .
+
+tg:Order a owl:Class ;
+    rdfs:subClassOf tg:Taxon ;
+    rdfs:label "Order"@en, "目"@zh-Hant ;
+    rdfs:comment "A taxon at the rank of order."@en ;
+    tg:rationale "以目作為查詢所需的最高分類階層。"@zh-Hant .
+
+tg:Family a owl:Class ;
+    rdfs:subClassOf tg:Taxon ;
+    rdfs:label "Family"@en, "科"@zh-Hant ;
+    rdfs:comment "A taxon at the rank of family."@en ;
+    tg:rationale "供查詢同科樹種與比較跨科群集。"@zh-Hant .
+
+tg:Genus a owl:Class ;
+    rdfs:subClassOf tg:Taxon ;
+    rdfs:label "Genus"@en, "屬"@zh-Hant ;
+    rdfs:comment "A taxon at the rank of genus."@en ;
+    tg:rationale "連結物種與科並保留屬名異動。"@zh-Hant .
+
+tg:Species a owl:Class ;
+    rdfs:subClassOf tg:Taxon ;
+    rdfs:label "Species"@en, "物種"@zh-Hant ;
+    rdfs:comment "A taxon at species rank, identified locally by TaiCOL."@en ;
+    tg:rationale "將樹種的共通特徵與單株清冊紀錄分開。"@zh-Hant .
+
+tg:InfraspecificTaxon a owl:Class ;
+    rdfs:subClassOf tg:Species ;
+    rdfs:label "Infraspecific taxon"@en, "種下分類群"@zh-Hant ;
+    rdfs:comment "A subspecies, variety or other taxon below species rank."@en ;
+    tg:rationale "保留名錄中的亞種與變種。"@zh-Hant .
+
+tg:Cultivar a owl:Class ;
+    rdfs:subClassOf tg:Taxon ;
+    rdfs:label "Cultivar"@en, "栽培品種"@zh-Hant ;
+    rdfs:comment "A named cultivated variety linked to its species."@en ;
+    tg:rationale "讓墨染櫻等栽培品種可單獨識別。"@zh-Hant .
+
+tg:Organism a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Organism"@en, "生物"@zh-Hant ;
+    rdfs:comment "An organism or an inventory group of organisms."@en ;
+    tg:rationale "區分實際記錄的樹木與分類概念。"@zh-Hant .
+
+tg:PlantIndividual a owl:Class ;
+    rdfs:subClassOf tg:Organism ;
+    rdfs:label "Plant individual"@en, "植物個體"@zh-Hant ;
+    rdfs:comment "One individual plant."@en ;
+    tg:rationale "將單株的地點與測量值連回物種。"@zh-Hant .
+
+tg:StreetTree a owl:Class ;
+    rdfs:subClassOf tg:PlantIndividual ;
+    rdfs:label "Street tree"@en, "行道樹"@zh-Hant ;
+    rdfs:comment "An individual tree recorded in a municipal inventory."@en ;
+    tg:rationale "保留清冊中每株樹的位置與尺寸。"@zh-Hant .
+
+tg:CampusTree a owl:Class ;
+    rdfs:subClassOf tg:PlantIndividual ;
+    rdfs:label "Campus tree"@en, "校園樹木"@zh-Hant ;
+    rdfs:comment "An individual tree recorded on campus."@en ;
+    tg:rationale "連結校園樹木與全景圖中的觀察位置。"@zh-Hant .
+
+tg:StreetTreeGroup a owl:Class ;
+    rdfs:subClassOf tg:Organism ;
+    rdfs:label "Street tree group"@en, "行道樹群"@zh-Hant ;
+    rdfs:comment "A counted group of trees of one species on a road segment."@en ;
+    tg:rationale "保留新北市路段的彙總株數。"@zh-Hant .
+
+tg:Place a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Place"@en, "地點"@zh-Hant ;
+    rdfs:comment "A spatial unit in which trees can be located."@en ;
+    tg:rationale "藉由地點的包含關係推得物種分布。"@zh-Hant .
+
+tg:AdministrativeArea a owl:Class ;
+    rdfs:subClassOf tg:Place ;
+    rdfs:label "Administrative area"@en, "行政區劃"@zh-Hant ;
+    rdfs:comment "A territorial unit of public administration."@en ;
+    tg:rationale "讓清冊紀錄可依行政層級彙整。"@zh-Hant .
+
+tg:Country a owl:Class ;
+    rdfs:subClassOf tg:AdministrativeArea ;
+    rdfs:label "Country"@en, "國家"@zh-Hant ;
+    rdfs:comment "A national administrative territory."@en ;
+    tg:rationale "標示縣市所屬國家。"@zh-Hant .
+
+tg:City a owl:Class ;
+    rdfs:subClassOf tg:AdministrativeArea ;
+    rdfs:label "City"@en, "縣市"@zh-Hant ;
+    rdfs:comment "A municipality, county or city."@en ;
+    tg:rationale "按縣市彙整清冊與物種分布。"@zh-Hant .
+
+tg:District a owl:Class ;
+    rdfs:subClassOf tg:AdministrativeArea ;
+    rdfs:label "District"@en, "行政區"@zh-Hant ;
+    rdfs:comment "A district within a municipality."@en ;
+    tg:rationale "支援各區原生樹種數量比較。"@zh-Hant .
+
+tg:Road a owl:Class ;
+    rdfs:subClassOf tg:Place ;
+    rdfs:label "Road"@en, "路段"@zh-Hant ;
+    rdfs:comment "A road or road segment in an inventory."@en ;
+    tg:rationale "保留行道樹清冊的路段位置。"@zh-Hant .
+
+tg:Park a owl:Class ;
+    rdfs:subClassOf tg:Place ;
+    rdfs:label "Park"@en, "公園"@zh-Hant ;
+    rdfs:comment "A park containing inventoried trees."@en ;
+    tg:rationale "區分公園樹木的種植地點。"@zh-Hant .
+
+tg:Campus a owl:Class ;
+    rdfs:subClassOf tg:Place ;
+    rdfs:label "Campus"@en, "校園"@zh-Hant ;
+    rdfs:comment "The grounds of an educational institution."@en ;
+    tg:rationale "連結校園紀錄與所屬行政區。"@zh-Hant .
+
+tg:CampusZone a owl:Class ;
+    rdfs:subClassOf tg:Place ;
+    rdfs:label "Campus zone"@en, "校園區域"@zh-Hant ;
+    rdfs:comment "A named area within a campus."@en ;
+    tg:rationale "保留校園網站的區域分類。"@zh-Hant .
+
+tg:Scene a owl:Class ;
+    rdfs:subClassOf tg:Place ;
+    rdfs:label "Scene"@en, "全景場景"@zh-Hant ;
+    rdfs:comment "A panoramic room in the iStaging tour."@en ;
+    tg:rationale "定位全景圖觀察並連結導覽熱點。"@zh-Hant .
+
+tg:Trait a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Trait"@en, "性狀"@zh-Hant ;
+    rdfs:comment "A plant characteristic that can be attributed to a species."@en ;
+    tg:rationale "以可比對的性狀整合不同來源的描述。"@zh-Hant .
+
+tg:MorphologicalTrait a owl:Class ;
+    rdfs:subClassOf tg:Trait ;
+    rdfs:label "Morphological trait"@en, "形態性狀"@zh-Hant ;
+    rdfs:comment "An observable structural characteristic of a plant."@en ;
+    tg:rationale "收錄可從文字可靠抽取的形態。"@zh-Hant .
+
+tg:LeafTrait a owl:Class ;
+    rdfs:subClassOf tg:MorphologicalTrait ;
+    rdfs:label "Leaf trait"@en, "葉部性狀"@zh-Hant ;
+    rdfs:comment "A morphological characteristic of a leaf."@en ;
+    tg:rationale "整合不同來源對葉片的描述。"@zh-Hant .
+
+tg:LeafType a owl:Class ;
+    rdfs:subClassOf tg:LeafTrait ;
+    rdfs:label "Leaf type"@en, "葉型"@zh-Hant ;
+    rdfs:comment "Leaf structure such as simple or compound."@en ;
+    tg:rationale "讓單葉與複葉可跨物種比較。"@zh-Hant .
+
+tg:LeafArrangement a owl:Class ;
+    rdfs:subClassOf tg:LeafTrait ;
+    rdfs:label "Leaf arrangement"@en, "葉序"@zh-Hant ;
+    rdfs:comment "The arrangement of leaves along a stem."@en ;
+    tg:rationale "記錄互生與對生等可辨識的葉序。"@zh-Hant .
+
+tg:FlowerTrait a owl:Class ;
+    rdfs:subClassOf tg:MorphologicalTrait ;
+    rdfs:label "Flower trait"@en, "花部性狀"@zh-Hant ;
+    rdfs:comment "A morphological characteristic of a flower."@en ;
+    tg:rationale "整合可從文本抽出的花部特徵。"@zh-Hant .
+
+tg:FlowerColor a owl:Class ;
+    rdfs:subClassOf tg:FlowerTrait ;
+    rdfs:label "Flower color"@en, "花色"@zh-Hant ;
+    rdfs:comment "The color of a flower."@en ;
+    tg:rationale "讓花色可作為樹種查詢條件。"@zh-Hant .
+
+tg:FruitTrait a owl:Class ;
+    rdfs:subClassOf tg:MorphologicalTrait ;
+    rdfs:label "Fruit trait"@en, "果實性狀"@zh-Hant ;
+    rdfs:comment "A morphological characteristic of fruit."@en ;
+    tg:rationale "整理文本中的果實描述。"@zh-Hant .
+
+tg:FruitType a owl:Class ;
+    rdfs:subClassOf tg:FruitTrait ;
+    rdfs:label "Fruit type"@en, "果實類型"@zh-Hant ;
+    rdfs:comment "A category of fruit such as a drupe or pod."@en ;
+    tg:rationale "比較核果與莢果等果實類別。"@zh-Hant .
+
+tg:BarkTrait a owl:Class ;
+    rdfs:subClassOf tg:MorphologicalTrait ;
+    rdfs:label "Bark trait"@en, "樹皮性狀"@zh-Hant ;
+    rdfs:comment "An observable characteristic of bark."@en ;
+    tg:rationale "支援樹皮特徵的描述查詢。"@zh-Hant .
+
+tg:LeafHabit a owl:Class ;
+    rdfs:subClassOf tg:Trait ;
+    rdfs:label "Leaf habit"@en, "葉性"@zh-Hant ;
+    rdfs:comment "A pattern of seasonal leaf retention."@en ;
+    tg:rationale "以互斥類別檢查葉性資料。"@zh-Hant .
+
+tg:Evergreen a owl:Class ;
+    rdfs:subClassOf tg:LeafHabit ;
+    rdfs:label "Evergreen"@en, "常綠"@zh-Hant ;
+    rdfs:comment "A habit of retaining foliage throughout the year."@en ;
+    tg:rationale "標示整年保有綠葉的葉性。"@zh-Hant .
+
+tg:Deciduous a owl:Class ;
+    rdfs:subClassOf tg:LeafHabit ;
+    rdfs:label "Deciduous"@en, "落葉"@zh-Hant ;
+    rdfs:comment "A habit of seasonally shedding foliage."@en ;
+    tg:rationale "記錄季節性落葉以供葉性比對。"@zh-Hant .
+
+tg:SemiDeciduous a owl:Class ;
+    rdfs:subClassOf tg:LeafHabit ;
+    rdfs:label "Semi deciduous"@en, "半落葉"@zh-Hant ;
+    rdfs:comment "An intermediate seasonal leaf-shedding habit."@en ;
+    tg:rationale "保留來源對半落葉的獨立分類。"@zh-Hant .
+
+tg:GrowthForm a owl:Class ;
+    rdfs:subClassOf tg:Trait ;
+    rdfs:label "Growth form"@en, "生長型"@zh-Hant ;
+    rdfs:comment "The general growth form of a plant."@en ;
+    tg:rationale "將平臺的生長型轉成可查詢類別。"@zh-Hant .
+
+tg:Tree a owl:Class ;
+    rdfs:subClassOf tg:GrowthForm ;
+    rdfs:label "Tree"@en, "喬木"@zh-Hant ;
+    rdfs:comment "The tree growth form."@en ;
+    tg:rationale "記錄平臺標示為喬木的生長型。"@zh-Hant .
+
+tg:Shrub a owl:Class ;
+    rdfs:subClassOf tg:GrowthForm ;
+    rdfs:label "Shrub"@en, "灌木"@zh-Hant ;
+    rdfs:comment "The shrub growth form."@en ;
+    tg:rationale "記錄平臺標示為灌木的生長型。"@zh-Hant .
+
+tg:Palm a owl:Class ;
+    rdfs:subClassOf tg:GrowthForm ;
+    rdfs:label "Palm"@en, "棕櫚型"@zh-Hant ;
+    rdfs:comment "The palm growth form."@en ;
+    tg:rationale "保留棕櫚型的生長特徵。"@zh-Hant .
+
+tg:OriginStatus a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Origin status"@en, "原生性"@zh-Hant ;
+    rdfs:comment "A taxon's biogeographic status in Taiwan."@en ;
+    tg:rationale "比較來源中的原生性判斷。"@zh-Hant .
+
+tg:Native a owl:Class ;
+    rdfs:subClassOf tg:OriginStatus ;
+    rdfs:label "Native"@en, "原生"@zh-Hant ;
+    rdfs:comment "A status indicating native occurrence in Taiwan."@en ;
+    tg:rationale "讓原生物種查詢涵蓋特有種。"@zh-Hant .
+
+tg:Endemic a owl:Class ;
+    rdfs:subClassOf tg:Native ;
+    rdfs:label "Endemic"@en, "特有"@zh-Hant ;
+    rdfs:comment "Native to Taiwan and restricted to it."@en ;
+    tg:rationale "表達特有種必屬原生的關係。"@zh-Hant .
+
+tg:Naturalized a owl:Class ;
+    rdfs:subClassOf tg:OriginStatus ;
+    rdfs:label "Naturalized"@en, "歸化"@zh-Hant ;
+    rdfs:comment "A status indicating an established introduced taxon."@en ;
+    tg:rationale "辨識名錄中的歸化狀態與來源矛盾。"@zh-Hant .
+
+tg:Cultivated a owl:Class ;
+    rdfs:subClassOf tg:OriginStatus ;
+    rdfs:label "Cultivated"@en, "栽培"@zh-Hant ;
+    rdfs:comment "A status indicating cultivated occurrence."@en ;
+    tg:rationale "保留名錄中的栽培狀態以供一致性檢查。"@zh-Hant .
+
+tg:Month a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Month"@en, "月份"@zh-Hant ;
+    rdfs:comment "A calendar month from January through December."@en ;
+    tg:rationale "將花期與果期轉為可查詢的月份。"@zh-Hant .
+
+tg:Use a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Use"@en, "用途"@zh-Hant ;
+    rdfs:comment "A concept for a human use of a plant."@en ;
+    tg:rationale "整合觀賞、木材與藥用等用途。"@zh-Hant .
+
+tg:ConservationStatus a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Conservation status"@en, "保育等級"@zh-Hant ;
+    rdfs:comment "A conservation assessment category."@en ;
+    tg:rationale "保留名錄的保育等級。"@zh-Hant .
+
+tg:InformationSource a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Information source"@en, "資料來源"@zh-Hant ;
+    rdfs:comment "An identifiable source of tree information."@en ;
+    tg:rationale "讓事實與回答可回溯到來源。"@zh-Hant .
+
+tg:TreeInventory a owl:Class ;
+    rdfs:subClassOf tg:InformationSource ;
+    rdfs:label "Tree inventory"@en, "樹木清冊"@zh-Hant ;
+    rdfs:comment "An inventory of individual trees or groups."@en ;
+    tg:rationale "保留縣市清冊作為地點與數量的依據。"@zh-Hant .
+
+tg:TaxonomicChecklist a owl:Class ;
+    rdfs:subClassOf tg:InformationSource ;
+    rdfs:label "Taxonomic checklist"@en, "分類名錄"@zh-Hant ;
+    rdfs:comment "A checklist of accepted taxa and their names."@en ;
+    tg:rationale "標示分類、正名與異名的依據。"@zh-Hant .
+
+tg:EncyclopediaArticle a owl:Class ;
+    rdfs:subClassOf tg:InformationSource ;
+    rdfs:label "Encyclopedia article"@en, "百科條目"@zh-Hant ;
+    rdfs:comment "An encyclopedia entry describing a species."@en ;
+    tg:rationale "記錄描述與抽取性狀的條目來源。"@zh-Hant .
+
+tg:OfficialPage a owl:Class ;
+    rdfs:subClassOf tg:InformationSource ;
+    rdfs:label "Official page"@en, "官方解說頁"@zh-Hant ;
+    rdfs:comment "An official explanatory web page."@en ;
+    tg:rationale "保留可與名錄核對的網站學名。"@zh-Hant .
+
+tg:Assertion a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Assertion"@en, "事實陳述"@zh-Hant ;
+    rdfs:comment "A reified RDF triple carrying source provenance."@en ;
+    tg:rationale "逐筆保存三元組及其資料來源。"@zh-Hant .
+
+tg:DataIssue a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Data issue"@en, "資料問題"@zh-Hant ;
+    rdfs:comment "A recorded problem with a source assertion or entity."@en ;
+    tg:rationale "讓規則發現的問題可追蹤與展示。"@zh-Hant .
+
+tg:NameInconsistency a owl:Class ;
+    rdfs:subClassOf tg:DataIssue ;
+    rdfs:label "Name inconsistency"@en, "命名不一致"@zh-Hant ;
+    rdfs:comment "Different Chinese names for one TaiCOL identifier across sources."@en ;
+    tg:rationale "標示同一物種在來源間的中文名差異。"@zh-Hant .
+
+tg:OutdatedName a owl:Class ;
+    rdfs:subClassOf tg:DataIssue ;
+    rdfs:label "Outdated name"@en, "過時學名"@zh-Hant ;
+    rdfs:comment "An official scientific name differing from the accepted name."@en ;
+    tg:rationale "標示官方解說頁與名錄正名的落差。"@zh-Hant .
+
+tg:SourceConflict a owl:Class ;
+    rdfs:subClassOf tg:DataIssue ;
+    rdfs:label "Source conflict"@en, "來源矛盾"@zh-Hant ;
+    rdfs:comment "Incompatible claims about an entity from different sources."@en ;
+    tg:rationale "保存不同來源對同一實體的矛盾紀錄。"@zh-Hant .
+
+tg:parentTaxon a owl:ObjectProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range tg:Taxon ;
+    rdfs:label "parent taxon"@en, "上層分類群"@zh-Hant ;
+    rdfs:comment "Relates a taxon to a higher taxon in its lineage."@en ; dct:source "TaiCOL" .
+
+tg:cultivarOf a owl:ObjectProperty ;
+    rdfs:domain tg:Cultivar ; rdfs:range tg:Species ;
+    rdfs:label "cultivar of"@en, "所屬物種"@zh-Hant ;
+    rdfs:comment "Identifies the species of a named cultivar."@en ; dct:source "網站學名" .
+
+tg:ofSpecies a owl:ObjectProperty ;
+    rdfs:domain tg:Organism ; rdfs:range tg:Species ;
+    rdfs:label "of species"@en, "樹種"@zh-Hant ;
+    rdfs:comment "Identifies the species of a tree or counted group."@en ; dct:source "清冊、校園" .
+
+tg:locatedIn a owl:ObjectProperty ;
+    rdfs:domain tg:Organism ; rdfs:range tg:Place ;
+    rdfs:label "located in"@en, "所在地"@zh-Hant ;
+    rdfs:comment "Locates a tree or counted group at a place."@en ; dct:source "清冊（座標、路段）" .
+
+tg:hasIndividual a owl:ObjectProperty ;
+    rdfs:domain tg:Place ; rdfs:range tg:Organism ;
+    rdfs:label "has individual"@en, "包含樹木"@zh-Hant ;
+    rdfs:comment "Identifies a tree or counted group located at the place."@en ; dct:source "推論" .
+
+tg:partOf a owl:ObjectProperty ;
+    rdfs:domain tg:Place ; rdfs:range tg:Place ;
+    rdfs:label "part of"@en, "隸屬地點"@zh-Hant ;
+    rdfs:comment "Relates a place to a containing place."@en ; dct:source "清冊（行政區）、校園" .
+
+tg:occursIn a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:Place ;
+    rdfs:label "occurs in"@en, "分布於"@zh-Hant ;
+    rdfs:comment "Records species occurrence inferred from trees and containing places."@en ; dct:source "推論" .
+
+tg:hasTrait a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:Trait ;
+    rdfs:label "has trait"@en, "具有性狀"@zh-Hant ;
+    rdfs:comment "Relates a species to a documented trait."@en ; dct:source "LLM 抽取" .
+
+tg:hasLeafType a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:LeafType ;
+    rdfs:label "has leaf type"@en, "具有葉型"@zh-Hant ;
+    rdfs:comment "Identifies the leaf type of a species."@en ; dct:source "LLM 抽取" .
+
+tg:hasFlowerColor a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:FlowerColor ;
+    rdfs:label "has flower color"@en, "具有花色"@zh-Hant ;
+    rdfs:comment "Identifies the flower color of a species."@en ; dct:source "LLM 抽取" .
+
+tg:hasFruitType a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:FruitType ;
+    rdfs:label "has fruit type"@en, "具有果實類型"@zh-Hant ;
+    rdfs:comment "Identifies the fruit type of a species."@en ; dct:source "LLM 抽取" .
+
+tg:hasBark a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:BarkTrait ;
+    rdfs:label "has bark"@en, "具有樹皮性狀"@zh-Hant ;
+    rdfs:comment "Relates a species to a bark characteristic."@en ; dct:source "LLM 抽取" .
+
+tg:hasLeafHabit a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:LeafHabit ;
+    rdfs:label "has leaf habit"@en, "具有葉性"@zh-Hant ;
+    rdfs:comment "Identifies seasonal leaf retention of a species."@en ; dct:source "平臺、LLM 抽取" .
+
+tg:hasGrowthForm a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:GrowthForm ;
+    rdfs:label "has growth form"@en, "具有生長型"@zh-Hant ;
+    rdfs:comment "Identifies the growth form of a species."@en ; dct:source "平臺" .
+
+tg:hasOriginStatus a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:OriginStatus ;
+    rdfs:label "has origin status"@en, "具有原生性"@zh-Hant ;
+    rdfs:comment "Records biogeographic status in Taiwan."@en ; dct:source "TaiCOL" .
+
+tg:floweringIn a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:Month ;
+    rdfs:label "flowering in"@en, "開花月份"@zh-Hant ;
+    rdfs:comment "Identifies a month of flowering."@en ; dct:source "平臺、iNaturalist、LLM 抽取" .
+
+tg:fruitingIn a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:Month ;
+    rdfs:label "fruiting in"@en, "結果月份"@zh-Hant ;
+    rdfs:comment "Identifies a month of fruiting."@en ; dct:source "平臺、iNaturalist、LLM 抽取" .
+
+tg:hasUse a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:Use ;
+    rdfs:label "has use"@en, "用途為"@zh-Hant ;
+    rdfs:comment "Relates a species to a documented human use."@en ; dct:source "Wikidata P366、LLM 抽取" .
+
+tg:hasConservationStatus a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:ConservationStatus ;
+    rdfs:label "has conservation status"@en, "保育等級為"@zh-Hant ;
+    rdfs:comment "Identifies the conservation category of a species."@en ; dct:source "TaiCOL" .
+
+tg:describedBy a owl:ObjectProperty ;
+    rdfs:domain tg:Species ; rdfs:range tg:InformationSource ;
+    rdfs:label "described by"@en, "描述來源"@zh-Hant ;
+    rdfs:comment "Links a species to a source describing it."@en ; dct:source "每筆來源" .
+
+tg:assertedBy a owl:ObjectProperty ;
+    rdfs:domain tg:Assertion ; rdfs:range tg:InformationSource ;
+    rdfs:label "asserted by"@en, "陳述依據"@zh-Hant ;
+    rdfs:comment "Identifies the source supporting a reified triple."@en ; dct:source "溯源" .
+
+tg:source a owl:ObjectProperty ;
+    rdfs:domain tg:Assertion ; rdfs:range tg:InformationSource ;
+    rdfs:label "source"@en, "資料出處"@zh-Hant ;
+    rdfs:comment "Links an assertion to its information source."@en ; dct:source "溯源" .
+
+tg:aboutEntity a owl:ObjectProperty ;
+    rdfs:domain tg:DataIssue ; rdfs:range [ a owl:Class ; owl:unionOf (tg:Taxon tg:PlantIndividual) ] ;
+    rdfs:label "about entity"@en, "問題涉及實體"@zh-Hant ;
+    rdfs:comment "Identifies the taxon or individual plant affected by a data issue."@en ; dct:source "推論" .
+
+tg:depictedIn a owl:ObjectProperty ;
+    rdfs:domain tg:CampusTree ; rdfs:range tg:Scene ;
+    rdfs:label "depicted in"@en, "出現於場景"@zh-Hant ;
+    rdfs:comment "Identifies a panorama depicting a campus tree."@en ; dct:source "全景圖標註" .
+
+tg:linkedTo a owl:ObjectProperty ;
+    rdfs:domain tg:Scene ; rdfs:range tg:Scene ;
+    rdfs:label "linked to"@en, "連結至場景"@zh-Hant ;
+    rdfs:comment "Connects scenes through a tour hotspot."@en ; dct:source "iStaging 熱點" .
+
+tg:scientificName a owl:DatatypeProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range xsd:string ;
+    rdfs:label "scientific name"@en, "正名"@zh-Hant ;
+    rdfs:comment "The accepted scientific name."@en ; dct:source "TaiCOL" .
+
+tg:synonym a owl:DatatypeProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range xsd:string ;
+    rdfs:label "synonym"@en, "異名"@zh-Hant ;
+    rdfs:comment "An alternative scientific name."@en ; dct:source "TaiCOL" .
+
+tg:taicolId a owl:DatatypeProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range xsd:string ;
+    rdfs:label "TaiCOL identifier"@en, "臺灣物種名錄識別碼"@zh-Hant ;
+    rdfs:comment "The TaiCOL taxon identifier."@en ; dct:source "TaiCOL" .
+
+tg:wikidataQID a owl:DatatypeProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range xsd:string ;
+    rdfs:label "Wikidata QID"@en, "維基數據識別碼"@zh-Hant ;
+    rdfs:comment "The Wikidata item identifier."@en ; dct:source "Wikidata" .
+
+tg:inatId a owl:DatatypeProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range xsd:string ;
+    rdfs:label "iNaturalist identifier"@en, "iNaturalist 識別碼"@zh-Hant ;
+    rdfs:comment "The iNaturalist taxon identifier."@en ; dct:source "Wikidata" .
+
+tg:gbifId a owl:DatatypeProperty ;
+    rdfs:domain tg:Taxon ; rdfs:range xsd:string ;
+    rdfs:label "GBIF identifier"@en, "GBIF 識別碼"@zh-Hant ;
+    rdfs:comment "The GBIF taxon identifier."@en ; dct:source "Wikidata" .
+
+tg:dbhCm a owl:DatatypeProperty ;
+    rdfs:domain tg:PlantIndividual ; rdfs:range xsd:decimal ;
+    rdfs:label "diameter at breast height (cm)"@en, "胸徑（公分）"@zh-Hant ;
+    rdfs:comment "Trunk diameter at breast height in centimetres."@en ; dct:source "清冊" .
+
+tg:heightM a owl:DatatypeProperty ;
+    rdfs:domain tg:PlantIndividual ; rdfs:range xsd:decimal ;
+    rdfs:label "tree height (m)"@en, "樹高（公尺）"@zh-Hant ;
+    rdfs:comment "Tree height in metres."@en ; dct:source "清冊" .
+
+tg:twd97X a owl:DatatypeProperty ;
+    rdfs:domain tg:PlantIndividual ; rdfs:range xsd:decimal ;
+    rdfs:label "TWD97 easting"@en, "TWD97 東坐標"@zh-Hant ;
+    rdfs:comment "Easting in the inventory TWD97 coordinate system."@en ; dct:source "清冊" .
+
+tg:twd97Y a owl:DatatypeProperty ;
+    rdfs:domain tg:PlantIndividual ; rdfs:range xsd:decimal ;
+    rdfs:label "TWD97 northing"@en, "TWD97 北坐標"@zh-Hant ;
+    rdfs:comment "Northing in the inventory TWD97 coordinate system."@en ; dct:source "清冊" .
+
+tg:individualCount a owl:DatatypeProperty ;
+    rdfs:domain tg:StreetTreeGroup ; rdfs:range xsd:integer ;
+    rdfs:label "individual count"@en, "株數"@zh-Hant ;
+    rdfs:comment "Number of trees in the inventory group."@en ; dct:source "清冊" .
+
+tg:description a owl:DatatypeProperty ;
+    rdfs:domain tg:Species ; rdfs:range xsd:string ;
+    rdfs:label "description"@en, "描述"@zh-Hant ;
+    rdfs:comment "A species description or recommendation supplied by a source."@en ; dct:source "維基、平臺" .
+
+tg:inatObservationCount a owl:DatatypeProperty ;
+    rdfs:domain tg:Species ; rdfs:range xsd:integer ;
+    rdfs:label "iNaturalist observation count"@en, "觀察筆數"@zh-Hant ;
+    rdfs:comment "Number of iNaturalist observations for the species."@en ; dct:source "iNaturalist" .
+
+tg:issueDetail a owl:DatatypeProperty ;
+    rdfs:domain tg:DataIssue ; rdfs:range xsd:string ;
+    rdfs:label "issue detail"@en, "問題詳情"@zh-Hant ;
+    rdfs:comment "A description of the detected data issue."@en ; dct:source "推論" .
+
+# Rules from section 4. The first chain member denotes the inverse relation.
+tg:parentTaxon a owl:TransitiveProperty .
+tg:partOf a owl:TransitiveProperty .
+tg:locatedIn owl:inverseOf tg:hasIndividual .
+tg:occursIn owl:propertyChainAxiom (
+    [ owl:inverseOf tg:ofSpecies ] tg:locatedIn tg:partOf
+) .
+[] a owl:AllDisjointClasses ; owl:members (tg:Native tg:Naturalized tg:Cultivated) .
+[] a owl:AllDisjointClasses ; owl:members (tg:Evergreen tg:Deciduous tg:SemiDeciduous) .
+
+tg:hasLeafType rdfs:subPropertyOf tg:hasTrait .
+tg:hasFlowerColor rdfs:subPropertyOf tg:hasTrait .
+tg:hasFruitType rdfs:subPropertyOf tg:hasTrait .
+tg:hasBark rdfs:subPropertyOf tg:hasTrait .
+
+# Assertions use rdf:subject, rdf:predicate and rdf:object on rdf:Statement.
+tg:Assertion rdfs:subClassOf rdf:Statement .
+tg:source owl:equivalentProperty tg:assertedBy .
+tg:assertedBy rdfs:subPropertyOf prov:wasDerivedFrom .
+
+# Vocabulary alignments. Wikidata predicates use direct-claim IRIs.
+tg:Taxon owl:equivalentClass dwc:Taxon .
+tg:Organism owl:equivalentClass dwc:Organism .
+tg:PlantIndividual rdfs:subClassOf dsw:IndividualOrganism .
+tg:scientificName owl:equivalentProperty dwc:scientificName, wdt:P225 .
+tg:parentTaxon owl:equivalentProperty wdt:P171 .
+tg:hasUse owl:equivalentProperty wdt:P366 .
+tg:Place owl:equivalentClass schema:Place .
+tg:partOf owl:equivalentProperty schema:containedInPlace .
+tg:Trait skos:closeMatch <http://purl.obolibrary.org/obo/TO_0000387> .
+
+tg:Occurrence a owl:Class ;
+    rdfs:subClassOf dwc:Occurrence ;
+    rdfs:label "Occurrence"@en, "出現紀錄"@zh-Hant ;
+    rdfs:comment "Evidence of an organism occurring at a place."@en ;
+    tg:rationale "保留特定地點的出現紀錄，以區分觀察、樹木個體與分類群。"@zh-Hant .

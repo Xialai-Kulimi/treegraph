@@ -1,0 +1,11 @@
+@prefix tg: <https://treegraph.kulimi.tw/ontology#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+tg:PlantIndividualShape a sh:NodeShape ;
+    sh:targetClass tg:PlantIndividual ;
+    sh:property [ sh:path tg:ofSpecies ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+tg:SpeciesShape a sh:NodeShape ;
+    sh:targetClass tg:Species ;
+    sh:property [ sh:path tg:scientificName ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path tg:hasLeafHabit ; sh:maxCount 1 ] .

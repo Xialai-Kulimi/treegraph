@@ -1,0 +1,41 @@
+{
+  "result": {
+    "distribution": [
+      {
+        "resourceField": []
+      },
+      {
+        "resourceDescription": "新北市行道樹資料",
+        "resourceField": [
+          {
+            "name": "tree_1",
+            "description": "水黃皮"
+          },
+          {
+            "name": "tree_14",
+            "description": "茄苳"
+          },
+          {
+            "name": "tree_17",
+            "description": "苦楝"
+          },
+          {
+            "name": "tree_13",
+            "description": "木棉"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2026-12-02 03:31:50",
+        "resourceDownloadUrl": "https://data.ntpc.gov.tw/api/datasets/57f99afb-94e2-4e67-9de7-961f5e9a9e18/csv/file",
+        "resourceAmount": 545,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      }
+    ]
+  }
+}
