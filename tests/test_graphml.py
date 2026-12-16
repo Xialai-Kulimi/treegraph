@@ -79,7 +79,8 @@ def test_run_on_built_kg(tmp_path, raw):
     from tests.fixtures.kg_fixture import make_kg
     make_kg(tmp_path, raw)
     out = graphml.run(tmp_path / "kg.ttl", tmp_path / "graphml.json")
-    assert out["graph"]["species"] == 6 and out["insights"] == [] and out["limitations"]
+    assert out["graph"]["species"] == 6 and out["limitations"]
+    assert all(x["text_zh"] and x["text"] for x in out["insights"])
     assert set(out["similar"]) == {"t0046305", "t0032733", "t0010373", "t0020001", "t0020002", "t0020003"}
     assert set(out["family_purity"]) == {"without_taxonomy", "with_taxonomy"}
     assert (tmp_path / "graphml.json").exists()

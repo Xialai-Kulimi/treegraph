@@ -1,4 +1,4 @@
-import { useT } from '../i18n'
+import { useT, useLang } from '../i18n'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, type Community, type CommunitySpecies } from '../api'
@@ -28,6 +28,7 @@ function CommunityCard({ c, names }: { c: Community; names: Map<string, string> 
 
 export default function GraphMl() {
   const tr = useT()
+  const { lang } = useLang()
   const s = useAsync(() => api.graphml(), [])
   const sp = useAsync(() => api.species(), [])
   const names = useMemo(() => new Map((sp.data?.species ?? []).map((x) => [x.taxon_id, x.zh_label])), [sp.data])
@@ -103,7 +104,7 @@ export default function GraphMl() {
 
             <div className="grid two" style={{ alignItems: 'start' }}>
               <Section title={tr('graphMl.insights')}>
-                {d.insights?.length ? <ul>{d.insights.map((x, i) => <li key={i} style={{ marginBottom: 6 }}>{typeof x === 'string' ? x : x.text ?? x.title}</li>)}</ul> : <NoData />}
+                {d.insights?.length ? <ul>{d.insights.map((x, i) => <li key={i} style={{ marginBottom: 6 }}>{typeof x === 'string' ? x : <>{(lang === 'zh' ? x.title_zh : x.title) ? <strong>{lang === 'zh' ? x.title_zh : x.title}：</strong> : null}{(lang === 'zh' ? x.text_zh : undefined) ?? x.text ?? x.title}</>}</li>)}</ul> : <NoData />}
               </Section>
               <Section title={tr('graphMl.limitations')}>
                 {d.limitations?.length ? <ul>{d.limitations.map((x, i) => <li key={i} style={{ marginBottom: 6 }}>{x}</li>)}</ul> : <NoData />}

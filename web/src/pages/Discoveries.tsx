@@ -1,4 +1,4 @@
-import { useT } from '../i18n'
+import { useT, useLang } from '../i18n'
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { api, type Issue } from '../api'
@@ -9,6 +9,7 @@ import { useIssueText, IssueTable } from './Reasoning'
 export default function Discoveries() {
   const ISSUE_TEXT = useIssueText()
   const tr = useT()
+  const { lang } = useLang()
   const ISSUE_WHY: Record<string, string> = {
     OutdatedName: tr('discoveries.aSourceStillUsesAScientific'),
     NameInconsistency: tr('discoveries.sourcesWriteTheSameSpeciesWith'),
@@ -56,10 +57,12 @@ export default function Discoveries() {
         {ml.loading ? <Loading /> : insights.length || ml.data?.cross_family_groups?.length ? (
           <div className="grid two">
             {insights.map((x, i) => {
-              const text = typeof x === 'string' ? x : x.text ?? x.title ?? ''
+              const text = typeof x === 'string' ? x : (lang === 'zh' ? x.text_zh : undefined) ?? x.text ?? x.title ?? ''
+              const head = typeof x === 'string' ? undefined : lang === 'zh' ? x.title_zh : x.title
               const tid = typeof x === 'string' ? undefined : x.taxon_id
               return (
                 <div className="card insight" key={i}>
+                  {head ? <strong>{head}</strong> : null}
                   <div className="big">{text}</div>
                   {tid ? <Link to={`/species/${encodeURIComponent(tid)}`}>{tr('discoveries.openTheSpecies')}</Link> : <Link to="/graph-ml">{tr('discoveries.seeTheEvidenceOnGraphML')}</Link>}
                 </div>

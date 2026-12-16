@@ -90,7 +90,7 @@ export interface GraphMlResponse {
   cross_family_groups?: { community?: number | string; families?: string[]; species?: (CommunitySpecies | string)[]; shared_features?: string[] }[]
   similar?: Record<string, ([string, number] | { taxon_id: string; zh?: string; sci?: string; score: number })[]>
   link_prediction?: { hits_at_10?: number; mrr?: number; [k: string]: unknown }
-  insights?: (string | { text?: string; title?: string; evidence?: string; taxon_id?: string })[]
+  insights?: (string | { text?: string; title?: string; text_zh?: string; title_zh?: string; evidence?: string; taxon_id?: string })[]
   limitations?: string[]
 }
 

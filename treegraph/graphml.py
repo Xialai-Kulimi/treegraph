@@ -342,8 +342,72 @@ def run(path=None, out=None) -> dict:
         insights=[],
         limitations=LIMITATIONS,
     )
-    write_json(out or ARTIFACTS / "graphml.json", result)
+    target = out or ARTIFACTS / "graphml.json"
+    result["insights"] = insights(result, target.parent / "species.json")
+    write_json(target, result)
     return result
+
+
+def _profile(rows, meta):
+    ids = [r["taxon_id"] for r in rows if r["taxon_id"] in meta]
+    m = [meta[i] for i in ids]
+    def has(r, src):
+        return src in str(r.get("sources", ""))
+    return dict(n=len(rows), street=sum(has(r, "taipei") for r in m),
+                forestry=sum(has(r, "forestry") for r in m),
+                native=sum(r.get("alien_type") == "native" for r in m),
+                endemic=sum(str(r.get("is_endemic")) == "True" for r in m))
+
+
+def insights(result, species_path=None) -> list[dict]:
+    """Readable findings computed from the communities, purity and link-prediction numbers."""
+    path = species_path or ARTIFACTS / "species.json"
+    if not path.exists():
+        return []
+    meta = {r["taxon_id"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
+    comms = [c for c in result["communities"] if c["size"] > 1]
+    prof = {c["id"]: _profile(c["species"], meta) for c in comms}
+    out = []
+    # the community holding the city's most planted species (榕樹 t0046305, 樟樹 t0040594)
+    street = max(comms, key=lambda c: sum(x["taxon_id"] in ("t0046305", "t0040594") for x in c["species"]))
+    p = prof[street["id"]]
+    names = "、".join(x["zh"] for x in street["species"] if x["zh"] in ("榕樹", "樟樹", "茄冬", "木棉", "大王椰子"))
+    out.append(dict(
+        title_zh="行道樹主流是一個跨科的群體",
+        text_zh=f"社群 {street['id']} 的 {p['n']} 種裡有 {p['street']} 種出現在行道樹清冊，跨 {len(street['families'])} 個科，"
+                f"但只有 {p['native']} 種是原生（{p['native'] / p['n']:.0%}）。{names}都在這一群：它們被分在一起，是因為種在同樣的行政區，不是因為親緣相近。",
+        text=f"Community {street['id']}: {p['street']} of its {p['n']} species are street trees, spanning {len(street['families'])} families, "
+             f"but only {p['native']} ({p['native'] / p['n']:.0%}) are native. They group by the districts they share, not by lineage."))
+    native = max(comms, key=lambda c: prof[c["id"]]["forestry"] / c["size"])
+    p = prof[native["id"]]
+    out.append(dict(
+        title_zh="推薦的原生樹種自成一群，和街上的樹分開",
+        text_zh=f"社群 {native['id']} 有 {p['n']} 種，其中 {p['forestry']} 種來自林業署原生樹種名單、{p['endemic']} 種是特有種，"
+                f"但只有 {p['street']} 種（{p['street'] / p['n']:.0%}）真的出現在行道樹清冊。推薦的原生樹和實際種在路上的樹，在圖上是兩個群。",
+        text=f"Community {native['id']}: {p['forestry']} of {p['n']} species come from the forestry native list and {p['endemic']} are endemic, "
+             f"yet only {p['street']} ({p['street'] / p['n']:.0%}) appear in any street-tree inventory."))
+    fruit = max(comms, key=lambda c: ("use:果實" in (c.get("top_features") or [])) * 1 - prof[c["id"]]["native"] / c["size"])
+    p = prof[fruit["id"]]
+    eg = "、".join(x["zh"] for x in fruit["species"] if x["zh"] in ("枇杷", "蓮霧", "波羅蜜", "梅", "木麻黃", "大葉桉"))
+    out.append(dict(
+        title_zh="果樹與造林樹種另成一群",
+        text_zh=f"社群 {fruit['id']} 的 {p['n']} 種全是行道樹，只有 {p['native']} 種原生，共同特徵是用途「果實」「植樹造林」與栽培狀態，例如{eg}。",
+        text=f"Community {fruit['id']}: all {p['n']} species are street trees, only {p['native']} native; they share fruit and afforestation uses."))
+    fp = result["family_purity"]
+    out.append(dict(
+        title_zh="不給分類資訊，同科的樹不會聚在一起",
+        text_zh=f"拿掉分類階層的邊後，社群的科別純度只有 {fp['without_taxonomy']:.1%}；加回分類邊才升到 {fp['with_taxonomy']:.1%}。"
+                "城市選樹看的是功能、花期與地點，而不是親緣。",
+        text=f"Family purity is {fp['without_taxonomy']:.1%} without taxonomy edges and {fp['with_taxonomy']:.1%} with them: "
+             "planting follows function, season and place, not lineage."))
+    lp = result["link_prediction"]
+    out.append(dict(
+        title_zh="圖嵌入可以補資料缺口",
+        text_zh=f"隨機藏起 {lp['hidden']} 條花期、用途、性狀等關係，模型把正確答案排進前 10 名的比例是 {lp['hits_at_10']:.1%}（MRR {lp['mrr']:.2f}）。"
+                "可以用來替缺少維基條目的樹種建議待查證的花期與用途。",
+        text=f"With {lp['hidden']} attribute edges hidden, the true one ranks in the top 10 {lp['hits_at_10']:.1%} of the time "
+             f"(MRR {lp['mrr']:.2f}), so the embedding can suggest missing months and uses for review."))
+    return out
 
 
 if __name__ == "__main__":

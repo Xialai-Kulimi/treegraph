@@ -30,7 +30,7 @@ export default function Explorer() {
            rdfs:label ?name .
   ?family rdfs:label "Moraceae" .
   ?g rdfs:label ?genus .
-  FILTER(lang(?name) != "" && lang(?genus) = "")
+  FILTER(langMatches(lang(?name), "zh-Hant") && lang(?genus) = "")
 }
 ORDER BY ?genus`,
     },
@@ -62,6 +62,7 @@ ORDER BY DESC(?n)`,
       q: `${P}SELECT ?kind (COUNT(?issue) AS ?n) WHERE {
   ?issue a ?kind .
   ?kind rdfs:subClassOf tg:DataIssue .
+  FILTER(?kind != tg:DataIssue)
 }
 GROUP BY ?kind
 ORDER BY DESC(?n)`,
