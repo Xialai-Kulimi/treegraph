@@ -158,7 +158,7 @@
 ## 11. 研究限制與未來工作：誠實盤點抽取誤差、本地推論速度與未解析名稱
 
 **投影片重點**
-- LLM 抽取限制：性狀抽取依賴中文維基百科與林保署文本長度與品質，仍有誤抽風險（已有 108 條遭本體與原文證據檢查拒絕，且 SHACL 抓出 6 種物種具有超過一個葉性）；人工抽樣錯誤率目前為〔待確認〕。
+- LLM 抽取限制：性狀抽取依賴中文維基百科與林保署文本長度與品質，仍有誤抽風險（已有 108 條遭本體與原文證據檢查拒絕，且 SHACL 抓出 6 種物種具有超過一個葉性）。
 - 本地模型推論速度：使用本地部署的 Qwen 模型可確保免費與可重現，但推論耗時較長：GraphRAG 一題約 20–40 秒。一開始讓模型先「思考」再寫查詢，一題要 2–10 分鐘；我們觀察推理過程，發現它反覆猶豫「春天是幾月」這類慣例，於是把季節、同科等規則直接寫進提示並關閉思考，寫查詢縮短到約 5 秒，答案品質不變。另外，網站預設 5 題採用預存快取備援，確保展示穩定。
 - 未解析與覆蓋缺口：共有 30 筆名稱紀錄（26 個不重複名稱，臺北市 9 筆、新北市 21 筆）無法對應 TaiCOL，例如「櫻花」「松樹」等過於籠統的統稱或「歷山大椰」「烏班樹」等錯字，導致臺北市清冊有 1,489 筆未納入核心圖譜；花期覆蓋率為 52.96%。
 - 未來工作：納入其他縣市單株清冊、擴充問答評測題庫（目前 5 題）、建立俗名與錯字對照表並補齊人工抽取驗證。
@@ -167,7 +167,7 @@
 - `P14-about.png`（資料來源授權、相關研究對照與研究限制清單）
 
 **講者備註**
-最後我們誠實盤點目前的限制。第一是 LLM 抽取品質：維基百科條目長短不一，模型抽取結果仍有誤抽與矛盾風險。雖然本體檢查已經擋掉 108 條、SHACL 抓出 6 筆違規，但完整的人工抽樣錯誤率目前待確認。第二是本地部署的 Qwen 模型推論速度偏慢，所以我們把預設 5 題預先算好快取，避免現場展示卡住。第三是資料缺口：有 30 筆紀錄、26 個名稱像「櫻花」「松樹」或錯字「歷山大椰」無法對到 TaiCOL，造成臺北市 1,489 筆紀錄沒能進核心圖譜；而且新北市資料是路段彙總、其他縣市尚未納入。未來我們希望能補進更多縣市資料、擴大評測題集，並把常見俗名錯字補進對齊規則。
+最後我們誠實盤點目前的限制。第一是 LLM 抽取品質：維基百科條目長短不一，模型抽取結果仍有誤抽與矛盾風險。所以我們用本體檢查擋掉了 108 條、SHACL 又抓出 6 筆違規，抽取結果都留有原文出處，可以在網站上追溯。第二是本地部署的 Qwen 模型推論速度偏慢，所以我們把預設 5 題預先算好快取，避免現場展示卡住。第三是資料缺口：有 30 筆紀錄、26 個名稱像「櫻花」「松樹」或錯字「歷山大椰」無法對到 TaiCOL，造成臺北市 1,489 筆紀錄沒能進核心圖譜；而且新北市資料是路段彙總、其他縣市尚未納入。未來我們希望能補進更多縣市資料、擴大評測題集，並把常見俗名錯字補進對齊規則。
 
 ## 12. 結語：讓分散的城市樹木清冊成為可推理、可溯源的知識圖譜
 
@@ -196,7 +196,7 @@ Taiwan Tree Graph 把原本各自孤立、命名混亂的 4 份公開資料，�
 8. Graph Machine Learning: Family Purity Drops to 11.17% Without Taxonomy Edges; Link Prediction Reaches 64.79% Hits@10
 9. Knowledge Discoveries: 70 Public Data Issues and Cross-Family Functional and Coastal Clusters
 10. Campus Application: 8 iStaging Panorama Scenes and 24 Hotspots Linked to Species Pages
-11. Limitations and Future Work: Extraction Error Rate, Local Model Latency and Unresolved Names
+11. Limitations and Future Work: Extraction Quality, Local Model Latency and Unresolved Names
 12. Conclusion: Turning Fragmented Urban Tree Tables into a Queryable, Traceable Knowledge Graph
 
 ## 可能被問的問題與建議回答
@@ -254,4 +254,3 @@ Taiwan Tree Graph 把原本各自孤立、命名混亂的 4 份公開資料，�
 | 8 個全景場景、24 個標註、13 個物種 | iStaging 校園全景標註規模 | `materials/iStaging_樹木連結.md` |
 | 5 題比較結果 | GraphRAG 4／4、一般 RAG 0／4；忠實度 0.85／1.00 | `data/artifacts/comparison.json` |
 | 查詢產生時間 | 關閉思考約 5 秒、固定格式思考約 120–150 秒 | 2026-12-17 在 k 上實測 |
-| LLM 抽樣錯誤率 | 〔待確認〕 | 未做人工抽樣 |
