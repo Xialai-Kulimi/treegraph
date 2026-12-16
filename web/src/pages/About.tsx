@@ -2,7 +2,7 @@ import { useT } from '../i18n'
 import { Section, How } from '../components/common'
 import PageHeader from '../components/PageHeader'
 
-const GITHUB = (import.meta.env.VITE_GITHUB_URL as string | undefined) ?? ''
+const GITHUB = (import.meta.env.VITE_GITHUB_URL as string | undefined) ?? 'https://github.com/Xialai-Kulimi/treegraph'
 
 export default function About() {
   const tr = useT()
