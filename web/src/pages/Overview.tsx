@@ -1,7 +1,7 @@
 import { useT } from '../i18n'
 import { Link } from 'react-router-dom'
 import { api } from '../api'
-import { useAsync, fmt, Section, How, ErrorBox } from '../components/common'
+import { useAsync, fmt, pct, Section, How, ErrorBox } from '../components/common'
 import PageHeader, { N } from '../components/PageHeader'
 
 export function Pipeline() {
@@ -40,12 +40,16 @@ export default function Overview() {
   const v = (n: number | null | undefined) => (stats.loading ? '…' : fmt(n ?? undefined))
   const trees = (c.street_trees ?? 0) + (c.street_tree_groups ?? 0)
 
+  const metrics = c.link_prediction?.mrr != null ? tr('overview.metrics', {
+    hits: pct(c.link_prediction.hits_at_10, 2), mrr: c.link_prediction.mrr.toFixed(4),
+    without: pct(c.family_purity?.without_taxonomy, 2), with: pct(c.family_purity?.with_taxonomy, 2),
+  }) : ''
   const cards = [
     { v: v(c.species), t: tr('overview.oneSpeciesListFromFourSources'), d: tr('overview.sourceSummary', { sources: v(c.sources) }), to: '/entity-resolution' },
     { v: v(c.classes), t: tr('overview.anOWLOntologyWithDesignReasons'), d: tr('overview.ontologySummary', { classes: v(c.classes), objectProperties: v(c.object_properties), dataProperties: v(c.data_properties), rules: v(c.rules) }), to: '/ontology' },
     { v: v(c.triples), t: tr('overview.aReasonedKnowledgeGraph'), d: tr('overview.tripleSummary', { triples: v(c.triples), inferred: v(c.inferred_triples) }), to: '/reasoning' },
     { v: c.graphrag_correct == null ? '—' : `${c.graphrag_correct}/${c.graded ?? '?'}`, t: tr('overview.graphragAgainstPlainRAG'), d: c.rag_correct == null ? tr('overview.sameCorpusSameModelFiveQuestions') : tr('overview.retrievalResults', { graphCorrect: c.graphrag_correct, questions: c.graded, ragCorrect: c.rag_correct }), to: '/comparison' },
-    { v: v(c.issues), t: tr('overview.discoveriesInTheDataItself'), d: tr('overview.discoverySummary', { issues: v(c.issues), communities: v(c.communities), groups: v(c.cross_family_groups) }), to: '/discoveries' },
+    { v: v(c.issues), t: tr('overview.discoveriesInTheDataItself'), d: tr('overview.discoverySummary', { issues: v(c.issues), communities: v(c.communities), groups: v(c.cross_family_groups) }) + metrics, to: '/discoveries' },
   ]
 
   return (

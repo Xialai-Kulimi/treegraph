@@ -68,7 +68,6 @@ export default function About() {
           <li>{tr('about.coverageIsTaipeiAndNewTaipei')}</li>
           <li>{tr('about.traitsExtractedByTheLLMDepend')}</li>
           <li>{tr('about.theFiveQuestionComparisonIsSmall')}</li>
-          <li>{tr('about.panoramaScenesS03S05AwaitOn')}</li>
         </ul>
       </Section>
       <How>

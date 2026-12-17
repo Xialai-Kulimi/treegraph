@@ -26,6 +26,7 @@ export interface Contributions {
   species?: number; street_trees?: number; street_tree_groups?: number; sources?: number
   classes?: number; object_properties?: number; data_properties?: number; rules?: number
   triples?: number; inferred_triples?: number; issues?: number; communities?: number
+  link_prediction?: GraphMlResponse['link_prediction']; family_purity?: GraphMlResponse['family_purity']
   cross_family_groups?: number; rag_correct?: number | null; graphrag_correct?: number | null; questions?: number; graded?: number
 }
 export interface StatsResponse { kg?: Record<string, unknown>; contributions?: Contributions }
@@ -77,7 +78,7 @@ export interface Issue { type: string; entity?: string; detail?: string; sources
 export interface ReasoningResponse {
   new_triples?: number
   examples?: { rule_id: string; kind?: string; premises?: string[]; conclusion?: string }[]
-  shacl?: { conforms?: boolean; violation_count?: number; violations?: unknown[] }
+  shacl?: { conforms?: boolean; violation_count?: number; violations?: string[] }
   issues?: Issue[]
 }
 
@@ -95,7 +96,7 @@ export interface GraphMlResponse {
 }
 
 export interface Chunk { id?: string; text: string; score?: number; source?: string }
-export interface Triple { s: string; p: string; o: string; source?: string; inferred?: boolean }
+export interface Triple { s: string; p: string; o: string; source?: string; via?: string; inferred?: boolean }
 export interface ComparisonQuestion {
   id: number; question_en: string; question_zh?: string; gold?: string | null
   rag?: { answer?: string; chunks?: Chunk[]; correct?: boolean | null }

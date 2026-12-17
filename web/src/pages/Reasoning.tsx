@@ -1,3 +1,4 @@
+import { formatViolation, leafHabitSpecies } from '../shacl'
 import { useT } from '../i18n'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -63,6 +64,9 @@ export default function Reasoning() {
     }
     return [...m.entries()]
   }, [s.data])
+  const violations = s.data?.shacl?.violations ?? []
+  const affected = new Set(violations.map(leafHabitSpecies).filter(Boolean))
+  const describe = (message: string) => formatViolation(message, species => tr('reasoning.leafHabit', { species }))
   const allIssues = issues.data?.issues ?? s.data?.issues ?? []
 
   return (
@@ -82,6 +86,9 @@ export default function Reasoning() {
               <Stat value={fmt(allIssues.length)} label={tr('reasoning.dataIssuesDetected')} tone="brick" />
             </div>
 
+            {d.shacl?.conforms === false && affected.size > 0 && affected.size === d.shacl.violation_count && (
+              <p className="notice">{tr('reasoning.dataQuality', { count: affected.size })}</p>
+            )}
             <Section title={tr('reasoning.ruleNewFact')} sub={tr('reasoning.premisesComeFromTheSourcesThe')}>
               {byRule.length ? (
                 <div className="stack">
@@ -90,7 +97,7 @@ export default function Reasoning() {
                       <div className="row" style={{ marginBottom: 6 }}><strong>{rule}</strong>{ex?.[0]?.kind && <span className="pill">{ex[0].kind.toUpperCase()}</span>}</div>
                       {(ex ?? []).slice(0, 3).map((e, i) => (
                         <div className="premise-row" key={i}>
-                          <ul className="triples">{(e.premises ?? []).map((p, j) => <li key={j} className="triple"><span className="cite">{tr('reasoning.given')}</span><span>{shortIri(p)}</span></li>)}</ul>
+                          <ul className="triples">{(e.premises ?? []).map((p, j) => <li key={j} className="triple"><span className="cite">{tr('reasoning.given')}</span><span>{shortIri(describe(p))}</span></li>)}</ul>
                           <div className="arrow" aria-hidden="true">⟹</div>
                           <ul className="triples"><li className="triple inferred" data-inferred="true"><span className="cite">{tr('reasoning.inferred')}</span><span>{shortIri(e.conclusion ?? '')}</span></li></ul>
                         </div>
@@ -106,7 +113,7 @@ export default function Reasoning() {
                 {d.shacl ? (
                   <>
                     <p><strong className={d.shacl.conforms ? 'ok' : 'bad'}>{d.shacl.conforms ? tr('reasoning.theGraphConformsToAllShapes') : tr('reasoning.violations', { count: fmt(d.shacl.violation_count) })}</strong></p>
-                    {(d.shacl.violations ?? []).length > 0 && <pre className="raw mono">{JSON.stringify((d.shacl.violations ?? []).slice(0, 10), null, 2)}</pre>}
+                    {violations.length > 0 && <ul>{violations.map((v, i) => <li key={i}>{describe(v)}</li>)}</ul>}
                   </>
                 ) : <NoData>{tr('reasoning.noSHACLResult')}</NoData>}
               </div>

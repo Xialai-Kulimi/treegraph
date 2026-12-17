@@ -1,3 +1,5 @@
+import TripleList from '../components/TripleList'
+import Answer from '../components/Answer'
 import { useT } from '../i18n'
 import { api } from '../api'
 import { useAsync, Load, Section, How, NoData, Stat, pct } from '../components/common'
@@ -46,11 +48,17 @@ export default function Comparison() {
                           <thead><tr><th style={{ width: '16%' }}></th><th>{tr('comparison.answer')}</th><th className="num" style={{ width: 80 }}>{tr('comparison.correct2')}</th><th className="num" style={{ width: 110 }}>{tr('comparison.faithfulness')}</th></tr></thead>
                           <tbody>
                             <tr><td><strong>{tr('comparison.gold')}</strong></td><td>{dash(q.gold)}</td><td></td><td></td></tr>
-                            <tr><td>{tr('comparison.plainRAG')}</td><td className="small">{dash(q.rag?.answer)}</td><td className="num">{mark(q.rag?.correct)}</td><td className="num">{f2(q.faithfulness?.rag)}</td></tr>
-                            <tr><td>{tr('comparison.graphrag')}</td><td className="small">{dash(q.graphrag?.answer)}</td><td className="num">{mark(q.graphrag?.correct)}</td><td className="num">{f2(q.faithfulness?.graphrag)}</td></tr>
+                            <tr><td>{tr('comparison.plainRAG')}</td><td className="small"><Answer text={dash(q.rag?.answer)} /></td><td className="num">{mark(q.rag?.correct)}</td><td className="num">{f2(q.faithfulness?.rag)}</td></tr>
+                            <tr><td>{tr('comparison.graphrag')}</td><td className="small"><Answer text={dash(q.graphrag?.answer)} /></td><td className="num">{mark(q.graphrag?.correct)}</td><td className="num">{f2(q.faithfulness?.graphrag)}</td></tr>
                           </tbody>
                         </table>
                       </div>
+                      {!!q.graphrag?.triples?.length && (
+                        <details className="small">
+                          <summary>{tr('ask.triplesCitedInTheAnswer')}</summary>
+                          <TripleList triples={q.graphrag.triples} />
+                        </details>
+                      )}
                       <div className="grid two" style={{ marginTop: 12 }}>
                         <div><div className="label-sm" style={{ marginTop: 0 }}>{tr('comparison.whyThisResult')}</div><div className="small">{dash(q.reason)}</div></div>
                         <div><div className="label-sm" style={{ marginTop: 0 }}>{tr('comparison.whatTheOntologyContributed')}</div><div className="small">{dash(q.ontology_role)}</div></div>

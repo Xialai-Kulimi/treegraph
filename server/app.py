@@ -26,7 +26,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 from rdflib import URIRef
 
-from treegraph import compare, graphrag, llm, rag
+from treegraph import compare, graphrag, llm, provenance, rag
 from treegraph.build import node
 from treegraph.clean import normalize_zh
 from treegraph.ontology import ID, TG
@@ -207,6 +207,12 @@ class Server:
         return self.files.derived("chunk_sources",
                                   lambda: {c["id"]: c.get("source") for c in self.files.get("rag_chunks.json")})
 
+    def cached_triples(self, stored):
+        graph = self.kg.ds
+        if graph is None and self.kg.path.is_file():
+            graph = self.kg.path
+        return provenance.enrich(graph, compare.evidence_triples(stored), stored.get("path", []), stored.get("sparql"))
+
     def cached_answer(self, preset, mode):
         if not preset or not isinstance(preset.get(mode), dict) or not preset[mode].get("answer"):
             return None
@@ -215,7 +221,7 @@ class Server:
             return dict(status="ok", cached=True, answer=stored["answer"], chunks=stored.get("chunks", []))
         return dict(status=stored.get("status", "ok"), cached=True, answer=stored["answer"],
                     entities=stored.get("entities", []), sparql=stored.get("sparql"), path=stored.get("path", []),
-                    triples=compare.evidence_triples(stored))
+                    triples=self.cached_triples(stored))
 
     def live_answer(self, question, mode):
         if mode == "rag":
@@ -296,6 +302,8 @@ class Server:
             triples=int(kg_stats.get("triples") or 0),
             inferred_triples=int(kg_stats.get("inferred_triples") or 0),
             issues=len(reasoning.get("issues", [])),
+            link_prediction={k: graphml.get("link_prediction", {}).get(k) for k in ("hits_at_10", "mrr")},
+            family_purity=graphml.get("family_purity"),
             communities=len(graphml.get("communities", [])),
             cross_family_groups=len(graphml.get("cross_family_groups", [])),
             rag_correct=summary.get("rag_correct"),
@@ -447,7 +455,12 @@ def create_app(artifacts=None, **options) -> FastAPI:
 
     @app.get("/api/comparison")
     def comparison():
-        return get("comparison.json")
+        data = get("comparison.json")
+        questions = []
+        for q in data["questions"]:
+            g = q.get("graphrag")
+            questions.append(dict(q, graphrag=dict(g, triples=srv.cached_triples(g))) if g else q)
+        return dict(data, questions=questions)
 
     @app.get("/api/presets")
     def presets():

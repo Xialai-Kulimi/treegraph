@@ -396,17 +396,17 @@ def insights(result, species_path=None) -> list[dict]:
     fp = result["family_purity"]
     out.append(dict(
         title_zh="不給分類資訊，同科的樹不會聚在一起",
-        text_zh=f"拿掉分類階層的邊後，社群的科別純度只有 {fp['without_taxonomy']:.1%}；加回分類邊才升到 {fp['with_taxonomy']:.1%}。"
+        text_zh=f"拿掉分類階層的邊後，社群的科別純度只有 {fp['without_taxonomy']:.2%}；加回分類邊才升到 {fp['with_taxonomy']:.2%}。"
                 "分群主要反映功能、花期與地點等共同特徵，而非親緣。",
-        text=f"Family purity is {fp['without_taxonomy']:.1%} without taxonomy edges and {fp['with_taxonomy']:.1%} with them: "
+        text=f"Family purity is {fp['without_taxonomy']:.2%} without taxonomy edges and {fp['with_taxonomy']:.2%} with them: "
              "the clusters mainly reflect shared function, season and place rather than lineage."))
     lp = result["link_prediction"]
     out.append(dict(
         title_zh="圖嵌入可以補資料缺口",
-        text_zh=f"隨機藏起 {lp['hidden']} 條花期、用途、性狀等關係，模型把正確答案排進前 10 名的比例是 {lp['hits_at_10']:.1%}（MRR {lp['mrr']:.2f}）。"
+        text_zh=f"隨機藏起 {lp['hidden']} 條花期、用途、性狀等關係，模型把正確答案排進前 10 名的比例是 {lp['hits_at_10']:.2%}（MRR {lp['mrr']:.4f}）。"
                 "可以用來替缺少維基條目的樹種建議待查證的花期與用途。",
-        text=f"With {lp['hidden']} attribute edges hidden, the true one ranks in the top 10 {lp['hits_at_10']:.1%} of the time "
-             f"(MRR {lp['mrr']:.2f}), so the embedding can suggest missing months and uses for review."))
+        text=f"With {lp['hidden']} attribute edges hidden, the true one ranks in the top 10 {lp['hits_at_10']:.2%} of the time "
+             f"(MRR {lp['mrr']:.4f}), so the embedding can suggest missing months and uses for review."))
     return out
 
 

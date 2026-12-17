@@ -1,5 +1,5 @@
 import { useT } from '../i18n'
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { api, type ExtractionDetail } from '../api'
 import { useAsync, Load, fmt, Section, How, NoData, Stat, Loading, ErrorBox } from '../components/common'
 import PageHeader, { N } from '../components/PageHeader'
@@ -95,13 +95,23 @@ export default function Construction() {
   const list = useAsync(() => api.extractionList(), [])
   const stats = useAsync(() => api.stats(), [])
   const species = useMemo(() => [...(list.data?.species ?? [])].sort((a, b) => (b.accepted ?? 0) + (b.rejected ?? 0) - (a.accepted ?? 0) - (a.rejected ?? 0)), [list.data])
-  const [sel, setSel] = useState('')
-  useEffect(() => {
-    if (!sel && species.length) setSel(species.find((s) => s.taxon_id === 't0046305' && (s.rejected ?? 0) > 0)?.taxon_id ?? species[0].taxon_id)
-  }, [species, sel])
+  // 旅人蕉 has verbatim evidence for white petals, fruit type and leaf habit.
+  const [selected, setSel] = useState('')
+  const sel = selected || (species.find(s => s.taxon_id === 't0055049') ?? species[0])?.taxon_id || ''
   const detail = useAsync(() => (sel ? api.extraction(sel) : Promise.resolve(null)), [sel])
   const totals = species.reduce((a, s) => ({ acc: a.acc + (s.accepted ?? 0), rej: a.rej + (s.rejected ?? 0) }), { acc: 0, rej: 0 })
   const kg = (stats.data?.kg ?? {}) as Record<string, unknown>
+  const labels: Record<string, string> = {
+    unmapped_taipei_rows: tr('construction.unmapped_taipei_rows'),
+    classes_used: tr('construction.classes_used'),
+    entities: tr('construction.entities'),
+    triples: tr('construction.triples'),
+    inferred_triples: tr('construction.inferred_triples'),
+    species: tr('construction.species'),
+    individuals: tr('construction.individuals'),
+    street_trees: tr('construction.street_trees'),
+    street_tree_groups: tr('construction.street_tree_groups'),
+  }
   const kgNums = Object.entries(kg).filter(([, v]) => typeof v === 'number') as [string, number][]
 
   return (
@@ -131,7 +141,7 @@ export default function Construction() {
 
       <Section title={tr('construction.knowledgeGraphSize')} sub={tr('construction.countedFromTheRDFStoreAfter')}>
         {kgNums.length ? (
-          <div className="stats">{kgNums.map(([k, v]) => <Stat key={k} value={fmt(v)} label={k.replace(/_/g, ' ')} tone={/infer/.test(k) ? 'amber' : undefined} />)}</div>
+          <div className="stats">{kgNums.map(([k, v]) => <Stat key={k} value={fmt(v)} label={labels[k] ?? k.replace(/_/g, ' ')} tone={/infer/.test(k) ? 'amber' : undefined} />)}</div>
         ) : stats.loading ? <Loading /> : <NoData>{tr('construction.noGraphStatisticsYet')}</NoData>}
       </Section>
       <How>

@@ -107,6 +107,7 @@ export default function Ontology() {
   const s = useAsync(() => api.ontology(), [])
   const o = s.data
   const graph = useMemo(() => (o ? schemaGraph(o) : { nodes: [], edges: [] }), [o])
+  const added = (o?.alignments ?? []).filter((a) => a.reused_or_added === 'added').length
   const reused = (o?.alignments ?? []).filter((a) => a.reused_or_added === 'reused').length
   const counts = o?.counts ?? {}
   return (
@@ -124,7 +125,7 @@ export default function Ontology() {
               <Stat value={fmt(o.object_properties?.length)} label={tr('ontology.objectProperties')} />
               <Stat value={fmt(o.data_properties?.length)} label={tr('ontology.dataProperties')} />
               <Stat value={fmt(o.rules?.length)} label={tr('ontology.rules')} tone="amber" />
-              <Stat value={fmt(o.alignments?.length)} label={tr('ontology.alignmentsToOtherVocabularies')} />
+              <Stat value={`${reused} + ${added}`} label={tr('ontology.alignmentsToOtherVocabularies')} />
             </div>
 
             <Section title={tr('ontology.schemaGraph')} sub={tr('ontology.everyClassThatTakesPartIn')}>
@@ -157,7 +158,7 @@ export default function Ontology() {
             </Section>
 
             <div className="grid two" style={{ alignItems: 'start' }}>
-              <Section title={tr('ontology.alignmentWithExistingVocabularies')} sub={tr('ontology.alignmentSummary', { reused: reused, added: (o.alignments?.length ?? 0) - reused })}>
+              <Section title={tr('ontology.alignmentWithExistingVocabularies')} sub={tr('ontology.alignmentSummary', { reused, added })}>
                 {o.alignments?.length ? (
                   <div className="table-wrap table-scroll">
                     <table className="t">

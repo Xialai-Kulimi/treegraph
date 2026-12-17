@@ -99,7 +99,25 @@ def test_answer_cites_triples(kg, monkeypatch):
     monkeypatch.setattr("treegraph.llm.chat", fake_chat)
     result = graphrag.graphrag_answer("榕樹在各區有幾棵？")
     assert result["status"] == "ok" and result["sparql"] == sparql
-    assert result["triples"] == [dict(s="士林區", p="trees", o="4", source="sparql")]
+    assert result["triples"] == [dict(s="士林區", p="trees", o="4", source="taipei", via="sparql")]
     assert "[t1]" in result["answer"] and "[t1] 士林區 | trees | 4" in calls[1][-1]["content"]
+    assert "via sparql" in calls[1][-1]["content"]
     prompt = calls[0][-1]["content"]
     assert "PREFIX tg:" in prompt and "tg:parentTaxon+" in prompt and "t0046305" in prompt
+
+
+def test_live_and_cached_claim_provenance(kg):
+    from treegraph import provenance
+    from treegraph.build import node
+    from treegraph.ontology import TG
+
+    row = dict(species=node("species", "t0046305"), month=TG.Month4, unknown=TG.Month12)
+    triples, path = graphrag._rows_to_triples(kg, dict(vars=list(row), rows=[row]))
+    assert triples[0]["source"] == "forestry, inaturalist"
+    assert triples[1]["source"] == "query result"
+    cached = [dict(s=t["s"], p=t["p"], o=t["o"], source="sparql") for t in triples]
+    assert provenance.enrich(kg, cached, path) == triples
+    assert cached[0]["source"] == "sparql"
+
+    trees = graphrag.run_sparql("SELECT ?tree WHERE { ?tree a tg:StreetTree } LIMIT 1", graph=kg)
+    assert graphrag._rows_to_triples(kg, trees)[0][0]["source"] == "taipei"

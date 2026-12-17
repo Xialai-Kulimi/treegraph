@@ -1,3 +1,4 @@
+import Answer from '../components/Answer'
 import { useT } from '../i18n'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
@@ -43,7 +44,7 @@ function RagCol({ r }: { r: Res<AskRag> | null }) {
         : r.data?.status === 'model_unavailable' ? <div className="notice" style={{ marginTop: 14 }}>{tr('ask.warming')}</div>
         : (
           <>
-            <div className="answer">{r.data?.answer || tr('ask.noAnswerReturned')}</div>
+            <div className="answer"><Answer text={r.data?.answer || tr('ask.noAnswerReturned')} /></div>
             <div className="label-sm">{tr('ask.retrievedChunks')}</div>
             {(r.data?.chunks ?? []).length ? (r.data?.chunks ?? []).map((c, i) => (
               <div className="chunk" key={c.id ?? i}>
@@ -72,7 +73,7 @@ function GraphCol({ r }: { r: Res<AskGraph> | null }) {
         : (
           <>
             {d?.status === 'error' && <div className="errorbox" style={{ marginTop: 14 }}>{tr('ask.theGraphQueryFailed')}{d.answer ? `: ${d.answer}` : '.'}</div>}
-            {d?.status !== 'error' && <div className="answer">{d?.answer || tr('ask.noAnswerReturned')}</div>}
+            {d?.status !== 'error' && <div className="answer"><Answer text={d?.answer || tr('ask.noAnswerReturned')} /></div>}
             <div className="label-sm">{tr('ask.linkedEntities')}</div>
             {(d?.entities ?? []).length ? <div className="chips">{(d?.entities ?? []).map(entityView)}</div> : <NoData>{tr('ask.noEntitiesLinked')}</NoData>}
             <div className="label-sm">{tr('ask.generatedSPARQL')}</div>

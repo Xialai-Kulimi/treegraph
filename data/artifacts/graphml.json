@@ -14319,13 +14319,13 @@
     },
     {
       "title_zh": "不給分類資訊，同科的樹不會聚在一起",
-      "text_zh": "拿掉分類階層的邊後，社群的科別純度只有 11.2%；加回分類邊才升到 26.2%。分群主要反映功能、花期與地點等共同特徵，而非親緣。",
-      "text": "Family purity is 11.2% without taxonomy edges and 26.2% with them: the clusters mainly reflect shared function, season and place rather than lineage."
+      "text_zh": "拿掉分類階層的邊後，社群的科別純度只有 11.17%；加回分類邊才升到 26.18%。分群主要反映功能、花期與地點等共同特徵，而非親緣。",
+      "text": "Family purity is 11.17% without taxonomy edges and 26.18% with them: the clusters mainly reflect shared function, season and place rather than lineage."
     },
     {
       "title_zh": "圖嵌入可以補資料缺口",
-      "text_zh": "隨機藏起 338 條花期、用途、性狀等關係，模型把正確答案排進前 10 名的比例是 64.8%（MRR 0.36）。可以用來替缺少維基條目的樹種建議待查證的花期與用途。",
-      "text": "With 338 attribute edges hidden, the true one ranks in the top 10 64.8% of the time (MRR 0.36), so the embedding can suggest missing months and uses for review."
+      "text_zh": "隨機藏起 338 條花期、用途、性狀等關係，模型把正確答案排進前 10 名的比例是 64.79%（MRR 0.3582）。可以用來替缺少維基條目的樹種建議待查證的花期與用途。",
+      "text": "With 338 attribute edges hidden, the true one ranks in the top 10 64.79% of the time (MRR 0.3582), so the embedding can suggest missing months and uses for review."
     }
   ],
   "limitations": [

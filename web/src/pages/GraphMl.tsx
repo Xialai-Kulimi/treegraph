@@ -43,18 +43,18 @@ export default function GraphMl() {
     <>
       <PageHeader
         page="graph-ml"
-        lede={d ? <>{tr.rich('graphMl.hero', { withoutTaxonomy: <N>{pct(fp.without_taxonomy)}</N>, withTaxonomy: <N>{pct(fp.with_taxonomy)}</N>, count: <N>{fmt(d.cross_family_groups?.length)}</N>, groups: d.cross_family_groups?.length === 1 ? tr('graphMl.groupShares') : tr('graphMl.groupsShare') })}</> : <>{tr('graphMl.doTreesClusterByWhatThey')}</>}
+        lede={d ? <>{tr.rich('graphMl.hero', { withoutTaxonomy: <N>{pct(fp.without_taxonomy, 2)}</N>, withTaxonomy: <N>{pct(fp.with_taxonomy, 2)}</N>, count: <N>{fmt(d.cross_family_groups?.length)}</N>, groups: d.cross_family_groups?.length === 1 ? tr('graphMl.groupShares') : tr('graphMl.groupsShare') })}</> : <>{tr('graphMl.doTreesClusterByWhatThey')}</>}
         intro={tr('graphMl.intro')}
       />
       <Load state={s} what={tr('graphMl.graphMLResults')}>
         {(d) => (
           <>
             <div className="stats" style={{ marginBottom: 32 }}>
-              <Stat value={pct(fp.with_taxonomy)} label={tr('graphMl.familyPurityWithTaxonomyEdges')} />
-              <Stat value={pct(fp.without_taxonomy)} label={tr('graphMl.familyPurityTaxonomyRemoved')} tone="amber" />
+              <Stat value={pct(fp.with_taxonomy, 2)} label={tr('graphMl.familyPurityWithTaxonomyEdges')} />
+              <Stat value={pct(fp.without_taxonomy, 2)} label={tr('graphMl.familyPurityTaxonomyRemoved')} tone="amber" />
               <Stat value={fmt(d.communities?.length)} label={tr('graphMl.communitiesWithoutTaxonomy')} />
-              <Stat value={typeof d.link_prediction?.hits_at_10 === 'number' ? pct(d.link_prediction.hits_at_10) : '—'} label={tr('graphMl.linkPredictionHits10')} />
-              <Stat value={typeof d.link_prediction?.mrr === 'number' ? d.link_prediction.mrr.toFixed(3) : '—'} label={tr('graphMl.linkPredictionMRR')} />
+              <Stat value={typeof d.link_prediction?.hits_at_10 === 'number' ? pct(d.link_prediction.hits_at_10, 2) : '—'} label={tr('graphMl.linkPredictionHits10')} />
+              <Stat value={typeof d.link_prediction?.mrr === 'number' ? d.link_prediction.mrr.toFixed(4) : '—'} label={tr('graphMl.linkPredictionMRR')} />
             </div>
 
             <Section title={tr('graphMl.crossFamilyGroups')} sub={tr('graphMl.speciesFromDifferentPlantFamiliesThat')}>

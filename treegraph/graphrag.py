@@ -10,7 +10,7 @@ from rdflib import BNode, Literal, URIRef
 from rdflib.namespace import OWL, RDF, RDFS, SKOS, XSD
 from rdflib.plugins.sparql import prepareQuery
 
-from . import llm, oxstore
+from . import llm, oxstore, provenance
 from .build import node
 from .linking import get_kg, label_of, link_entities
 from .ontology import ID, TG
@@ -229,7 +229,7 @@ def _short(p):
     return text
 
 
-def _rows_to_triples(ds, result):
+def _rows_to_triples(ds, result, query=""):
     triples, path = [], []
     names = result["vars"]
     for i, row in enumerate(result["rows"]):
@@ -240,14 +240,14 @@ def _rows_to_triples(ds, result):
             if value is None:
                 continue
             triples.append(dict(s=label_of(ds, head) if head is not None else "", p=name,
-                                o=label_of(ds, value), source="sparql"))
+                                o=label_of(ds, value), via="sparql"))
             path.append([str(head), name, str(value)])
-    return triples, path
+    return provenance.enrich(ds, triples, path, query), path
 
 
 ANSWER_SYSTEM = ("你是臺灣樹木知識圖譜助理。只能根據提供的三元組回答，不得加入三元組以外的知識。"
                  "每個敘述後面用方括號標註所依據的三元組編號，例如 [t3]。"
-                 "標示為 inferred 的三元組是推理得到的，可以使用。標示為 sparql 的三元組是下方查詢的完整結果："
+                 "標示為 inferred 的三元組是推理得到的，可以使用。標示為 via sparql 的三元組是下方查詢的完整結果："
                  "查詢有 ORDER BY 時，結果已依該欄排序，第一列就是排名最高者。若三元組不足以回答，請直接說明。請一律使用繁體中文回答。")
 
 
@@ -260,7 +260,7 @@ def graphrag_answer(question: str) -> dict:
     result = run_sparql(query, graph=ds)
     sparql = None
     if result["status"] == "ok" and result["rows"]:
-        triples, path = _rows_to_triples(ds, result)
+        triples, path = _rows_to_triples(ds, result, query)
         sparql = query
     else:
         raw = expand(ds, [e["iri"] for e in entities])
@@ -269,7 +269,8 @@ def graphrag_answer(question: str) -> dict:
         path = [[str(s), str(p), str(o)] for s, p, o in raw]
     if not triples:
         return dict(answer=NO_FACTS, entities=entities, sparql=sparql, path=[], triples=[], status="error")
-    facts = "\n".join(f"[t{i + 1}] {t['s']} | {t['p']} | {t['o']} ({t['source']})" for i, t in enumerate(triples))
+    via = ", via sparql" if sparql else ""
+    facts = "\n".join(f"[t{i + 1}] {t['s']} | {t['p']} | {t['o']} ({t['source']}{via})" for i, t in enumerate(triples))
     answer = llm.chat([{"role": "system", "content": ANSWER_SYSTEM},
                        {"role": "user", "content": (f"查詢：\n{sparql}\n\n" if sparql else "") + f"三元組：\n{facts}\n\n問題：{question}"}],
                       thinking=False)

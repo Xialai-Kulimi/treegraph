@@ -6,28 +6,30 @@ validates queries and remains the in-memory graph for labels and neighbourhood e
 evaluation runs here. Results come back as RDFLib terms so callers don't change.
 """
 import threading
+from pathlib import Path
 
 import pyoxigraph as ox
 from rdflib import BNode, Literal, URIRef
 
 _LOCK = threading.Lock()
-_STORES: dict[int, tuple[object, ox.Store]] = {}
+_STORES: dict[object, tuple[object, ox.Store]] = {}
 
 
 def store_for(graph) -> ox.Store:
-    """Oxigraph copy of an RDFLib dataset, built once per dataset object."""
+    """Share the file snapshot with cached answers while RDFLib is still loading."""
+    path = graph if isinstance(graph, Path) else getattr(graph, "_tg_path", None)
+    key = (Path(path), Path(path).stat().st_mtime_ns) if path else id(graph)
     with _LOCK:
-        hit = _STORES.get(id(graph))
-        if hit and hit[0] is graph:
+        hit = _STORES.get(key)
+        if hit:
             return hit[1]
         store = ox.Store()
-        path = getattr(graph, "_tg_path", None)
         if path:
             store.bulk_load(path=str(path), format=ox.RdfFormat.TRIG)
         else:
             data = graph.serialize(format="nquads", encoding="utf-8")
             store.bulk_load(data, format=ox.RdfFormat.N_QUADS)
-        _STORES[id(graph)] = (graph, store)
+        _STORES[key] = (path or graph, store)
         return store
 
 
