@@ -37,7 +37,9 @@ from .store import Artifacts
 from .sparql import execute
 
 ROOT = Path(__file__).resolve().parents[1]
-ASK_TIMEOUT, SPARQL_TIMEOUT, SPARQL_ROWS = 15.0, 5.0, 500
+ASK_TIMEOUT, SPARQL_TIMEOUT, SPARQL_ROWS = float(os.getenv("TREEGRAPH_ASK_TIMEOUT", "15")), 5.0, 500
+# With a slow fallback model, preset questions should show the verified cached answer at once.
+PRESET_CACHE_FIRST = os.getenv("TREEGRAPH_PRESET_CACHE_FIRST", "0") == "1"
 MODEL_DOWN = (llm.LLMUnavailable, cf.TimeoutError, httpx.HTTPError)
 
 
@@ -245,7 +247,10 @@ class Server:
             self.log(question, body, preset, dict(status="invalid", cached=False), started, None)
             raise HTTPException(400, "question is empty")
         error = None
-        if body.mode == "graphrag" and not self.kg.ready:
+        cached_first = self.cached_answer(preset, body.mode) if PRESET_CACHE_FIRST else None
+        if cached_first is not None:
+            result = cached_first
+        elif body.mode == "graphrag" and not self.kg.ready:
             self.kg.start()
             result = self.cached_answer(preset, body.mode)
             if result is None:
